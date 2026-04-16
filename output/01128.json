@@ -1,0 +1,323 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01128.dwg",
+  "intersection_name": "Ponte Cestio-Lungotevere Anguillara",
+  "intersection_id": "01128",
+  "signal_plan": {
+    "cycle_time": 100.0,
+    "num_phases": 5,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": "Fase 3",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": "Fase 4",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": "Fase 5",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 97.0,
+            "end_second": 101.6
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 154.5,
+            "end_second": 196.2
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 154.5,
+            "end_second": 194.0
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 55.6,
+            "end_second": 59.2
+          }
+        ]
+      },
+      {
+        "id": "SG_5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 52.3,
+            "end_second": 57.0
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 64.8,
+            "end_second": 68.7
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 50.4,
+            "end_second": 55.1
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 61.5,
+            "end_second": 66.2
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 59.6,
+            "end_second": 64.3
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 81.7,
+            "end_second": 85.9
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note: \tin assenza di chiamata dei pedonali \"b\" e \"c\" le lanterne 1-2-3\t \n \trimangono sul VERDE",
+    "Note: \tin assenza di chiamata del pedonale \"a\" il gruppo 1\trimane sul VERDE"
+  ],
+  "raw_texts": [
+    "1-2-3",
+    "5s-6s",
+    "a",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 2",
+    "7",
+    "FASE 3",
+    "c(*)",
+    "b(*)",
+    "7",
+    "FASE 4",
+    "* solo su chiamata",
+    "1-2-3",
+    "1-2-3",
+    "TUTTO ROSSO",
+    "LANTERNE",
+    "1-2-3",
+    "INTERVALLI",
+    "Note: \tin assenza di chiamata dei pedonali \"b\" e \"c\" le lanterne 1-2-3\t \n \trimangono sul VERDE",
+    "100''",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Ponte Cestio-Lungotevere Anguillara - Codice: 01128\nPiani: 1 di 1",
+    "5s-6s",
+    "7",
+    "a",
+    "b",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "5",
+    "c",
+    "6",
+    "1",
+    "45",
+    "2",
+    "4",
+    "3",
+    "2",
+    "4",
+    "6",
+    "5",
+    "4",
+    "6",
+    "4",
+    "7",
+    "1",
+    "8",
+    "4",
+    "9",
+    "2",
+    "10",
+    "10",
+    "8",
+    "11",
+    "4",
+    "2",
+    "13",
+    "12",
+    "ripristino su manto stradale mq.274,00",
+    "LANTERNE",
+    "1-2-3",
+    "INTERVALLI",
+    "Note: \tin assenza di chiamata del pedonale \"a\" il gruppo 1\trimane sul VERDE",
+    "100''",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Ponte Cestio-Lungotevere Anguillara - Codice: 01128\nPiani: 1 di 1",
+    "4s-5s",
+    "6",
+    "a",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "5",
+    "b",
+    "12",
+    "6",
+    "11",
+    "4",
+    "10",
+    "6",
+    "9",
+    "2",
+    "8",
+    "16",
+    "7",
+    "10",
+    "2",
+    "4",
+    "6",
+    "2",
+    "4",
+    "38",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1",
+    "1-2-3",
+    "4s-5s",
+    "b",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 2",
+    "6",
+    "FASE 3",
+    "a(*)",
+    "6",
+    "FASE 4",
+    "* solo su chiamata",
+    "TUTTO ROSSO",
+    "FASE 5",
+    "O.D.L. 247/15/IMR\nLAVORI ESEGUITI IN DATA 09-12-2015",
+    "Effettuato ristrutturazione impianto.\nMontato nuove lanterne tipo LED (4 pedonali, 7 veicolari).",
+    "realizzato nuovo scavo di collegamento",
+    "realizzato nuovo scavo di collegamento",
+    "O.D.L. 248/16/IMR\nLAVORI ESEGUITI IN DATA 01-06-2016",
+    "Smontato palina Ø102 e montato palina mobile\ncausa cantiere ospedale.",
+    "1-2-3",
+    "1-2-3",
+    "1-2-3",
+    "6",
+    "3",
+    "4s",
+    "1",
+    "2",
+    "5s",
+    "b1",
+    "a2",
+    "LUNGOTEVERE ANGUILLARA",
+    "LUNGOTEVERE ALBERTESCHI",
+    "VIA DELLA GENSOLA",
+    "PONTE CESTIO",
+    "a1",
+    "b2",
+    "pz3",
+    "l1",
+    "Alimentazione A.C.E.A.",
+    "a",
+    "a",
+    "b",
+    "l1",
+    "SEGNALETICA ORIZZONTALE",
+    "O.D.L. 373/17/IMR\nLAVORI ESEGUITI IN DATA 15-09-2017",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterne tipo LED veicolari 3 e 4s.",
+    "Sostituito lampeggiatore completo \ncausa incidente.",
+    "O.D.L. 115/18/IMR\nLAVORI ESEGUITI IN DATA 18-02-2018",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterne tipo LED veicolari 3 e 4s.",
+    "Sostituito lampeggiatore causa incidente.",
+    "Pzc1/3",
+    "pz5",
+    "pz1",
+    "pz4",
+    "cd1",
+    "cd2",
+    "cd3",
+    "cd4",
+    "pz2"
+  ],
+  "extraction_warnings": []
+}

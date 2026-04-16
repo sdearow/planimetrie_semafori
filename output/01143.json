@@ -1,0 +1,34 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01143.dwg",
+  "intersection_name": "VIA DANDOLO - VIA FILIPPO CASINI",
+  "intersection_id": "01143",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "SENSO UNICO",
+    "VIA DANDOLO",
+    "VIA FILIPPO CASINI",
+    "VIA DANDOLO",
+    "n.c. 62",
+    "Alimentazione A.C.E.A",
+    "Portale2",
+    "Portale1",
+    "l1",
+    "APL2",
+    "APL1",
+    "l2",
+    "APL1 led",
+    "APL2 led",
+    "l1(%%C200 led)",
+    "l2(%%C200 led)",
+    "Portale1-Portale2"
+  ],
+  "extraction_warnings": []
+}

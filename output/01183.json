@@ -1,0 +1,147 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01183.dwg",
+  "intersection_name": "Via del Corso-Via di Pietra-Via delle Muratte",
+  "intersection_id": "01183",
+  "signal_plan": {
+    "cycle_time": 90.0,
+    "num_phases": 5,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 5.6,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 2.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 5.5,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 69.7,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 18.3,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 25.7,
+            "end_second": 31.3
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 33.3,
+            "end_second": 38.8
+          }
+        ]
+      },
+      {
+        "id": "a (*)",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 108.5,
+            "end_second": 126.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tintervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\""
+  ],
+  "raw_texts": [
+    "VIA DEL CORSO",
+    "VIA DEL CORSO",
+    "VIA DI PIETRA",
+    "VIA DELLE MURATTE",
+    "a2",
+    "P2",
+    "3",
+    "2",
+    "a1",
+    "P1",
+    "4",
+    "1",
+    "a",
+    "cd2",
+    "cd1",
+    "VIA DE' BURRO'",
+    "l1",
+    "alimentazione diretta",
+    "l1",
+    "SEGNALETICA LUMINOSA",
+    "SCHEMI DEI MOVIMENTI",
+    "(*) sempre verde in assenza di chiamata",
+    "(*) a chiamata",
+    "1-2 (*)",
+    "3-4 (*)",
+    "a (*)",
+    "FASE 1",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "pz2",
+    "pz1",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Via del Corso-Via di Pietra-Via delle Muratte - Codice: 01183\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\tintervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\"",
+    "1-2",
+    "3-4",
+    "a",
+    "1",
+    "2",
+    "3",
+    "90''",
+    "2",
+    "4",
+    "3",
+    "2",
+    "4",
+    "10",
+    "6",
+    "2",
+    "5",
+    "2",
+    "1",
+    "60",
+    "O.D.L. 19/24/IMR\nLAVORI ESEGUITI IN DATA 13-12-2023\nORDINE SAP: 8305952",
+    "Sostituito palina Ø102 corrosa."
+  ],
+  "extraction_warnings": []
+}

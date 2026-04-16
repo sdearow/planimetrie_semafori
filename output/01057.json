@@ -1,0 +1,193 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01057.dwg",
+  "intersection_name": "VIA XX SETTEMBRE - PIAZZA DI SAN BERNARDO",
+  "intersection_id": "01057",
+  "signal_plan": {
+    "cycle_time": 76.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 70.5,
+            "end_second": 72.2
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 23.5,
+            "end_second": 24.1
+          },
+          {
+            "state": "verde",
+            "start_second": 23.5,
+            "end_second": 24.1
+          },
+          {
+            "state": "verde",
+            "start_second": 23.5,
+            "end_second": 24.0
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 6.3,
+            "end_second": 8.1
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 18.5,
+            "end_second": 20.3
+          }
+        ]
+      },
+      {
+        "id": "PIAZZA DI SAN BERNARDO",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 30.4,
+            "end_second": 31.1
+          }
+        ]
+      },
+      {
+        "id": "PIAZZA DI SAN BERNARDO",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 45.2,
+            "end_second": 46.9
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 58.7,
+            "end_second": 60.2
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "VIA XX SETTEMBRE",
+    "PIAZZA DI SAN BERNARDO",
+    "b1",
+    "2",
+    "1",
+    "b2",
+    "b",
+    "a1",
+    "a2",
+    "a",
+    "4",
+    "5",
+    "TAXI",
+    "zona\ntraffico limitato",
+    "eccetto",
+    "2 posti",
+    "eccetto",
+    "autorizzati",
+    "zona\ntraffico limitato",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "76\"",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "4-5",
+    "4",
+    "5",
+    "7",
+    "6",
+    "b",
+    "a",
+    "DIAGRAMMA DI FASATURA",
+    "1-2",
+    "8",
+    "22",
+    "TEMPI",
+    "6",
+    "33",
+    "1",
+    "29-07-2008",
+    "4",
+    "5",
+    "4",
+    "1",
+    "b",
+    "4-5",
+    "1-2",
+    "a",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "SCHEMI DEI MOVIMENTI",
+    "pz1",
+    "pz2",
+    "pz3",
+    "pz4"
+  ],
+  "extraction_warnings": []
+}

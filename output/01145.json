@@ -1,0 +1,91 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01145.dwg",
+  "intersection_name": "VIA CALANDRELLI - VIA NICOLA FABRIZI",
+  "intersection_id": "01145",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": 3,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 1.4,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 68.2,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 3.7,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SENSO UNICO",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 108.9,
+            "end_second": 112.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 109.0,
+            "end_second": 112.7
+          }
+        ]
+      },
+      {
+        "id": "APL1 led",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.3,
+            "end_second": 40.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 39.3,
+            "end_second": 40.7
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "E.N.E.L.",
+    "SENSO UNICO",
+    "VIA CALANDRELLI",
+    "VIA NICOLA FABRIZI",
+    "VIA CALANDRELLI",
+    "Villa Sciarra",
+    "n.c. 23",
+    "APL2",
+    "APL1",
+    "Portale2",
+    "Portale1",
+    "O.D.L. 07/24/IMR\nLAVORI ESEGUITI IN DATA 21-01-2024\nORDINE SAP: 8305594",
+    "Sostituito 2 APL",
+    "l2",
+    "l1",
+    "l1(%%C200 led)",
+    "l2(%%C200 led)",
+    "APL1 led",
+    "APL2 led",
+    "Portale1-Portale2"
+  ],
+  "extraction_warnings": []
+}

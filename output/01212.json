@@ -1,0 +1,334 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01212.dwg",
+  "intersection_name": "LUNGOTEVERE AVENTINO - VIA DELLA GRECA",
+  "intersection_id": "01212",
+  "signal_plan": {
+    "cycle_time": 140.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 39.4,
+            "end_second": 43.3
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 39.3,
+            "end_second": 43.2
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 39.1,
+            "end_second": 43.0
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 39.0,
+            "end_second": 42.9
+          }
+        ]
+      },
+      {
+        "id": "SG_5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 38.8,
+            "end_second": 42.8
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 38.7,
+            "end_second": 42.6
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 38.6,
+            "end_second": 42.5
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 38.4,
+            "end_second": 42.4
+          }
+        ]
+      },
+      {
+        "id": "SG_9",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 38.2,
+            "end_second": 42.1
+          },
+          {
+            "state": "verde",
+            "start_second": 38.3,
+            "end_second": 42.2
+          }
+        ]
+      },
+      {
+        "id": "SG_10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 38.0,
+            "end_second": 40.3
+          }
+        ]
+      },
+      {
+        "id": "SG_11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 20.1,
+            "end_second": 33.0
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "DIAGRAMMA DI FASATURA",
+    "52",
+    "126''",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "6",
+    "8",
+    "4",
+    "4",
+    "40",
+    "16",
+    "1",
+    "a",
+    "08-02-2016",
+    "8",
+    "1",
+    "b",
+    "9C-10C",
+    "CICLABILE",
+    "IN SINCRO CON BOCCA DELLA VERITA'",
+    "LUNGOTEVERE AVENTINO",
+    "VIA DELLA GRECA",
+    "4",
+    "1",
+    "b1",
+    "2",
+    "3",
+    "6d",
+    "5d",
+    "a1",
+    "8d",
+    "7d",
+    "a2",
+    "P4",
+    "P3",
+    "P2",
+    "P1",
+    "pz1",
+    "Pzc1/5",
+    "Pzc2/5",
+    "pz3",
+    "pz2",
+    "Alimentazione A.C.E.A",
+    "b2",
+    "9C",
+    "10C",
+    "a",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "DIAGRAMMA DI FASATURA",
+    "TUTTO ROSSO",
+    "5d-6d-7d-8d",
+    "b-9C-10C",
+    "1-2-3-4",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "DIAGRAMMA DI FASATURA",
+    "60",
+    "140''",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "6",
+    "8",
+    "4",
+    "4",
+    "40",
+    "16",
+    "2",
+    "a",
+    "08-02-2016",
+    "8",
+    "2",
+    "b",
+    "9C-10C",
+    "CICLABILE",
+    "IN SINCRO CON BOCCA DELLA VERITA'- OFFSET 12\"",
+    "a",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "DIAGRAMMA DI FASATURA",
+    "TUTTO ROSSO",
+    "5d-6d-7d-8d",
+    "b-9C-10C",
+    "1-2-3-4",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "DIAGRAMMA DI FASATURA",
+    "60",
+    "140''",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "6",
+    "8",
+    "4",
+    "4",
+    "40",
+    "16",
+    "2",
+    "a",
+    "08-02-2016",
+    "8",
+    "2",
+    "b",
+    "9C-10C",
+    "CICLABILE",
+    "IN SINCRO CON BOCCA DELLA VERITA'- OFFSET 12\"",
+    "a",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "DIAGRAMMA DI FASATURA",
+    "TUTTO ROSSO",
+    "5d-6d-7d-8d",
+    "b-9C-10C",
+    "1-2-3-4",
+    "ODL 217 24 IMR SAP 8319724",
+    "23.09.2024 Modifica programmazione in locale"
+  ],
+  "extraction_warnings": []
+}

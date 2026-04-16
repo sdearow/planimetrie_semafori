@@ -1,9 +1,1189 @@
 {
-  "total_files": 9,
+  "total_files": 127,
   "intersections": [
     {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01051.dwg",
+      "intersection_name": "Piazza di Porta Capena",
+      "intersection_id": "01051",
+      "cycle_time": 110.0,
+      "num_phases": 7,
+      "num_signal_groups": 4,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01052.dwg",
+      "intersection_name": "Piazza di Porta Metronia",
+      "intersection_id": "01052",
+      "cycle_time": 140.0,
+      "num_phases": 3,
+      "num_signal_groups": 7,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01053.dwg",
+      "intersection_name": "Piazza di Porta Portese - Via Portuense",
+      "intersection_id": "01053",
+      "cycle_time": 96.0,
+      "num_phases": 5,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01054.dwg",
+      "intersection_name": "Piazza di Porta San Giovanni-Via Biancamano",
+      "intersection_id": "01054",
+      "cycle_time": 140.0,
+      "num_phases": 8,
+      "num_signal_groups": 44,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01055.dwg",
+      "intersection_name": "Ponte Principe Amedeo Savoia Aosta-Via Acciaioli",
+      "intersection_id": "01055",
+      "cycle_time": 160.0,
+      "num_phases": 2,
+      "num_signal_groups": 13,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01056.dwg",
+      "intersection_name": "VIA MARMORATA",
+      "intersection_id": "01056",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01057.dwg",
+      "intersection_name": "VIA XX SETTEMBRE - PIAZZA DI SAN BERNARDO",
+      "intersection_id": "01057",
+      "cycle_time": 76.0,
+      "num_phases": 2,
+      "num_signal_groups": 7,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01058.dwg",
+      "intersection_name": "PIAZZA DI SANTA CROCE IN GERUSALEMME - VIA DI SANTA CROCE IN GERUSALEMME",
+      "intersection_id": "01058",
+      "cycle_time": null,
+      "num_phases": 3,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01059.dwg",
+      "intersection_name": "Piazza Santa Croce in Gerusalemme",
+      "intersection_id": "01058",
+      "cycle_time": 87.0,
+      "num_phases": 4,
+      "num_signal_groups": 4,
+      "notes_count": 5,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01060.dwg",
+      "intersection_name": "Via Santa C. in Gerusalemme-Via Statilia",
+      "intersection_id": "01060",
+      "cycle_time": 20.0,
+      "num_phases": 2,
+      "num_signal_groups": 14,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01062.dwg",
+      "intersection_name": "Piazza di San Giovanni in Laterano",
+      "intersection_id": "01062",
+      "cycle_time": 21.0,
+      "num_phases": 4,
+      "num_signal_groups": 26,
+      "notes_count": 4,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01063.dwg",
+      "intersection_name": "Piazzale Sisto V",
+      "intersection_id": "01063",
+      "cycle_time": 110.0,
+      "num_phases": 5,
+      "num_signal_groups": 3,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01064.dwg",
+      "intersection_name": "Ponte Sisto-Via dei Pettinari",
+      "intersection_id": "01064",
+      "cycle_time": 120.0,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01065.dwg",
+      "intersection_name": "Ponte Sisto-Via dei Pettinari",
+      "intersection_id": "01064",
+      "cycle_time": 120.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 5,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01066_01203.dwg",
+      "intersection_name": "Viale Trastevere-Piazza S.Sonnino-Piazza G.G.Belli",
+      "intersection_id": "01066",
+      "cycle_time": 100.0,
+      "num_phases": 2,
+      "num_signal_groups": 28,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01067_01202.dwg",
+      "intersection_name": "Trastevere-Mazzamurelli/Cardinal Marmaggi",
+      "intersection_id": "01202",
+      "cycle_time": 100.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01068.dwg",
+      "intersection_name": "VIALE TRASTEVERE - PIAZZA MASTAI",
+      "intersection_id": "01068",
+      "cycle_time": 100.0,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01070.dwg",
+      "intersection_name": "Circonvallazione Gianicolense-Via Glorioso",
+      "intersection_id": "01070",
+      "cycle_time": 100.0,
+      "num_phases": 6,
+      "num_signal_groups": 7,
+      "notes_count": 5,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01071.dwg",
+      "intersection_name": "Terme di Caracalla - Via Antonina",
+      "intersection_id": "01071",
+      "cycle_time": 63.0,
+      "num_phases": 3,
+      "num_signal_groups": 0,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01072.dwg",
+      "intersection_name": "Viale Cristoforo Colombo-Viale Terme di Caracalla",
+      "intersection_id": "01072",
+      "cycle_time": 140.0,
+      "num_phases": 2,
+      "num_signal_groups": 5,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01073.dwg",
+      "intersection_name": "Ponte Umberto-Piazza di Ponte Umberto",
+      "intersection_id": "01073",
+      "cycle_time": 140.0,
+      "num_phases": 5,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01074.dwg",
+      "intersection_name": "Piazza Vittorio - Via Lamarmora",
+      "intersection_id": "01074",
+      "cycle_time": 66.0,
+      "num_phases": 8,
+      "num_signal_groups": 3,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01075.dwg",
+      "intersection_name": "VIA DEL QUIRINALE - VIA XX SETTEMBRE",
+      "intersection_id": "01075",
+      "cycle_time": 83.0,
+      "num_phases": 2,
+      "num_signal_groups": 4,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01076.dwg",
+      "intersection_name": "VIA XX SETTEMBRE - VIA CASTELFIDARDO",
+      "intersection_id": "01076",
+      "cycle_time": 76.0,
+      "num_phases": 2,
+      "num_signal_groups": 6,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01077.dwg",
+      "intersection_name": "Piazza Pasquale Paoli",
+      "intersection_id": "01077",
+      "cycle_time": 140.0,
+      "num_phases": 7,
+      "num_signal_groups": 4,
+      "notes_count": 6,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01078.dwg",
+      "intersection_name": "Corso Vittorio Emanuele II-Piazza di San Pantaleo",
+      "intersection_id": "01078",
+      "cycle_time": 90.0,
+      "num_phases": 4,
+      "num_signal_groups": 10,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01079.dwg",
+      "intersection_name": "Corso Vittorio Emanuele II-Piazza della Chiesa Nuova",
+      "intersection_id": "01079",
+      "cycle_time": 75.0,
+      "num_phases": 3,
+      "num_signal_groups": 6,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01080.dwg",
+      "intersection_name": "Corso Vittorio Emanuele II-Largo Ottavio Tassoni",
+      "intersection_id": "01080",
+      "cycle_time": 62.0,
+      "num_phases": 3,
+      "num_signal_groups": 8,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01081.dwg",
+      "intersection_name": "VIA VITTORIO VENETO - VIA LEONIDA BISSOLATI",
+      "intersection_id": "01081",
+      "cycle_time": 91.0,
+      "num_phases": 7,
+      "num_signal_groups": 4,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01082.dwg",
+      "intersection_name": "Via Vittorio Veneto-Via Boncompagni",
+      "intersection_id": "01082",
+      "cycle_time": 100.0,
+      "num_phases": 3,
+      "num_signal_groups": 11,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01083.dwg",
+      "intersection_name": "Via Aldo Manunzio-Via Nicola Zabaglia",
+      "intersection_id": "01083",
+      "cycle_time": 68.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 5,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01084.dwg",
+      "intersection_name": "Via Galvani-Via Zabaglia",
+      "intersection_id": "01084",
+      "cycle_time": 90.0,
+      "num_phases": 3,
+      "num_signal_groups": 1,
+      "notes_count": 4,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01085.dwg",
+      "intersection_name": "Ponte Sant'Angelo-Via Paola",
+      "intersection_id": "01085",
+      "cycle_time": 160.0,
+      "num_phases": 2,
+      "num_signal_groups": 11,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01087.dwg",
+      "intersection_name": "VIA DI SAN FRANCESCO A RIPA - VIALE TRASTEVERE",
+      "intersection_id": "01087",
+      "cycle_time": 100.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01088.dwg",
+      "intersection_name": "Corso Vittorio Emanuele II-Vicolo Savelli",
+      "intersection_id": "01088",
+      "cycle_time": 102.0,
+      "num_phases": 2,
+      "num_signal_groups": 8,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01090.dwg",
+      "intersection_name": "VIA DELL'AMBA ARADAM - VIA DEI VALERI",
+      "intersection_id": "01090",
+      "cycle_time": 140.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01091.dwg",
+      "intersection_name": "VIA XX SETTEMBRE - VIALE PASTRENGO",
+      "intersection_id": "01091",
+      "cycle_time": 76.0,
+      "num_phases": 3,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01092.dwg",
+      "intersection_name": "Piazza del Gesù-Via del Gesù",
+      "intersection_id": "01092",
+      "cycle_time": 100.0,
+      "num_phases": 2,
+      "num_signal_groups": 12,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01093.dwg",
+      "intersection_name": "VIA SAN MARTINO DELLA BATTAGLIA - PIAZZA DELL' INDIPENDENZA",
+      "intersection_id": "01093",
+      "cycle_time": 77.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01094.dwg",
+      "intersection_name": "PIAZZA DELL'INDIPENDENZA - VIA GOITO",
+      "intersection_id": "01094",
+      "cycle_time": 65.0,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01095.dwg",
+      "intersection_name": "VIA CAMPANIA - VIA ROMAGNA",
+      "intersection_id": "01095",
+      "cycle_time": 81.0,
+      "num_phases": 2,
+      "num_signal_groups": 7,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01096.dwg",
+      "intersection_name": "Ponte Sublicio-Piazza dell'Emporio",
+      "intersection_id": "01096",
+      "cycle_time": 96.0,
+      "num_phases": 4,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01097.dwg",
+      "intersection_name": "VIALE MARCO POLO - VIA DEI VERBITI",
+      "intersection_id": "01097",
+      "cycle_time": 23.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01099.dwg",
+      "intersection_name": "VIA DI SAN VITALE - VIA NAZIONALE",
+      "intersection_id": "01099",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01100.dwg",
+      "intersection_name": "Via Emanuele Filiberto-Via Statilia",
+      "intersection_id": "01100",
+      "cycle_time": 90.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01101.dwg",
+      "intersection_name": "Via Marmorata - Via Amerigo Vespucci",
+      "intersection_id": "01101",
+      "cycle_time": 96.0,
+      "num_phases": 4,
+      "num_signal_groups": 1,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01102.dwg",
+      "intersection_name": "LUNGOTEVERE AVENTINO",
+      "intersection_id": "01102",
+      "cycle_time": 52.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01103.dwg",
+      "intersection_name": "VIA LEONIDA BISSOLATI - VIA DI SAN BASILIO",
+      "intersection_id": "01103",
+      "cycle_time": 91.0,
+      "num_phases": 2,
+      "num_signal_groups": 4,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01104.dwg",
+      "intersection_name": "Largo Brancaccio",
+      "intersection_id": "01104",
+      "cycle_time": 140.0,
+      "num_phases": 2,
+      "num_signal_groups": 14,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01105.dwg",
+      "intersection_name": "Via Cavour-Via Giovanni Amendola",
+      "intersection_id": "01105",
+      "cycle_time": 158.0,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 6,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01106.dwg",
+      "intersection_name": "VIA DEI LATERANI - VIA DELLA FERRATELLA IN LATERANO",
+      "intersection_id": "01106",
+      "cycle_time": 97.0,
+      "num_phases": 2,
+      "num_signal_groups": 6,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01107.dwg",
+      "intersection_name": "Via Marmorata-Via Aldo Manuzio-Via G.B. Bodoni",
+      "intersection_id": "01107",
+      "cycle_time": 95.0,
+      "num_phases": 5,
+      "num_signal_groups": 2,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01108.dwg",
+      "intersection_name": "Via Marmorata-Via Luigi Vanvitelli",
+      "intersection_id": "01108",
+      "cycle_time": 96.0,
+      "num_phases": 7,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01109.dwg",
+      "intersection_name": "VIA SAN MARTINO DELLA BATTAGLIA - VIA PALESTRO",
+      "intersection_id": "01109",
+      "cycle_time": 77.0,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01110.dwg",
+      "intersection_name": "VIA MAMIANI - VIA FILIPPO TURATI",
+      "intersection_id": "01110",
+      "cycle_time": null,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01111.dwg",
+      "intersection_name": "Largo di Villa Peretti",
+      "intersection_id": "01111",
+      "cycle_time": 120.0,
+      "num_phases": 3,
+      "num_signal_groups": 12,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01113.dwg",
+      "intersection_name": "VIA PIEMONTE - VIA BONCOMPAGNI",
+      "intersection_id": "01113",
+      "cycle_time": 79.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01114.dwg",
+      "intersection_name": "Largo di Santa Susanna",
+      "intersection_id": "01114",
+      "cycle_time": 76.0,
+      "num_phases": 2,
+      "num_signal_groups": 9,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01115.dwg",
+      "intersection_name": "Via Nazionale - Via XXIV Maggio",
+      "intersection_id": "01115",
+      "cycle_time": 96.0,
+      "num_phases": 4,
+      "num_signal_groups": 6,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01116.dwg",
+      "intersection_name": "Viale Castro Pretorio-Via S.Martino della Battaglia",
+      "intersection_id": "01116",
+      "cycle_time": 123.0,
+      "num_phases": 3,
+      "num_signal_groups": 13,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01118.dwg",
+      "intersection_name": "C.so Vittorio Emanuele II-P.za S.Andrea della Valle",
+      "intersection_id": "01118",
+      "cycle_time": 93.0,
+      "num_phases": 2,
+      "num_signal_groups": 19,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01119.dwg",
+      "intersection_name": "VIA CAMPANIA - VIA PIEMONTE",
+      "intersection_id": "01119",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 5,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01120.dwg",
+      "intersection_name": "Via Boncompagni-Via Romagna",
+      "intersection_id": "01120",
+      "cycle_time": 75.0,
+      "num_phases": 2,
+      "num_signal_groups": 12,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01121.dwg",
+      "intersection_name": "VIA ROMAGNA - VIA SICILIA",
+      "intersection_id": "01121",
+      "cycle_time": 75.0,
+      "num_phases": 2,
+      "num_signal_groups": 5,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01122.dwg",
+      "intersection_name": "VIA PIEMONTE - VIA SICILIA",
+      "intersection_id": "01122",
+      "cycle_time": 73.0,
+      "num_phases": 2,
+      "num_signal_groups": 6,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01123.dwg",
+      "intersection_name": "VIA XX SETTEMBRE - VIA QUINTINO SELLA",
+      "intersection_id": "01123",
+      "cycle_time": 85.0,
+      "num_phases": 7,
+      "num_signal_groups": 4,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01124.dwg",
+      "intersection_name": "VIALE MARCO POLO - VIA LUIGI ROBECCHI BRICHETTI",
+      "intersection_id": "01124",
+      "cycle_time": 76.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01125.dwg",
+      "intersection_name": "VIA DI CAPO LE CASE - VIA DI PROPAGANDA",
+      "intersection_id": "01125",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01127.dwg",
+      "intersection_name": "Via Beniamino Franklin - Via Aldo Manuzio",
+      "intersection_id": "01127",
+      "cycle_time": 74.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01128.dwg",
+      "intersection_name": "Ponte Cestio-Lungotevere Anguillara",
+      "intersection_id": "01128",
+      "cycle_time": 100.0,
+      "num_phases": 5,
+      "num_signal_groups": 8,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01130.dwg",
+      "intersection_name": "Ponte Garibaldi-Via Arenula",
+      "intersection_id": "01130",
+      "cycle_time": 30.0,
+      "num_phases": 3,
+      "num_signal_groups": 16,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01131.dwg",
+      "intersection_name": "Via Labicana-Via dei Normanni",
+      "intersection_id": "01131",
+      "cycle_time": 140.0,
+      "num_phases": 4,
+      "num_signal_groups": 5,
+      "notes_count": 4,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01132.dwg",
+      "intersection_name": "Via di San Gregorio-Ingresso Palatino",
+      "intersection_id": "01132",
+      "cycle_time": 90.0,
+      "num_phases": 2,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01133.dwg",
+      "intersection_name": "Piazza del Colosseo-Via Claudia",
+      "intersection_id": "01133",
+      "cycle_time": 140.0,
+      "num_phases": 4,
+      "num_signal_groups": 14,
+      "notes_count": 13,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01134.dwg",
+      "intersection_name": "VIA DI SAN BASILIO - VIA VITTORIO VENETO",
+      "intersection_id": "01134",
+      "cycle_time": 80.0,
+      "num_phases": 2,
+      "num_signal_groups": 6,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01135.dwg",
+      "intersection_name": "Viale Enrico De Nicola",
+      "intersection_id": "01135",
+      "cycle_time": 115.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01136.dwg",
+      "intersection_name": "Passeggiata di Ripetta - Reale Circolo Canottieri",
+      "intersection_id": "01136",
+      "cycle_time": 90.0,
+      "num_phases": 4,
+      "num_signal_groups": 2,
+      "notes_count": 3,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01137.dwg",
+      "intersection_name": "VIA CRISTOFORO COLOMBO - VIA MARCO POLO",
+      "intersection_id": "01137",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01138.dwg",
+      "intersection_name": "VIALE MARCO POLO - VIA LUIGI RONCINOTTO",
+      "intersection_id": "01138",
+      "cycle_time": 90.0,
+      "num_phases": 2,
+      "num_signal_groups": 26,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01139.dwg",
+      "intersection_name": "Via delle Botteghe Oscure-Largo di Torre Argentina",
+      "intersection_id": "01139",
+      "cycle_time": 100.0,
+      "num_phases": 5,
+      "num_signal_groups": 8,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01140.dwg",
+      "intersection_name": "VIA MARCO POLO - Piazzale Ostiense",
+      "intersection_id": "01140",
+      "cycle_time": 69.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01141.dwg",
+      "intersection_name": "Piazza di Monte Savello alt.via del Foro Olitorio",
+      "intersection_id": "01141",
+      "cycle_time": 102.0,
+      "num_phases": 2,
+      "num_signal_groups": 4,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01142.dwg",
+      "intersection_name": "VIA DEI FORI IMPERIALI - VIA DI SAN PIETRO IN CARCERE",
+      "intersection_id": "01142",
+      "cycle_time": 86.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01143.dwg",
+      "intersection_name": "VIA DANDOLO - VIA FILIPPO CASINI",
+      "intersection_id": "01143",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01144.dwg",
+      "intersection_name": "VIA DELLA LUNGARA - VIA DI VILLA CORSINI",
+      "intersection_id": "01144",
+      "cycle_time": 62.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01145.dwg",
+      "intersection_name": "VIA CALANDRELLI - VIA NICOLA FABRIZI",
+      "intersection_id": "01145",
+      "cycle_time": null,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01146.dwg",
+      "intersection_name": "Piazza Barberini-Via Sistina",
+      "intersection_id": "01146",
+      "cycle_time": 114.0,
+      "num_phases": 4,
+      "num_signal_groups": 2,
+      "notes_count": 5,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01147.dwg",
+      "intersection_name": "Via Principe Umberto-Via Nino Bixio",
+      "intersection_id": "01147",
+      "cycle_time": 38.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01148.dwg",
+      "intersection_name": "Via Filippo Turati - Via Urbano Rattazzi",
+      "intersection_id": "01148",
+      "cycle_time": 67.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01149.dwg",
+      "intersection_name": "Via Giovanni Giolitti-Via di Santa Bibiana",
+      "intersection_id": "01149",
+      "cycle_time": 113.0,
+      "num_phases": 6,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01150.dwg",
+      "intersection_name": "Via Nazionale-Via dei Serpenti",
+      "intersection_id": "01150",
+      "cycle_time": 90.0,
+      "num_phases": 5,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01151.dwg",
+      "intersection_name": "Via Quattro Novembre-Via delle Tre Cannelle",
+      "intersection_id": "01151",
+      "cycle_time": 90.0,
+      "num_phases": 5,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01152.dwg",
+      "intersection_name": "PIAZZA VITTORIO EMANUELE II - VIA EMANUELE FILIBERTO",
+      "intersection_id": "01152",
+      "cycle_time": 99.0,
+      "num_phases": 3,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01153.dwg",
+      "intersection_name": "V.le delle Terme di Caracalla-L.go Vittime del Terrorismo",
+      "intersection_id": "01153",
+      "cycle_time": 110.0,
+      "num_phases": 1,
+      "num_signal_groups": 6,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01155.dwg",
+      "intersection_name": "Via Napoleone III-Via Urbano Rattazzi",
+      "intersection_id": "01155",
+      "cycle_time": 67.0,
+      "num_phases": 4,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01156.dwg",
+      "intersection_name": "Viale Giotto-Via Alberti",
+      "intersection_id": "01156",
+      "cycle_time": 67.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01158.dwg",
+      "intersection_name": "LUNGOTEVERE AVENTINO - VIA DELLA GRECA",
+      "intersection_id": "01158",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01160.dwg",
+      "intersection_name": "VIA ELENIANA - PIAZZALE LABICANO",
+      "intersection_id": "01160",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01162.dwg",
+      "intersection_name": "VIA TASSO - VIALE MANZONI",
+      "intersection_id": "01162",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01167.dwg",
+      "intersection_name": "Via Nazionale-Via Genova",
+      "intersection_id": "01167",
+      "cycle_time": 52.0,
+      "num_phases": 5,
+      "num_signal_groups": 4,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01168.dwg",
+      "intersection_name": "VIA GIOLITTI - VIA PIETRO MICCA",
+      "intersection_id": "01168",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01172.dwg",
+      "intersection_name": "VIA NAPOLEONE III - PIAZZA VITTORIO EMANUELE II",
+      "intersection_id": "01172",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01173.dwg",
+      "intersection_name": "Via della Ferratella in Laterano - Largo dell'Amba Aradam",
+      "intersection_id": "01173",
+      "cycle_time": 99.7,
+      "num_phases": 1,
+      "num_signal_groups": 1,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01175.dwg",
+      "intersection_name": "Piazzale Tiburtino - Via Tiburtina",
+      "intersection_id": "01175",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01176.dwg",
+      "intersection_name": "VIA NICOLA ZABAGLIA - VIA DI MONTE TESTACCIO",
+      "intersection_id": "01176",
+      "cycle_time": null,
+      "num_phases": 7,
+      "num_signal_groups": 2,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01178.dwg",
+      "intersection_name": "Via del Tritone-Via del Nazareno",
+      "intersection_id": "01178",
+      "cycle_time": 88.0,
+      "num_phases": 2,
+      "num_signal_groups": 9,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01180.dwg",
+      "intersection_name": "Via Arenula-Via Seggiola-Piazza dei Cenci",
+      "intersection_id": "01180",
+      "cycle_time": 58.0,
+      "num_phases": 7,
+      "num_signal_groups": 7,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01181.dwg",
+      "intersection_name": "Via Arenula-Via degli Specchi-Via Cairoli",
+      "intersection_id": "01181",
+      "cycle_time": 100.0,
+      "num_phases": 7,
+      "num_signal_groups": 6,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01183.dwg",
+      "intersection_name": "Via del Corso-Via di Pietra-Via delle Muratte",
+      "intersection_id": "01183",
+      "cycle_time": 90.0,
+      "num_phases": 5,
+      "num_signal_groups": 3,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01204.dwg",
+      "intersection_name": "VIA GIOVANNI TATA - PIAZZALE ARDEATINO",
+      "intersection_id": "01204",
+      "cycle_time": 40.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01205.dwg",
+      "intersection_name": "VIA VENTIQUATTRO MAGGIO - VIA DEL MAZZARINO",
+      "intersection_id": "01205",
+      "cycle_time": 70.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01206.dwg",
+      "intersection_name": "Via Quattro Novembre-Via di Sant'Eufemia",
+      "intersection_id": "01206",
+      "cycle_time": 90.0,
+      "num_phases": 7,
+      "num_signal_groups": 2,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01207.dwg",
+      "intersection_name": "VIA PAOLA - VIA ACCIAIOLI",
+      "intersection_id": "01207",
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01208.dwg",
+      "intersection_name": "LUNGOTEVERE TESTACCIO - VIA RUBATTINO",
+      "intersection_id": "01208",
+      "cycle_time": 80.0,
+      "num_phases": 2,
+      "num_signal_groups": 4,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01212.dwg",
+      "intersection_name": "LUNGOTEVERE AVENTINO - VIA DELLA GRECA",
+      "intersection_id": "01212",
+      "cycle_time": 140.0,
+      "num_phases": 2,
+      "num_signal_groups": 11,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01213.dwg",
+      "intersection_name": "Via Cavour-Via Rosmini-Via Farini",
+      "intersection_id": "01213",
+      "cycle_time": 136.0,
+      "num_phases": 6,
+      "num_signal_groups": 2,
+      "notes_count": 5,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01214.dwg",
+      "intersection_name": "Largo Arenula-Via Florida",
+      "intersection_id": "01214",
+      "cycle_time": 39.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01215.dwg",
+      "intersection_name": "Via delle Botteghe Oscure-Via Ara Coeli",
+      "intersection_id": "01215",
+      "cycle_time": 102.0,
+      "num_phases": 3,
+      "num_signal_groups": 4,
+      "notes_count": 7,
+      "warnings_count": 0
+    },
+    {
       "source_file": "/home/user/planimetrie_semafori/dwg/01216.dwg",
-      "intersection_name": null,
+      "intersection_name": "Piazza Del Colosseo - VIA DEI FORI IMPERIALI",
       "intersection_id": "01216",
       "cycle_time": 83.0,
       "num_phases": 2,
@@ -63,7 +1243,7 @@
     },
     {
       "source_file": "/home/user/planimetrie_semafori/dwg/01223.dwg",
-      "intersection_name": null,
+      "intersection_name": "VIA CERNAIA - VIA PASTRENGO",
       "intersection_id": "01223",
       "cycle_time": null,
       "num_phases": 2,

@@ -1,0 +1,36 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01099.dwg",
+  "intersection_name": "VIA DI SAN VITALE - VIA NAZIONALE",
+  "intersection_id": "01099",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "VIA DI SAN VITALE",
+    "VIA NAZIONALE",
+    "VIA GENOVA",
+    "collegamento con intersezione 01167",
+    "10",
+    "8",
+    "VIGILI DEL FUOCO",
+    "DIAGRAMMA DI FASATURA",
+    "SCHEMI DEI MOVIMENTI",
+    "SEMAFORO SPENTO",
+    "SEMAFORO SPENTO",
+    "VEDERE INTERSEZIONE 01167",
+    "Impianto di Terra",
+    "Vedere Intersezione 01167",
+    "VEDERE INTERSEZIONE 01167",
+    "pz1",
+    "pz2",
+    "9",
+    "O.D.L. 33/24/IMR\nLAVORI ESEGUITI IN DATA 30-03-2024\nORDINE SAP: 8306090\nSOSTITUITO TUTTE LE LANTERNE AD INCANDESCENZA DELL'IMPIANTO CON LANTERNE TIPO LED."
+  ],
+  "extraction_warnings": []
+}

@@ -1,0 +1,249 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01114.dwg",
+  "intersection_name": "Largo di Santa Susanna",
+  "intersection_id": "01114",
+  "signal_plan": {
+    "cycle_time": 76.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 26.4,
+            "end_second": 29.9
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 25.5,
+            "end_second": 29.1
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 24.7,
+            "end_second": 27.7
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 23.6,
+            "end_second": 25.7
+          }
+        ]
+      },
+      {
+        "id": "Vecchia posizione regolatore.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 28.4,
+            "end_second": 30.6
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.8,
+            "end_second": 43.9
+          },
+          {
+            "state": "rosso",
+            "start_second": 40.0,
+            "end_second": 44.0
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.5,
+            "end_second": 43.5
+          },
+          {
+            "state": "rosso",
+            "start_second": 39.7,
+            "end_second": 43.7
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.1,
+            "end_second": 43.2
+          },
+          {
+            "state": "rosso",
+            "start_second": 39.3,
+            "end_second": 43.3
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.0,
+            "end_second": 43.0
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "VIA LEONIDA BISSOLATI",
+    "VIA BARBERINI",
+    "LARGO DI SANTA SUSANNA",
+    "FASE 1",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "c",
+    "a",
+    "4-5",
+    "b",
+    "b",
+    "8-9",
+    "6-7",
+    "SCHEMI DEI MOVIMENTI",
+    "1-2-3",
+    "O.D.L. 32/21/IMR\nLAVORI ESEGUITI IN DATA 29-03-2021\nORDINE SAP: 8258666",
+    "Sostituito palina Ø102 corrosa.\nRimontato lanterne esistenti.",
+    "O.D.L. 62/21/DNI\nLAVORI ESEGUITI IN DATA 18-08-2021\nORDINE SAP: 8260771",
+    "v",
+    "v",
+    "Installato nuovo sensore laser per conteggio veicoli.",
+    "Pzc2/3",
+    "pz4",
+    "pz5",
+    "pz3",
+    "pz2",
+    "pz1",
+    "BUS",
+    "SEGNALETICA LUMINOSA",
+    "l1",
+    "Pzc1/3",
+    "a1",
+    "8",
+    "b1",
+    "b",
+    "a",
+    "a2",
+    "2",
+    "1",
+    "3",
+    "7",
+    "6",
+    "9",
+    "c1",
+    "l1",
+    "c",
+    "c2",
+    "4",
+    "5",
+    "b2",
+    "b",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Largo di Santa Susanna - Codice: 01114\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "1-2-3",
+    "4-5",
+    "6-7",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "8-9",
+    "a-c",
+    "b",
+    "3",
+    "4",
+    "4",
+    "2",
+    "7",
+    "4",
+    "8",
+    "2",
+    "2",
+    "15",
+    "1",
+    "24",
+    "6",
+    "17",
+    "5",
+    "8",
+    "6",
+    "76''",
+    "basamento armadio 0,70x0,50x0,40",
+    "area di ripristino su marciapiede mq. 82,5",
+    "O.D.L. 321/22/IMR\nLAVORI ESEGUITI IN DATA 14-10-2022\nORDINE SAP: 8284428",
+    "Effettuato plinto per spostamento regolatore esistente.",
+    "Vecchia posizione regolatore."
+  ],
+  "extraction_warnings": []
+}

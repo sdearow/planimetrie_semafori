@@ -1,0 +1,510 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01066_01203.dwg",
+  "intersection_name": "Viale Trastevere-Piazza S.Sonnino-Piazza G.G.Belli",
+  "intersection_id": "01066",
+  "signal_plan": {
+    "cycle_time": 100.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1a",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 65.1,
+            "end_second": 67.2
+          }
+        ]
+      },
+      {
+        "id": "Sostituito palina Ø102 corrosa.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 62.8,
+            "end_second": 67.1
+          }
+        ]
+      },
+      {
+        "id": "Sostituito palina Ø102 corrosa.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.9,
+            "end_second": 67.0
+          }
+        ]
+      },
+      {
+        "id": "Sostituito palina Ø102 corrosa.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.8,
+            "end_second": 66.9
+          }
+        ]
+      },
+      {
+        "id": "Sostituito palina Ø102 corrosa.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.7,
+            "end_second": 66.8
+          }
+        ]
+      },
+      {
+        "id": "Sostituito palina Ø102 corrosa.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.6,
+            "end_second": 66.7
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.6,
+            "end_second": 66.6
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.5,
+            "end_second": 66.5
+          }
+        ]
+      },
+      {
+        "id": "SG_9",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.4,
+            "end_second": 66.4
+          }
+        ]
+      },
+      {
+        "id": "SG_10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.3,
+            "end_second": 66.3
+          }
+        ]
+      },
+      {
+        "id": "SG_11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.2,
+            "end_second": 66.2
+          }
+        ]
+      },
+      {
+        "id": "SG_12",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.1,
+            "end_second": 66.1
+          }
+        ]
+      },
+      {
+        "id": "SG_13",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.0,
+            "end_second": 66.0
+          }
+        ]
+      },
+      {
+        "id": "SG_14",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 62.5,
+            "end_second": 65.9
+          }
+        ]
+      },
+      {
+        "id": "SG_15",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 64.2,
+            "end_second": 65.8
+          }
+        ]
+      },
+      {
+        "id": "Alimentazione ACEA",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 65.0,
+            "end_second": 71.7
+          }
+        ]
+      },
+      {
+        "id": "SG_17",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 89.1,
+            "end_second": 94.1
+          }
+        ]
+      },
+      {
+        "id": "SG_18",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 89.0,
+            "end_second": 94.0
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.9,
+            "end_second": 93.9
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 97.6,
+            "end_second": 104.0
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.8,
+            "end_second": 93.8
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.7,
+            "end_second": 93.7
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.6,
+            "end_second": 93.6
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.5,
+            "end_second": 93.5
+          }
+        ]
+      },
+      {
+        "id": "SG_24",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.4,
+            "end_second": 93.4
+          }
+        ]
+      },
+      {
+        "id": "SG_25",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 88.3,
+            "end_second": 93.3
+          }
+        ]
+      },
+      {
+        "id": "LARGO\nS.GIOVANNI DE MATHA",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 73.4,
+            "end_second": 77.5
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 78.0,
+            "end_second": 88.1
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 61.0,
+            "end_second": 67.3
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 67.8,
+            "end_second": 72.1
+          }
+        ]
+      },
+      {
+        "id": "S1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 70.5,
+            "end_second": 74.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 75.1,
+            "end_second": 89.7
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tPiano 1 = Ciclo 100 offset 0 orario 06.00-11.00\n\t\t \t\tPiano 2 = Ciclo 80 offset 0 orario 11.00-14.00 passo1=22 ; passo7=6 \t\n\t \t\tPiano 3 = Ciclo 100 offset 0 orario 14.00-21.00 \t\n \t\tPiano 4 = Ciclo 80 offset 0 orario 21.00-06.00 passo1=22 ; passo7=6"
+  ],
+  "raw_texts": [
+    "01066",
+    "01203",
+    "LARGO\nS.GIOVANNI DE MATHA",
+    "ISOLA PEDONALE",
+    "PIAZZA\nGIOACCHINO BELLI",
+    "PIAZZA SONNINO",
+    "7",
+    "11t",
+    "12t",
+    "14",
+    "13",
+    "1",
+    "2",
+    "S1",
+    "S3",
+    "S2",
+    "ISOLA PEDONALE",
+    "VIA G.MODENA",
+    "b",
+    "a",
+    "c",
+    "VIA DELLA LUNGARETTA",
+    "9t",
+    "Alimentazione ACEA",
+    "c1",
+    "c2",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1a",
+    "FASE 1b",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "a1",
+    "a2",
+    "8",
+    "2",
+    "pz3",
+    "pz2",
+    "pz1",
+    "pz4",
+    "pz5",
+    "pz7",
+    "pz8",
+    "Pzc1/3",
+    "1-2",
+    "9t",
+    "7-8",
+    "12t",
+    "10t",
+    "3-4",
+    "c",
+    "5-6",
+    "7-8",
+    "12t",
+    "11t",
+    "a",
+    "13-14",
+    "b",
+    "T1",
+    "T2",
+    "pz9",
+    "BUS",
+    "5",
+    "6",
+    "1",
+    "5-6",
+    "pz6",
+    "3t",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Viale Trastevere-Piazza S.Sonnino-Piazza G.G.Belli - Codice: 01066/01203\nPiani: 4 di 4",
+    "100''",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "40",
+    "1",
+    "7",
+    "8",
+    "1-2",
+    "3-4",
+    "5-6",
+    "7-8",
+    "9t",
+    "10t",
+    "11t",
+    "12t",
+    "Note:\t\tPiano 1 = Ciclo 100 offset 0 orario 06.00-11.00\n\t\t \t\tPiano 2 = Ciclo 80 offset 0 orario 11.00-14.00 passo1=22 ; passo7=6 \t\n\t \t\tPiano 3 = Ciclo 100 offset 0 orario 14.00-21.00 \t\n \t\tPiano 4 = Ciclo 80 offset 0 orario 21.00-06.00 passo1=22 ; passo7=6",
+    "13-14",
+    "a",
+    "b",
+    "c",
+    "2",
+    "6",
+    "3",
+    "4",
+    "4",
+    "6",
+    "5",
+    "4",
+    "6",
+    "4",
+    "7",
+    "8",
+    "10",
+    "9",
+    "2",
+    "4",
+    "22",
+    "1",
+    "11t",
+    "O.D.L. 476/23/IMR\nLAVORI ESEGUITI IN DATA 14-12-2023\nORDINE SAP: 8304118",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterna veicolare 7\ne lanterna tram 11t tipo LED.",
+    "O.D.L. 18/24/IMR\nLAVORI ESEGUITI IN DATA 16-12-2023\nORDINE SAP: 8305951",
+    "Sostituito palina Ø102 corrosa."
+  ],
+  "extraction_warnings": []
+}

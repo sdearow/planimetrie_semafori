@@ -1,0 +1,539 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01130.dwg",
+  "intersection_name": "Ponte Garibaldi-Via Arenula",
+  "intersection_id": "01130",
+  "signal_plan": {
+    "cycle_time": 30.0,
+    "num_phases": 3,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": "Fase 3",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "3t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 55.5,
+            "end_second": 58.7
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 74.6,
+            "end_second": 79.0
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 74.3,
+            "end_second": 78.7
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.1,
+            "end_second": 45.1
+          },
+          {
+            "state": "rosso",
+            "start_second": 74.1,
+            "end_second": 78.5
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.2,
+            "end_second": 45.2
+          },
+          {
+            "state": "rosso",
+            "start_second": 73.8,
+            "end_second": 78.2
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.2,
+            "end_second": 45.2
+          },
+          {
+            "state": "rosso",
+            "start_second": 73.5,
+            "end_second": 77.9
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.3,
+            "end_second": 45.3
+          },
+          {
+            "state": "rosso",
+            "start_second": 73.2,
+            "end_second": 77.6
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.3,
+            "end_second": 45.3
+          },
+          {
+            "state": "rosso",
+            "start_second": 72.9,
+            "end_second": 77.3
+          }
+        ]
+      },
+      {
+        "id": "SG_9",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.4,
+            "end_second": 45.4
+          },
+          {
+            "state": "rosso",
+            "start_second": 72.7,
+            "end_second": 77.1
+          }
+        ]
+      },
+      {
+        "id": "SG_10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.4,
+            "end_second": 45.5
+          },
+          {
+            "state": "rosso",
+            "start_second": 72.4,
+            "end_second": 76.8
+          }
+        ]
+      },
+      {
+        "id": "SG_11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.5,
+            "end_second": 45.5
+          },
+          {
+            "state": "rosso",
+            "start_second": 72.1,
+            "end_second": 76.5
+          }
+        ]
+      },
+      {
+        "id": "SG_12",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.5,
+            "end_second": 45.6
+          },
+          {
+            "state": "rosso",
+            "start_second": 41.6,
+            "end_second": 45.6
+          },
+          {
+            "state": "rosso",
+            "start_second": 71.8,
+            "end_second": 76.2
+          }
+        ]
+      },
+      {
+        "id": "SG_13",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.6,
+            "end_second": 45.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 71.5,
+            "end_second": 75.9
+          }
+        ]
+      },
+      {
+        "id": "a1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.7,
+            "end_second": 45.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 41.7,
+            "end_second": 45.8
+          }
+        ]
+      },
+      {
+        "id": "a1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 41.8,
+            "end_second": 45.8
+          },
+          {
+            "state": "rosso",
+            "start_second": 41.9,
+            "end_second": 45.9
+          }
+        ]
+      },
+      {
+        "id": "LUNGOTEVERE DEI VALLATI",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 56.3,
+            "end_second": 59.3
+          },
+          {
+            "state": "rosso",
+            "start_second": 59.8,
+            "end_second": 65.0
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "FASE 3",
+    "5-6-9-10-11-12",
+    "c",
+    "d",
+    "b",
+    "a",
+    "b",
+    "3t",
+    "4t",
+    "1a-2a",
+    "1a-2a",
+    "7s-8s",
+    "LANTERNE",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "TEMPI",
+    "Intersezione: Ponte Garibaldi-Via Arenula - Codice: 01130\nPiani: 1 di 1",
+    "CICLO",
+    "INTERVALLI",
+    "VARIABILE",
+    "1a-2a",
+    "3t",
+    "4t",
+    "7s-8s",
+    "5-6-9-10-11-12",
+    "a",
+    "b",
+    "c-d",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "3",
+    "4",
+    "4",
+    "3",
+    "3",
+    "8",
+    "4",
+    "7",
+    "4",
+    "11",
+    "4",
+    "12",
+    "12",
+    "2",
+    "8",
+    "1",
+    "12",
+    "6",
+    "6",
+    "5",
+    "20",
+    "9",
+    "20",
+    "10",
+    "LANTERNE",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "TEMPI",
+    "Intersezione: Ponte Garibaldi-Via Arenula - Codice: 01130\nPiani: 1 di 1",
+    "CICLO",
+    "INTERVALLI",
+    "VARIABILE",
+    "1a-2a",
+    "3t",
+    "4t",
+    "7s-8s",
+    "5-6-9-10-11-12",
+    "a",
+    "b",
+    "c-d",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "3",
+    "4",
+    "4",
+    "3",
+    "3",
+    "8",
+    "4",
+    "7",
+    "4",
+    "11",
+    "4",
+    "12",
+    "12",
+    "2",
+    "8",
+    "1",
+    "12",
+    "6",
+    "6",
+    "5",
+    "30",
+    "9",
+    "20",
+    "10",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "FASE 3",
+    "5-6-9-10-11-12",
+    "c",
+    "d",
+    "b",
+    "a",
+    "b",
+    "3t",
+    "4t",
+    "1a-2a",
+    "1a-2a",
+    "7s-8s",
+    "TUTTO ROSSO",
+    "LANTERNE",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "TEMPI",
+    "Intersezione: Ponte Garibaldi-Via Arenula - Codice: 01130\nPiani: 1 di 1",
+    "CICLO",
+    "INTERVALLI",
+    "VARIABILE",
+    "1a-2a",
+    "3t",
+    "4t",
+    "7s-8s",
+    "5-6-9-10-11-12",
+    "a",
+    "b",
+    "c-d",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "3",
+    "4",
+    "4",
+    "3",
+    "3",
+    "8",
+    "4",
+    "7",
+    "4",
+    "11",
+    "4",
+    "12",
+    "12",
+    "2",
+    "8",
+    "1",
+    "12",
+    "6",
+    "6",
+    "5",
+    "30",
+    "9",
+    "20",
+    "10",
+    "O.D.L. 02/24/IMR\nLAVORI ESEGUITI IN DATA 09-01-2024\nORDINE SAP: 8305059",
+    "Eseguito modifica a diagramma di fasatura esistente.",
+    "LUNGOTEVERE DE'CENCI",
+    "3t",
+    "pz2",
+    "LUNGOTEVERE DE'CENCI",
+    "VIA ARENULA",
+    "LUNGOTEVERE DEI VALLATI",
+    "6",
+    "a2",
+    "c1",
+    "pz1",
+    "c",
+    "a",
+    "d",
+    "b",
+    "10",
+    "9",
+    "4t",
+    "2a",
+    "7s",
+    "1a",
+    "d1",
+    "12",
+    "11",
+    "c2",
+    "b1",
+    "Pzc1/5",
+    "d2",
+    "pz6",
+    "5",
+    "a1",
+    "plinti per palina 0,60x0,60x0,60",
+    "area di ripristino su marciapiede 56,2 mq.",
+    "plinto per palina 0,60x0,60x0,60",
+    "area di ripristino su marciapiede 9,9 mq",
+    "ripristino con blocchetti rimossi",
+    "plinto per palina 0,60x0,60x0,60",
+    "area di ripristino su marciapiede 22,5 mq.",
+    "O.D.L. 181/24/DIMR\nLAVORI ESEGUITI IN DATA 04-09-2024\nORDINE SAP: 8315391\nRISTRUTTURAZIONE IMPIANTO SEMAFORICO",
+    "-\tSostituito le vecchie lanterne LED 220v dell'impianto con nuove lanterne  \n \tLED 42V per un totale di 10 lanterne veicolari, 2 lanterne tram e 8 lanterne pedonali.\n-\tMontato 8 nuovi pulsanti pedonali completi di dispositivo sonoro NV e lanterne countdown.\n-\tSostituito n°4 paline Ø102.\n-\tMontato nuovo centralino tipo RSC 42v a 36 uscite seriale n°013-04-0524",
+    "8s",
+    "b2",
+    "Pzc2/5",
+    "cd1",
+    "cd3",
+    "cd4",
+    "cd5",
+    "cd6",
+    "cd7",
+    "cd2",
+    "cd1",
+    "cd8",
+    "pz8",
+    "pz3",
+    "pz4",
+    "pz5",
+    "pz7"
+  ],
+  "extraction_warnings": []
+}

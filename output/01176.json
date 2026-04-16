@@ -1,0 +1,108 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01176.dwg",
+  "intersection_name": "VIA NICOLA ZABAGLIA - VIA DI MONTE TESTACCIO",
+  "intersection_id": "01176",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": 7,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 0.8,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 0.8,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 0.7,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 0.4,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 0.7,
+        "description": null
+      },
+      {
+        "id": 6,
+        "name": null,
+        "duration": 0.8,
+        "description": null
+      },
+      {
+        "id": 7,
+        "name": null,
+        "duration": 0.7,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.4,
+            "end_second": 51.0
+          },
+          {
+            "state": "verde",
+            "start_second": 50.2,
+            "end_second": 51.7
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 52.1,
+            "end_second": 53.6
+          },
+          {
+            "state": "verde",
+            "start_second": 52.8,
+            "end_second": 54.3
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "STOP",
+    "BUS",
+    "VIA NICOLA ZABAGLIA",
+    "VIA DI MONTE TESTACCIO",
+    "Particolare 1",
+    "SEGNALETICA LUMINOSA",
+    "l1-l2",
+    "LAMPEGGIATORE A LED\nCON FOTOVOLTAICO",
+    "VIA NICOLA ZABAGLIA",
+    "VIA CAIO CESTIO",
+    "l2",
+    "Particolare 2",
+    "l1"
+  ],
+  "extraction_warnings": []
+}

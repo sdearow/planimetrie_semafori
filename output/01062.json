@@ -1,0 +1,968 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01062.dwg",
+  "intersection_name": "Piazza di San Giovanni in Laterano",
+  "intersection_id": "01062",
+  "signal_plan": {
+    "cycle_time": 21.0,
+    "num_phases": 4,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": "Fase 3a",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": "Fase 4a",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 160.2,
+            "end_second": 164.2
+          },
+          {
+            "state": "verde",
+            "start_second": 160.6,
+            "end_second": 164.6
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 161.0,
+            "end_second": 164.9
+          },
+          {
+            "state": "verde",
+            "start_second": 161.4,
+            "end_second": 165.3
+          }
+        ]
+      },
+      {
+        "id": "cd6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 161.7,
+            "end_second": 165.7
+          },
+          {
+            "state": "verde",
+            "start_second": 162.1,
+            "end_second": 166.1
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 162.5,
+            "end_second": 166.5
+          },
+          {
+            "state": "verde",
+            "start_second": 162.9,
+            "end_second": 166.9
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 163.3,
+            "end_second": 167.3
+          },
+          {
+            "state": "verde",
+            "start_second": 163.7,
+            "end_second": 167.7
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 164.1,
+            "end_second": 168.1
+          },
+          {
+            "state": "verde",
+            "start_second": 164.5,
+            "end_second": 168.5
+          }
+        ]
+      },
+      {
+        "id": "f",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 164.9,
+            "end_second": 168.8
+          },
+          {
+            "state": "verde",
+            "start_second": 165.2,
+            "end_second": 169.2
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 165.6,
+            "end_second": 169.6
+          },
+          {
+            "state": "verde",
+            "start_second": 166.0,
+            "end_second": 170.0
+          }
+        ]
+      },
+      {
+        "id": "SG_9",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 166.4,
+            "end_second": 170.4
+          }
+        ]
+      },
+      {
+        "id": "ripristino tappetino marciapiede 23mq",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 168.3,
+            "end_second": 168.9
+          },
+          {
+            "state": "verde",
+            "start_second": 169.2,
+            "end_second": 169.8
+          },
+          {
+            "state": "verde",
+            "start_second": 170.1,
+            "end_second": 170.7
+          }
+        ]
+      },
+      {
+        "id": "ripristino tappetino marciapiede 23mq",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 171.0,
+            "end_second": 171.6
+          },
+          {
+            "state": "verde",
+            "start_second": 171.9,
+            "end_second": 172.5
+          },
+          {
+            "state": "verde",
+            "start_second": 172.8,
+            "end_second": 173.4
+          }
+        ]
+      },
+      {
+        "id": "ripristino basaltina marciapiede 1mq",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 55.3,
+            "end_second": 59.4
+          },
+          {
+            "state": "verde",
+            "start_second": 56.2,
+            "end_second": 59.9
+          }
+        ]
+      },
+      {
+        "id": "ripristino basaltina marciapiede 1mq",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 54.3,
+            "end_second": 58.4
+          },
+          {
+            "state": "verde",
+            "start_second": 54.8,
+            "end_second": 58.9
+          }
+        ]
+      },
+      {
+        "id": "plinto per palina 0,60x0,60x0,60",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 53.2,
+            "end_second": 57.3
+          },
+          {
+            "state": "verde",
+            "start_second": 53.7,
+            "end_second": 57.8
+          },
+          {
+            "state": "verde",
+            "start_second": 101.6,
+            "end_second": 105.9
+          }
+        ]
+      },
+      {
+        "id": "plinto per palina 0,60x0,60x0,60",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 52.2,
+            "end_second": 56.3
+          },
+          {
+            "state": "verde",
+            "start_second": 52.7,
+            "end_second": 56.8
+          }
+        ]
+      },
+      {
+        "id": "plinto per palina 0,60x0,60x0,60",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 34.3,
+            "end_second": 35.4
+          },
+          {
+            "state": "verde",
+            "start_second": 36.5,
+            "end_second": 37.8
+          },
+          {
+            "state": "verde",
+            "start_second": 51.7,
+            "end_second": 55.8
+          }
+        ]
+      },
+      {
+        "id": "pz10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 50.6,
+            "end_second": 54.7
+          },
+          {
+            "state": "verde",
+            "start_second": 51.2,
+            "end_second": 55.3
+          }
+        ]
+      },
+      {
+        "id": "21",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.6,
+            "end_second": 53.7
+          },
+          {
+            "state": "verde",
+            "start_second": 50.1,
+            "end_second": 54.2
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.6,
+            "end_second": 52.7
+          },
+          {
+            "state": "verde",
+            "start_second": 49.1,
+            "end_second": 53.2
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 47.5,
+            "end_second": 51.6
+          },
+          {
+            "state": "verde",
+            "start_second": 48.1,
+            "end_second": 52.2
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 46.5,
+            "end_second": 50.6
+          },
+          {
+            "state": "verde",
+            "start_second": 47.0,
+            "end_second": 51.1
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 45.5,
+            "end_second": 49.6
+          },
+          {
+            "state": "verde",
+            "start_second": 46.0,
+            "end_second": 50.1
+          }
+        ]
+      },
+      {
+        "id": "SG_23",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 97.7,
+            "end_second": 100.2
+          }
+        ]
+      },
+      {
+        "id": "3-4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 300.4,
+            "end_second": 394.9
+          },
+          {
+            "state": "verde",
+            "start_second": 300.4,
+            "end_second": 394.9
+          }
+        ]
+      },
+      {
+        "id": "12d",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 297.9,
+            "end_second": 393.9
+          },
+          {
+            "state": "verde",
+            "start_second": 459.9,
+            "end_second": 555.9
+          }
+        ]
+      },
+      {
+        "id": "SG_26",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 45.4,
+            "end_second": 47.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tle lanterne 1-2-3-4 sono sempre sul verde in assenza di chiamata del pedonale E\n \t\tle lanterne 5a-6a-7a sono sempre sul verde in assenza di chiamata del pedonale F",
+    "Note:\t\tle lanterne 1-2-3-4 sono sempre sul verde in assenza di chiamata del pedonale E\n \t\tle lanterne 5a-6a-7a sono sempre sul verde in assenza di chiamata del pedonale F",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "a",
+    "3-4",
+    "1-2",
+    "5a-6a-7a",
+    "3-4",
+    "1-2",
+    "d",
+    "19-20",
+    "14s-16s-27s",
+    "e",
+    "f",
+    "b",
+    "c",
+    "12d",
+    "5a-6a-7a",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 3a",
+    "FASE 3b",
+    "10-11-18",
+    "8-9-22",
+    "5a-6a-7a",
+    "15a-17a",
+    "FASE 2",
+    "FASE 1",
+    "10-11-18",
+    "8-9-22",
+    "3-4",
+    "1-2",
+    "a",
+    "25d-26d",
+    "25d-26d",
+    "25d-26d",
+    "23a-24a",
+    "SEGNALETICA LUMINOSA",
+    "pc4",
+    "l1",
+    "O.D.L. 29/21/IMR\nLAVORI ESEGUITI IN DATA 06-04-2021\nORDINE SAP: 8258540",
+    "LANTERNE",
+    "Note:\t\tle lanterne 1-2-3-4 sono sempre sul verde in assenza di chiamata del pedonale E\n \t\tle lanterne 5a-6a-7a sono sempre sul verde in assenza di chiamata del pedonale F",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Piazza di San Giovanni in Laterano - Codice: 01062\nPiani: 1 di 1",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "7",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "15a-17a",
+    "23a-24a",
+    "25d-26d",
+    "1-2",
+    "3-4",
+    "12d",
+    "19-20",
+    "14s-16s-27s",
+    "5a-6a-7a",
+    "8-9-10-11-18-22",
+    "f",
+    "b",
+    "c-d",
+    "e",
+    "a",
+    "1",
+    "21",
+    "2",
+    "16",
+    "INTERVALLI",
+    "125''",
+    "3",
+    "4",
+    "4",
+    "1",
+    "5",
+    "3",
+    "6",
+    "6",
+    "7",
+    "28",
+    "8",
+    "4",
+    "9",
+    "1",
+    "10",
+    "4",
+    "11",
+    "6",
+    "12",
+    "9",
+    "13",
+    "5",
+    "14",
+    "2",
+    "15",
+    "8",
+    "16",
+    "4",
+    "17",
+    "2",
+    "18",
+    "1",
+    "LANTERNE",
+    "Note:\t\tle lanterne 1-2-3-4 sono sempre sul verde in assenza di chiamata del pedonale E\n \t\tle lanterne 5a-6a-7a sono sempre sul verde in assenza di chiamata del pedonale F",
+    "TEMPI",
+    "Intersezione: Piazza di San Giovanni in Laterano - Codice: 01062\nPiani: 1 di 1",
+    "CICLO",
+    "15a-17a",
+    "23s-24s",
+    "25a-26a",
+    "1-2",
+    "3-4",
+    "12d",
+    "19-20",
+    "14s-16s-27s",
+    "5a-6a-7a",
+    "8-9-10-11-18-22",
+    "f",
+    "b",
+    "c-d",
+    "e",
+    "a",
+    "2",
+    "3",
+    "2",
+    "16",
+    "3",
+    "4",
+    "4",
+    "1",
+    "5",
+    "3",
+    "6",
+    "6",
+    "7",
+    "28",
+    "8",
+    "4",
+    "9",
+    "1",
+    "10",
+    "4",
+    "11",
+    "6",
+    "13",
+    "2",
+    "14",
+    "8",
+    "15",
+    "4",
+    "16",
+    "3",
+    "1",
+    "22",
+    "12",
+    "14",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "7",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "INTERVALLI",
+    "126''",
+    "O.D.L. 50/25/IMR\nLAVORI ESEGUITI IN DATA 23-03-2025\nORDINE SAP: 8330654",
+    "O.D.L. 427/23/IMR\nLAVORI TERMINATI IN DATA 15-12-2023\nORDINE SAP: 8302513\nESEGUITO RISTRUTTURAZIONE IMPIANTO SEMAFORICO\nPER RIPRISTINO FUNZIONALITA' IMPIANTO",
+    "Smontato UTT n°9208 e montato UTT n°9109.",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterne veicolare 23a, pedonale d1 tipo LED 42v\npulsante pedonale e relativo dispositivo sonoro.",
+    "VIA MERULANA",
+    "19",
+    "20",
+    "Pzc1/3",
+    "c1",
+    "23a",
+    "22",
+    "c2",
+    "d1",
+    "pz8",
+    "pz7",
+    "d",
+    "Pzc3/5",
+    "24a",
+    "25d",
+    "26d",
+    "pz1",
+    "b1",
+    "GALLERIA SERVIZI",
+    "18",
+    "pz2",
+    "14s",
+    "15a",
+    "17a",
+    "16s",
+    "a2",
+    "pz3",
+    "a1",
+    "pz4",
+    "12d",
+    "11",
+    "Alimentazione A.C.E.A",
+    "6a",
+    "5a",
+    "f1",
+    "Pzc2/3",
+    "pz5",
+    "f2",
+    "7a",
+    "GALLERIA SERVIZI",
+    "f",
+    "27s",
+    "pz6",
+    "1",
+    "2",
+    "Pzc4/3",
+    "4",
+    "Pzc3/3",
+    "3",
+    "Armadio UTT",
+    "pc1",
+    "BUS",
+    "BUS",
+    "e",
+    "plinto per palina 0,60x0,60x0,60",
+    "plinto per PS 1,40x1,20x1,00",
+    "basamento armadio 0,70x0,50x0,40",
+    "plinto per PS 1,40x1,20x1,00",
+    "plinto per palina 0,60x0,60x0,60",
+    "ripristino tappetino marciapiede 23mq",
+    "ripristino tappetino marciapiede 4mq",
+    "ripristino tappetino marciapiede 2mq",
+    "ripristino basaltina marciapiede 22mq",
+    "ripristino basaltina marciapiede 1mq",
+    "ripristino basaltina marciapiede 10mq",
+    "plinto per palina 0,60x0,60x0,60",
+    "23a",
+    "d1",
+    "pz7",
+    "LANTERNE",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Piazza di San Giovanni in Laterano - Codice: 01062\nPiani: 1 di 1",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "7",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "15a-17a",
+    "23a-24a",
+    "25d-26d",
+    "1-2",
+    "3-4",
+    "12d",
+    "19-20-21",
+    "14s-16s-27s",
+    "5a-6a-7a",
+    "8-9-10-11-18-22",
+    "f",
+    "b",
+    "c-d",
+    "e",
+    "a",
+    "2",
+    "4",
+    "4",
+    "4",
+    "5",
+    "4",
+    "8",
+    "4",
+    "9",
+    "2",
+    "10",
+    "4",
+    "11",
+    "2",
+    "1",
+    "18",
+    "3",
+    "14",
+    "6",
+    "10",
+    "7",
+    "30",
+    "12",
+    "10",
+    "13",
+    "12",
+    "14",
+    "4",
+    "15",
+    "2",
+    "16",
+    "8",
+    "17",
+    "4",
+    "18",
+    "4",
+    "INTERVALLI",
+    "140''",
+    "3-4",
+    "1-2",
+    "5a-6a-7a",
+    "f",
+    "b",
+    "5a-6a-7a",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 3",
+    "FASE 4a",
+    "10-11-18",
+    "8-9-22",
+    "5a-6a-7a",
+    "FASE 2",
+    "FASE 1",
+    "a",
+    "25d-26d",
+    "25d-26d",
+    "23a-24a",
+    "14s-16s-27s",
+    "15a-17a",
+    "12d",
+    "19-20",
+    "3-4",
+    "1-2",
+    "d",
+    "c",
+    "FASE 4b",
+    "10-11-18",
+    "8-9-22",
+    "5a-6a-7a",
+    "3-4",
+    "1-2",
+    "a",
+    "25d-26d",
+    "e",
+    "LANTERNE",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Piazza di San Giovanni in Laterano - Codice: 01062\nPiani: 1 di 1",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9",
+    "10",
+    "7",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "15a-17a",
+    "23a-24a",
+    "25d-26d",
+    "1-2",
+    "3-4",
+    "12d",
+    "19-20-21",
+    "14s-16s-27s",
+    "5a-6a-7a",
+    "8-9-10-11-18-22",
+    "f",
+    "b",
+    "c-d",
+    "e",
+    "a",
+    "2",
+    "4",
+    "4",
+    "4",
+    "5",
+    "4",
+    "8",
+    "4",
+    "9",
+    "2",
+    "10",
+    "4",
+    "11",
+    "2",
+    "1",
+    "18",
+    "3",
+    "14",
+    "6",
+    "10",
+    "7",
+    "30",
+    "12",
+    "10",
+    "13",
+    "12",
+    "14",
+    "4",
+    "15",
+    "2",
+    "16",
+    "8",
+    "17",
+    "4",
+    "18",
+    "4",
+    "INTERVALLI",
+    "140''",
+    "Programmato impianto con nuovo diagramma di fasatura",
+    "Pzc1/5",
+    "21",
+    "pz10",
+    "8",
+    "9",
+    "10",
+    "l1",
+    "Pzc2/5",
+    "cd10",
+    "pz9",
+    "cd1",
+    "d2",
+    "cd2",
+    "cd9",
+    "cd8",
+    "cd7",
+    "cd6",
+    "cd5",
+    "e2",
+    "cd4",
+    "e1",
+    "cd3",
+    "Montato nuovo regolatore SCAE Vega 42v, n°seriale 24475",
+    "cd10",
+    "cd1",
+    "cd2",
+    "cd9",
+    "cd8",
+    "cd7",
+    "cd6",
+    "cd5",
+    "cd4",
+    "cd3"
+  ],
+  "extraction_warnings": []
+}

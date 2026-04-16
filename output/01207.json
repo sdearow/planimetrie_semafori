@@ -1,0 +1,36 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01207.dwg",
+  "intersection_name": "VIA PAOLA - VIA ACCIAIOLI",
+  "intersection_id": "01207",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "TAXI",
+    "ATAC",
+    "ATAC",
+    "ATAC",
+    "ATAC",
+    "ATAC",
+    "ATAC",
+    "TAXI",
+    "ATAC",
+    "VIA PAOLA",
+    "VIA ACCIAIOLI",
+    "CORSO VITTORIO EMANUIELE",
+    "SEGNALETICA LUMINOSA",
+    "l2-l3",
+    "l1",
+    "CORSO VITTORIO EMANUIELE",
+    "l1",
+    "l2",
+    "l3"
+  ],
+  "extraction_warnings": []
+}

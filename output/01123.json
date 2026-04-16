@@ -1,0 +1,281 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01123.dwg",
+  "intersection_name": "VIA XX SETTEMBRE - VIA QUINTINO SELLA",
+  "intersection_id": "01123",
+  "signal_plan": {
+    "cycle_time": 85.0,
+    "num_phases": 7,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 0.5,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 3.6,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 0.5,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 6.1,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 0.3,
+        "description": null
+      },
+      {
+        "id": 6,
+        "name": null,
+        "duration": 0.7,
+        "description": null
+      },
+      {
+        "id": 7,
+        "name": null,
+        "duration": 0.2,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 21.1,
+            "end_second": 21.6
+          },
+          {
+            "state": "rosso",
+            "start_second": 21.1,
+            "end_second": 21.6
+          },
+          {
+            "state": "rosso",
+            "start_second": 21.1,
+            "end_second": 21.6
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 25.2,
+            "end_second": 25.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 25.2,
+            "end_second": 25.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 25.2,
+            "end_second": 25.7
+          }
+        ]
+      },
+      {
+        "id": "galleria PP.SS.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 31.8,
+            "end_second": 32.8
+          }
+        ]
+      },
+      {
+        "id": "galleria PP.SS.",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 32.1,
+            "end_second": 33.0
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "VIA XX SETTEMBRE",
+    "VIA QUINTINO SELLA",
+    "Proprietà privata",
+    "2",
+    "1",
+    "b1",
+    "b",
+    "3",
+    "b2",
+    "7",
+    "c2",
+    "c",
+    "6",
+    "c1",
+    "11",
+    "8",
+    "5",
+    "9",
+    "a1",
+    "a",
+    "10",
+    "a2",
+    "galleria PP.SS.",
+    "civ.39",
+    "civ.38",
+    "civ.37",
+    "GUARDIA DI FINANZA civ. 96",
+    "VIA XX SETTEMBRE",
+    "P1",
+    "P4",
+    "P2",
+    "P3",
+    "P6",
+    "P5",
+    "Proprietà privata",
+    "zona",
+    "traffico limitato",
+    "esclusi",
+    "del settore",
+    "autorizzati",
+    "€ 1,00/ora",
+    "8,00-23,00",
+    "TAXI",
+    "pz4",
+    "pz5",
+    "pz6",
+    "Pzc1/5",
+    "pz1",
+    "pz2",
+    "pz3",
+    "O.D.L. 280/22/IMR\nLAVORI ESEGUITI IN DATA 02-07-2022\nORDINE SAP: 8281523",
+    "Fornitura e posa in opera interruttore MT 6A",
+    "S4",
+    "S3",
+    "S1",
+    "S2",
+    "O.D.L. 169/22/DIMR\nLAVORI ESEGUITI IN DATA 30-07-2022\nORDINE SAP: 8277534\nIMPIANTO CENTRALIZZATO SU SISTEMA TMACS",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "DIAGRAMMA  DI FASATURA",
+    "28",
+    "76\"",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "5",
+    "5-6-7",
+    "1-2-3",
+    "4",
+    "26",
+    "6",
+    "6",
+    "21-12-2007",
+    "a",
+    "b-c",
+    "9-10",
+    "4",
+    "4",
+    "1",
+    "1",
+    "6",
+    "3",
+    "8",
+    "7",
+    "8-11",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "8-11",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "a",
+    "5-6-7",
+    "1-2-3",
+    "b",
+    "c",
+    "9-10",
+    "TUTTO ROSSO",
+    "DIAGRAMMA  DI FASATURA",
+    "35",
+    "85\"",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "5",
+    "5-6-7",
+    "1-2-3",
+    "4",
+    "26",
+    "6",
+    "6",
+    "a",
+    "b-c",
+    "9-10",
+    "4",
+    "4",
+    "2",
+    "2",
+    "6",
+    "3",
+    "8",
+    "7",
+    "8-11",
+    "1 Programma in locale con OFFSET 15 - h24\n-----------------------------------------------------",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "8-11",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "a",
+    "5-6-7",
+    "1-2-3",
+    "b",
+    "c",
+    "9-10",
+    "TUTTO ROSSO",
+    "O.D.L. 245/22/DIMR\nLAVORI ESEGUITI IN DATA 30-07-2022\nORDINE SAP: 8278967",
+    "Eseguito installazione n°2 TVCC con funzionalità di spira virtuale"
+  ],
+  "extraction_warnings": []
+}

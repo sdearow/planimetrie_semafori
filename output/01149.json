@@ -1,0 +1,218 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01149.dwg",
+  "intersection_name": "Via Giovanni Giolitti-Via di Santa Bibiana",
+  "intersection_id": "01149",
+  "signal_plan": {
+    "cycle_time": 113.0,
+    "num_phases": 6,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 0.6,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 0.4,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 1.1,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 0.2,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 109.1,
+        "description": null
+      },
+      {
+        "id": 6,
+        "name": null,
+        "duration": 42.7,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 37.5,
+            "end_second": 39.0
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 36.9,
+            "end_second": 39.2
+          },
+          {
+            "state": "verde",
+            "start_second": 37.9,
+            "end_second": 39.3
+          }
+        ]
+      },
+      {
+        "id": "10t-11t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 148.4,
+            "end_second": 191.1
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tFunzionamento H24\n \t\tIntervalli 3-4-5-6-7-8 soppressi in assenza di chiamata dei pedonali \"b\"-\"c\"-\"d\"\n \t\tIntervalli 9-10-11-12 soppressi in assenza di chiamata del tram e/o del pedonale \"a\"\n \t\tin presenza di chiamata del tram l'intervallo 2 sul piano 0 e sul piano 2 viene \n \t\tsoppresso/tagliato\n\n\t \t\tPiano 1 = Ciclo 113 orario 09:30-23:00 LUN-VEN e orario 07:00-23:00 SAB e DOM \n \t\tdiagramma come sopra\n\t\t \t\tPiano 2 = Ciclo 128 orario 07:00-09:30 LUN-VEN int.1=55 \t\n\t \t\tPiano 3 = Ciclo 93 orario 23:00.07:00 TUTTI I GIORNI - int.1=20"
+  ],
+  "raw_texts": [
+    "VIA GIOVANNI GIOLITTI",
+    "n.c.156",
+    "Chiesa di Santa Bibiana",
+    "VIA CAIROLI",
+    "barriera metallica",
+    "barriera metallica",
+    "Me.Tro",
+    "O.D.L. 206/21/IMR\nLAVORI ESEGUITI IN DATA 27-08-2021\nORDINE SAP: 8266028",
+    "Sostituito palina Ø102 causa incidente.\nSostituito pulsante pedonale e dispositivo sonoro NV, \nrimontato lanterna pedonale \"a2\" esistente.",
+    "P4",
+    "b",
+    "c",
+    "d",
+    "pz8",
+    "a1",
+    "a2",
+    "c2",
+    "s2",
+    "pz1",
+    "P6",
+    "Pzc1/3",
+    "pz4",
+    "pz3",
+    "pz2",
+    "b3",
+    "b4",
+    "pz7",
+    "pz6",
+    "pista ciclabile",
+    "pista ciclabile",
+    "VIA DI SANTA BIBIANA",
+    "9t",
+    "5d",
+    "4d",
+    "10t",
+    "11t",
+    "6d",
+    "P5",
+    "1a",
+    "pz5",
+    "b1",
+    "P1",
+    "c1",
+    "7t",
+    "P3",
+    "8t",
+    "P2",
+    "b2",
+    "2a",
+    "tr1",
+    "s1",
+    "Alimentazione A.C.E.A",
+    "SCHEMI DEI MOVIMENTI",
+    "7t-8t-9t (*)",
+    "10t-11t (*)",
+    "(*) a chiamata",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "(*) sempre verde in assenza di chiamata",
+    "4d-5d-6d",
+    "1a-2a(*)",
+    "4d-5d-6d(*)",
+    "P3",
+    "a",
+    "d(*)",
+    "b(*)",
+    "c(*)",
+    "a (*)",
+    "LANTERNE",
+    "Intersezione: Via Giovanni Giolitti-Via di Santa Bibiana - Codice: 01149\nPiani: 3 di 3",
+    "Note:\t\tFunzionamento H24\n \t\tIntervalli 3-4-5-6-7-8 soppressi in assenza di chiamata dei pedonali \"b\"-\"c\"-\"d\"\n \t\tIntervalli 9-10-11-12 soppressi in assenza di chiamata del tram e/o del pedonale \"a\"\n \t\tin presenza di chiamata del tram l'intervallo 2 sul piano 0 e sul piano 2 viene \n \t\tsoppresso/tagliato\n\n\t \t\tPiano 1 = Ciclo 113 orario 09:30-23:00 LUN-VEN e orario 07:00-23:00 SAB e DOM \n \t\tdiagramma come sopra\n\t\t \t\tPiano 2 = Ciclo 128 orario 07:00-09:30 LUN-VEN int.1=55 \t\n\t \t\tPiano 3 = Ciclo 93 orario 23:00.07:00 TUTTI I GIORNI - int.1=20",
+    "1a-2a",
+    "4d-5d-6d",
+    "7t-8t-9t",
+    "10t-11t",
+    "a",
+    "b",
+    "TEMPI",
+    "CICLO",
+    "2",
+    "25",
+    "1",
+    "2",
+    "3",
+    "4",
+    "Gruppi\ndi segnali",
+    "5",
+    "6",
+    "3",
+    "4",
+    "4",
+    "1",
+    "5",
+    "8",
+    "6",
+    "11",
+    "1",
+    "40",
+    "7",
+    "4",
+    "8",
+    "3",
+    "10",
+    "2",
+    "11",
+    "4",
+    "12",
+    "2",
+    "9",
+    "9",
+    "INTERVALLI",
+    "113''",
+    "FASE 1",
+    "FASE 2",
+    "FASE 3",
+    "(*) a chiamata",
+    "c",
+    "d",
+    "7",
+    "8"
+  ],
+  "extraction_warnings": []
+}

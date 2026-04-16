@@ -1,0 +1,258 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01134.dwg",
+  "intersection_name": "VIA DI SAN BASILIO - VIA VITTORIO VENETO",
+  "intersection_id": "01134",
+  "signal_plan": {
+    "cycle_time": 80.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "cordolo in gomma",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 49.4,
+            "end_second": 56.9
+          },
+          {
+            "state": "verde",
+            "start_second": 68.8,
+            "end_second": 70.5
+          }
+        ]
+      },
+      {
+        "id": "civ 3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 47.7,
+            "end_second": 49.1
+          },
+          {
+            "state": "verde",
+            "start_second": 68.7,
+            "end_second": 69.2
+          },
+          {
+            "state": "verde",
+            "start_second": 68.7,
+            "end_second": 70.0
+          }
+        ]
+      },
+      {
+        "id": "civ 3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 36.0,
+            "end_second": 37.5
+          }
+        ]
+      },
+      {
+        "id": "cordolo in gomma",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 18.5,
+            "end_second": 24.1
+          }
+        ]
+      },
+      {
+        "id": "P6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 60.2,
+            "end_second": 67.8
+          }
+        ]
+      },
+      {
+        "id": "civ 6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 27.7,
+            "end_second": 35.4
+          },
+          {
+            "state": "verde",
+            "start_second": 41.1,
+            "end_second": 42.7
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "FASE 1",
+    "FASE 2",
+    "c",
+    "6ad-7ad",
+    "b",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "Magnetotermico",
+    "Differenziale",
+    "Misura di Terra",
+    "Impianto a Norma CEI 64/8",
+    "Si",
+    "No",
+    "25 A",
+    "W",
+    "X",
+    "Verificato il",
+    "Verificato da",
+    "15",
+    "0,300 A",
+    "24-04-2015",
+    "Impianto di Terra",
+    "VEICOLARI",
+    "PEDONALI",
+    "13-12-2016",
+    "CICLO",
+    "80\"",
+    "32",
+    "TEMPI",
+    "14",
+    "6",
+    "2",
+    "1d-2d",
+    "3-4-5",
+    "1",
+    "6",
+    "2",
+    "5",
+    "3",
+    "7",
+    "INTERVALLI",
+    "a",
+    "b",
+    "DIAGRAMMA DI FASATURA",
+    "LANTERNE",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Prolungabile",
+    "Giallo",
+    "Rosso",
+    "Accesa",
+    "Spenta",
+    "Intervallo",
+    "Freccia Verde",
+    "Freccia Verde",
+    "4",
+    "8",
+    "6ad-7ad",
+    "c",
+    "Metropolitana",
+    "Metropolitana",
+    "VIA DI SAN BASILIO",
+    "VIA VITTORIO VENETO",
+    "PIAZZA BARBERINI",
+    "PIAZZA BARBERINI",
+    "A.C.E.A.",
+    "platano",
+    "Mattonato",
+    "selciato",
+    "civ 17",
+    "civ 18",
+    "civ 19",
+    "civ 20",
+    "civ 21",
+    "civ 21A",
+    "civ 3",
+    "cordolo in gomma",
+    "BUS\nTAXI",
+    "cordolo in gomma",
+    "fermata n.",
+    "TAXI",
+    "corsia protetta",
+    "da cordolo",
+    "in fila",
+    "civ 6",
+    "civ 4",
+    "civ 2c",
+    "civ 2b",
+    "civ 2a",
+    "civ 7",
+    "1d",
+    "2d",
+    "3",
+    "6ad",
+    "7ad",
+    "4",
+    "5",
+    "lp1",
+    "b1",
+    "b2",
+    "a1",
+    "a2",
+    "c2",
+    "c1",
+    "Nicola Pellegrino",
+    "Strumento HIOKI 1998",
+    "matricola NO.0730951",
+    "pz3",
+    "pz4",
+    "pz5",
+    "pz1",
+    "pz2",
+    "Pzc1/5",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "4",
+    "9",
+    "10",
+    "6",
+    "2",
+    "4",
+    "1d-2d",
+    "3-4-5",
+    "platano",
+    "platano",
+    "a",
+    "SEGNALETICA LUMINOSA",
+    "l1",
+    "O.D.L. 90/23/IMR\nLAVORI ESEGUITI IN DATA 24-02-2023\nORDINE SAP: 8291740",
+    "Sostituito centralino esistente con nuovo regolatore semaforica tipo \"A\" 42v."
+  ],
+  "extraction_warnings": []
+}

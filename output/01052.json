@@ -1,0 +1,326 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01052.dwg",
+  "intersection_name": "Piazza di Porta Metronia",
+  "intersection_id": "01052",
+  "signal_plan": {
+    "cycle_time": 140.0,
+    "num_phases": 3,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2a",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": "Fase 3",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "LARGO DELL'AMBA ARADAM",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 105.2,
+            "end_second": 110.0
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 46.4,
+            "end_second": 48.2
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 54.8,
+            "end_second": 62.3
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 40.9,
+            "end_second": 42.6
+          }
+        ]
+      },
+      {
+        "id": "EN124 B125",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 88.1,
+            "end_second": 88.1
+          },
+          {
+            "state": "giallo",
+            "start_second": 88.1,
+            "end_second": 88.1
+          },
+          {
+            "state": "giallo",
+            "start_second": 88.1,
+            "end_second": 88.1
+          }
+        ]
+      },
+      {
+        "id": "9s-10s",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 144.5,
+            "end_second": 194.7
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 93.2,
+            "end_second": 96.6
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "4-5",
+    "a",
+    "1-2",
+    "4-5",
+    "a",
+    "9s-10s",
+    "6-7-8",
+    "c",
+    "11-12-13",
+    "PIAZZA DI PORTA METRONIA",
+    "VIA DELLA NAVICELLA",
+    "VIA DRUSO",
+    "LARGO DELL'AMBA ARADAM",
+    "PIAZZALE METRONIO",
+    "Polizia locale",
+    "ROMA CAPITALE\nDIPARTIMENTO\nTUTELA\nAMBIENTALE",
+    "mattonelle",
+    "amadio",
+    "12",
+    "11",
+    "13",
+    "c1",
+    "1",
+    "c2",
+    "2",
+    "3t",
+    "8",
+    "d2",
+    "d1",
+    "4",
+    "5",
+    "FONDERIE BELLI",
+    "EN124 B125",
+    "EN GJS 500 7",
+    "BOCCA XL",
+    "S",
+    "P",
+    "Q",
+    "R",
+    "FONDERIE BELLI",
+    "EN124 B125",
+    "EN GJS 500 7",
+    "BOCCA XL",
+    "S",
+    "P",
+    "Q",
+    "R",
+    "FONDERIE BELLI",
+    "EN124 B125",
+    "EN GJS 500 7",
+    "BOCCA XL",
+    "S",
+    "P",
+    "Q",
+    "R",
+    "9s",
+    "10s",
+    "7",
+    "6",
+    "a2",
+    "a1",
+    "b1",
+    "b2",
+    "Pt1",
+    "Pt2",
+    "Pt3",
+    "Pt4",
+    "Pt5",
+    "Pt6",
+    "Pt7",
+    "Pt8",
+    "cd8",
+    "cd7",
+    "cd6",
+    "cd5",
+    "cd4",
+    "cd3",
+    "cd2",
+    "cd1",
+    "3t",
+    "b",
+    "b",
+    "d",
+    "9s-10s",
+    "6-7-8",
+    "Pzc2/5",
+    "pz1",
+    "pz4",
+    "pz6",
+    "pz9",
+    "pz11",
+    "pz12",
+    "pz13",
+    "pz1",
+    "pz2",
+    "pz5",
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5",
+    "l6",
+    "pz7",
+    "pz8",
+    "pz10",
+    "Pzc1/5",
+    "pz3",
+    "pz14",
+    "pz15",
+    "mattonelle",
+    "amadio",
+    "1",
+    "2",
+    "Pt1",
+    "c1",
+    "c2",
+    "l4",
+    "O.D.L. 92/22/IMR\nLAVORI ESEGUITI IN DATA 28-03-2022\nORDINE SAP: 8275312",
+    "-\tSostituito 2 dispositivi acustici per non vedenti;\n-\tSostituito pulsante touch Pt1;\n-\tSostituito L.V. 3c diam 200 LED 42V n.1 e n. 2\n-\tSostituito L. ped 3c diam 200 LED 42V c1 e c2\n-\tSostituito L. 1c diam 200 LED 42V lp4\n-\tTOLTA CAVO CABLAGGIO PIASTRE LUMINOSE;",
+    "Riprogrammato impianto con diagramma di fasatura esistente.",
+    "O.D.L. 270/22/IMR\nLAVORI ESEGUITI IN DATA 02-07-2022\nORDINE SAP: 8281484",
+    "Fornitura e posa in opera interruttore MT 6A",
+    "O.D.L. 369/22/IMR\nLAVORI ESEGUITI IN DATA 03-02-2023\nORDINE SAP: 8286646\nIMPIANTO CENTRALIZZATO SU SISTEMA TMACS",
+    "Intersezione: Piazza di Porta Metronia - Codice: 01052\nPiani: 1 di 1",
+    "LANTERNE",
+    "INTERVALLI",
+    "Gruppi\ndi segnali",
+    "1-2",
+    "6-7-8",
+    "9s-10s",
+    "11-12-13",
+    "a",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "b",
+    "8",
+    "9",
+    "10",
+    "c",
+    "d",
+    "4-5",
+    "3t",
+    "140''",
+    "TEMPI",
+    "CICLO",
+    "2",
+    "10",
+    "3",
+    "4",
+    "1",
+    "54",
+    "4",
+    "10",
+    "5",
+    "4",
+    "6",
+    "3",
+    "7",
+    "10",
+    "8",
+    "10",
+    "9",
+    "4",
+    "10",
+    "4",
+    "2",
+    "11",
+    "12",
+    "10",
+    "13",
+    "9",
+    "14",
+    "4",
+    "2",
+    "15",
+    "FASE 1",
+    "FASE 1a",
+    "FASE 2a",
+    "FASE 3",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "SEGNALETICA LUMINOSA",
+    "l3-l4",
+    "l1-l2",
+    "l5-l6"
+  ],
+  "extraction_warnings": []
+}

@@ -1,0 +1,103 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01110.dwg",
+  "intersection_name": "VIA MAMIANI - VIA FILIPPO TURATI",
+  "intersection_id": "01110",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": 3,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 0.3,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 20.4,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 1.8,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 61.0,
+            "end_second": 62.8
+          }
+        ]
+      },
+      {
+        "id": "VIA MAMIANI",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 40.3,
+            "end_second": 40.6
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "VIA MAMIANI",
+    "VIA FILIPPO TURATI",
+    "A.C.E.A.",
+    "3",
+    "b2",
+    "d1",
+    "b1",
+    "b",
+    "7",
+    "d2",
+    "a2",
+    "a",
+    "a1",
+    "c",
+    "2",
+    "1",
+    "c1",
+    "c2",
+    "VIA MAMIANI",
+    "DIAGRAMMA DI FASATURA",
+    "SEMAFORO A LAMPEGGIO",
+    "SCHEMI DEI MOVIMENTI",
+    "SEMAFORO A LAMPEGGIO",
+    "esclusi",
+    "del settore",
+    "autorizzati",
+    "€ 1,00/ora",
+    "8,00-23,00",
+    "esclusi",
+    "del settore",
+    "autorizzati",
+    "€ 1,00/ora",
+    "8,00-23,00",
+    "pz2",
+    "pz3",
+    "pz1",
+    "pz5",
+    "pz1",
+    "O.D.L. 388/22/IMR\nLAVORI ESEGUITI IN DATA 29-07-2022\nORDINE SAP: 8286663",
+    "Sostituito palina Ø102 corrosa.",
+    "O.D.L. 138/25/IMR\nLAVORI ESEGUITI IN DATA 25-08-2025\nORDINE SAP: 8341189",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterna veicolare 3, pedonale \nb2 tipo incandescenza"
+  ],
+  "extraction_warnings": []
+}

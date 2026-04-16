@@ -1,0 +1,377 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01225.dwg",
+  "intersection_name": "Fori Imperiali - uscita METRO B - Piazza del Colosseo",
+  "intersection_id": "01225",
+  "signal_plan": {
+    "cycle_time": 86.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 10.1,
+            "end_second": 21.7
+          }
+        ]
+      },
+      {
+        "id": "pz3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 24.6,
+            "end_second": 29.0
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 24.7,
+            "end_second": 29.1
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 24.3,
+            "end_second": 28.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 24.4,
+            "end_second": 28.8
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 4.9,
+            "end_second": 23.5
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 24.2,
+            "end_second": 28.5
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 23.9,
+            "end_second": 28.3
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 24.0,
+            "end_second": 28.4
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 23.6,
+            "end_second": 28.0
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 23.7,
+            "end_second": 28.1
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 23.4,
+            "end_second": 27.8
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 28.7,
+            "end_second": 53.8
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 23.3,
+            "end_second": 27.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 78.3,
+            "end_second": 82.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 78.4,
+            "end_second": 82.8
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 23.0,
+            "end_second": 27.4
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 23.1,
+            "end_second": 27.5
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 78.2,
+            "end_second": 82.6
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 53.7,
+            "end_second": 81.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 77.9,
+            "end_second": 82.3
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 78.0,
+            "end_second": 82.4
+          }
+        ]
+      },
+      {
+        "id": "SG_11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 77.3,
+            "end_second": 81.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 77.4,
+            "end_second": 81.8
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 77.1,
+            "end_second": 81.5
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 81.4,
+            "end_second": 109.4
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 76.8,
+            "end_second": 81.2
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 77.0,
+            "end_second": 81.4
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tIn assenza di chiamata pedonale il diagramma resta in attesa alla fine del passo 1\n \t\ti passaggi pedonali \"a\" e \"b\" aprono sempre insieme"
+  ],
+  "raw_texts": [
+    "FASE 1a",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "Intersezione: Fori Imperiali - uscita METRO B - Piazza del Colosseo - Codice: 01225\nPiani: 1 di 1",
+    "LANTERNE",
+    "INTERVALLI",
+    "Gruppi\ndi segnali",
+    "1-2",
+    "7-8",
+    "a",
+    "b",
+    "Note:\t\tIn assenza di chiamata pedonale il diagramma resta in attesa alla fine del passo 1\n \t\ti passaggi pedonali \"a\" e \"b\" aprono sempre insieme",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "5-6",
+    "3-4",
+    "TEMPI",
+    "CICLO",
+    "2",
+    "4",
+    "3",
+    "4",
+    "4",
+    "4",
+    "1",
+    "42",
+    "5",
+    "2",
+    "6",
+    "14",
+    "7",
+    "14",
+    "8",
+    "2",
+    "7-8 (*)",
+    "5-6 (*)",
+    "3-4 (*)",
+    "1-2 (*)",
+    "FASE 1b",
+    "TUTTO ROSSO",
+    "b (*)",
+    "a (*)",
+    "a chiamata (*)",
+    "O.D.L. 48/25/DNI\nLAVORI TERMINATI IN DATA 07-04-2025\nORDINE SAP: 8330655\nNUOVO IMPIANTO SEMAFORICO PEDONALE",
+    "86''",
+    "sempre verde in assenza di chiamata (*)",
+    "a chiamata (*)",
+    "8",
+    "2",
+    "Verso punto di consegna elettrico",
+    "Via Labicana",
+    "Largo C. Ricci",
+    "7",
+    "b",
+    "6",
+    "5",
+    "a",
+    "4",
+    "3",
+    "1",
+    "pz1",
+    "pz2",
+    "pz3",
+    "pz4",
+    "pz5",
+    "pz6",
+    "pz7",
+    "pz8",
+    "5-6 (*)",
+    "3-4 (*)",
+    "PIAZZA DEL COLOSSEO",
+    "VIA DEI VERBITI",
+    "VIA DEI FORI IMPERIALI",
+    "VIA DEI FORI IMPERIALI",
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "cd4",
+    "cd3",
+    "cd2",
+    "cd1",
+    "8",
+    "2",
+    "7",
+    "b",
+    "6",
+    "5",
+    "a",
+    "4",
+    "3",
+    "1",
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "cd4",
+    "cd3",
+    "cd2",
+    "cd1",
+    "pz1",
+    "pz2",
+    "pz3",
+    "pz4",
+    "pz5",
+    "pz6",
+    "pz7",
+    "pz8"
+  ],
+  "extraction_warnings": []
+}

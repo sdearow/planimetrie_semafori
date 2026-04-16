@@ -1,0 +1,11 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01220.dwg",
+  "intersection_name": null,
+  "intersection_id": null,
+  "signal_plan": null,
+  "notes": [],
+  "raw_texts": [],
+  "extraction_warnings": [
+    "Lettura DXF fallita: DXFStructureError: missing ENDSEC tag."
+  ]
+}

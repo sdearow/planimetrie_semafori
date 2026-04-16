@@ -1,0 +1,95 @@
+{
+  "total_files": 9,
+  "intersections": [
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01216.dwg",
+      "intersection_name": null,
+      "intersection_id": "01216",
+      "cycle_time": 83.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01218.dwg",
+      "intersection_name": "Via Merulana-Via Machiavelli",
+      "intersection_id": "01218",
+      "cycle_time": 100.0,
+      "num_phases": 2,
+      "num_signal_groups": 1,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01219.dwg",
+      "intersection_name": "Piazza del Colosseo - Via dei Fori Imperiali - Lato Via Cavour",
+      "intersection_id": "01219",
+      "cycle_time": 83.0,
+      "num_phases": 1,
+      "num_signal_groups": 6,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01220.dwg",
+      "intersection_name": null,
+      "intersection_id": null,
+      "cycle_time": null,
+      "num_phases": null,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 1
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01221.dwg",
+      "intersection_name": "Piazza Venezia-Via del Corso-Via del Plebiscito",
+      "intersection_id": "01121",
+      "cycle_time": 45.0,
+      "num_phases": 3,
+      "num_signal_groups": 16,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01222.dwg",
+      "intersection_name": "Via Sicilia-Via Lucania",
+      "intersection_id": "01222",
+      "cycle_time": 44.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 2,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01223.dwg",
+      "intersection_name": null,
+      "intersection_id": "01223",
+      "cycle_time": null,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 0,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01224.dwg",
+      "intersection_name": "Via Cernaia-Via Pastrengo",
+      "intersection_id": "01223",
+      "cycle_time": 120.0,
+      "num_phases": 2,
+      "num_signal_groups": 0,
+      "notes_count": 1,
+      "warnings_count": 0
+    },
+    {
+      "source_file": "/home/user/planimetrie_semafori/dwg/01225.dwg",
+      "intersection_name": "Fori Imperiali - uscita METRO B - Piazza del Colosseo",
+      "intersection_id": "01225",
+      "cycle_time": 86.0,
+      "num_phases": 2,
+      "num_signal_groups": 13,
+      "notes_count": 1,
+      "warnings_count": 0
+    }
+  ]
+}

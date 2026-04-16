@@ -9,8 +9,7 @@ build/
 
 # File convertiti intermedi (rigenerabili, non tracciati)
 dxf_cache/
-
-# I risultati finali (output/ e pdf_output/) sono tracciati dal workflow CI
+output/*.dxf
 
 # Virtual environment
 .venv/

@@ -1,0 +1,504 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01118.dwg",
+  "intersection_name": "C.so Vittorio Emanuele II-P.za S.Andrea della Valle",
+  "intersection_id": "01118",
+  "signal_plan": {
+    "cycle_time": 93.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 52.8,
+            "end_second": 63.4
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.5,
+            "end_second": 52.6
+          }
+        ]
+      },
+      {
+        "id": "pz6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.6,
+            "end_second": 52.7
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.7,
+            "end_second": 52.7
+          }
+        ]
+      },
+      {
+        "id": "SG_5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.7,
+            "end_second": 52.8
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.8,
+            "end_second": 52.9
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.9,
+            "end_second": 53.0
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.9,
+            "end_second": 53.0
+          }
+        ]
+      },
+      {
+        "id": "SG_9",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.0,
+            "end_second": 53.1
+          }
+        ]
+      },
+      {
+        "id": "SG_10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.1,
+            "end_second": 53.2
+          }
+        ]
+      },
+      {
+        "id": "SG_11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.2,
+            "end_second": 53.3
+          }
+        ]
+      },
+      {
+        "id": "SG_12",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.2,
+            "end_second": 53.3
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.3,
+            "end_second": 53.4
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.4,
+            "end_second": 53.5
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.5,
+            "end_second": 53.5
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.5,
+            "end_second": 53.6
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.6,
+            "end_second": 53.7
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.7,
+            "end_second": 53.8
+          },
+          {
+            "state": "verde",
+            "start_second": 49.7,
+            "end_second": 53.8
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 243.3,
+            "end_second": 279.3
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t1 Piano H24\n \t\tOffset=20"
+  ],
+  "raw_texts": [
+    "DIAGRAMMA DI FASATURA",
+    "VEICOLARI",
+    "PEDONALI",
+    "16-01-2018",
+    "CICLO",
+    "93\"",
+    "55",
+    "TEMPI",
+    "2",
+    "5",
+    "11-12",
+    "7-8-9",
+    "1",
+    "5",
+    "2",
+    "4",
+    "3",
+    "10",
+    "1",
+    "4",
+    "6",
+    "7",
+    "10",
+    "INTERVALLI",
+    "a-b",
+    "LANTERNE",
+    "8",
+    "9",
+    "8",
+    "1",
+    "4",
+    "3",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Prolungabile",
+    "Giallo",
+    "Rosso",
+    "Accesa",
+    "Spenta",
+    "Intervallo",
+    "Freccia Verde",
+    "Freccia Verde",
+    "d",
+    "c",
+    "IMPIANTO IN SINCRO",
+    "a",
+    "b",
+    "d",
+    "7-8-9",
+    "11-12",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "O.D.L. 328/21/DNI\nLAVORI ESEGUITI IN DATA 18-08-2021\nORDINE SAP: 8269043",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: C.so Vittorio Emanuele II-P.za S.Andrea della Valle - Codice: 01118\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\t1 Piano H24\n \t\tOffset=20",
+    "1-2-3",
+    "5-6",
+    "1",
+    "2",
+    "3",
+    "96''",
+    "1",
+    "50",
+    "7-8-9",
+    "11-12",
+    "a-b",
+    "d",
+    "c",
+    "3",
+    "4",
+    "Lanterne",
+    "Gr.",
+    "Ch.",
+    "Giallo",
+    "4",
+    "Piani (Centralizzato)",
+    "99",
+    "Tempi in locale",
+    "Tempi variabili priorità trasporto pubblico",
+    "H24",
+    "Tempi minimi",
+    "Tempi medi",
+    "Tempi massimi",
+    "4",
+    "4",
+    "0",
+    "0",
+    "4",
+    "5",
+    "0",
+    "0",
+    "0",
+    "1",
+    "2",
+    "3",
+    "1",
+    "14",
+    "0",
+    "7",
+    "0",
+    "6",
+    "4",
+    "14",
+    "14",
+    "1-2-3",
+    "5-6",
+    "7-8-9",
+    "11-12",
+    "a-b",
+    "d",
+    "c",
+    "Intersezione: Corso Vittorio Emanuele II - Piazza Sant'Andrea della Valle - Codice: 01118\nPiani: 1 di 1",
+    "1-2-3",
+    "5-6",
+    "c",
+    "2",
+    "10",
+    "4",
+    "2",
+    "5",
+    "14",
+    "7",
+    "4",
+    "6",
+    "10",
+    "8",
+    "2",
+    "4",
+    "5",
+    "6",
+    "7",
+    "4",
+    "2",
+    "50",
+    "4",
+    "10",
+    "2",
+    "14",
+    "10",
+    "FASE 1",
+    "18",
+    "54",
+    "90",
+    "57",
+    "FASE 1",
+    "12",
+    "12",
+    "12",
+    "12",
+    "FASE 1",
+    "18",
+    "24",
+    "51",
+    "18",
+    "FASE 1",
+    "12",
+    "12",
+    "12",
+    "12",
+    "O.D.L. 279/22/IMR\nLAVORI ESEGUITI IN DATA 24-08-2022\nORDINE SAP: 8281664",
+    "O.D.L. 275/22/IMR\nLAVORI ESEGUITI IN DATA 02-07-2022\nORDINE SAP: 8281519",
+    "O.D.L. 158/22/DIMR\nLAVORI ESEGUITI IN DATA 30-07-2022\nORDINE SAP: 8277523\nCENTRALIZZATO IMPIANTO SU SISTEMA OMNIA",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "TUTTO ROSSO",
+    "1-2-3",
+    "5-6",
+    "a",
+    "b",
+    "d",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "11-12",
+    "c",
+    "7-8-9",
+    "Sostituito palo a sbraccio da 3mt. corroso.",
+    "Installato nuovo sensore laser per conteggio veicoli.",
+    "Fornitura e posa in opera interruttore MT 6A",
+    "CHIESA DI SANT'ANDREA DELLA VALLE",
+    "PIAZZA SANT'ANDREA DELLA VALLE",
+    "PIAZZA VIDONI",
+    "7",
+    "8",
+    "c2",
+    "Pzc2/3",
+    "9",
+    "b1",
+    "b",
+    "a2",
+    "pz1",
+    "a1",
+    "cont.",
+    "LASER",
+    "cont.",
+    "1",
+    "2",
+    "Pzc1/3",
+    "a",
+    "c",
+    "3",
+    "pz6",
+    "c1",
+    "6",
+    "pz2",
+    "11",
+    "d1",
+    "d",
+    "12",
+    "d2",
+    "5",
+    "pz5",
+    "pz4",
+    "VIA DEI CHIAVARI",
+    "CORSO VITTORIO EMANUELE II",
+    "CORSO VITTORIO EMANUELE II",
+    "pz3",
+    "O.D.L. 27/25/IMR\nLAVORI TERMINATI IN DATA 03-02-2025\nORDINE SAP: 8328583\nMONTATO 6 LANTERNE COUNTDOWN",
+    "cd2",
+    "cd3",
+    "cd5",
+    "cd6",
+    "cd2",
+    "cd3",
+    "cd5",
+    "cd6",
+    "cd1",
+    "cd1",
+    "b2",
+    "cd4",
+    "cd4"
+  ],
+  "extraction_warnings": []
+}

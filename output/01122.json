@@ -1,0 +1,197 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01122.dwg",
+  "intersection_name": "VIA PIEMONTE - VIA SICILIA",
+  "intersection_id": "01122",
+  "signal_plan": {
+    "cycle_time": 73.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "c1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 48.3,
+            "end_second": 49.2
+          }
+        ]
+      },
+      {
+        "id": "n.c. 62",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 28.3,
+            "end_second": 29.3
+          }
+        ]
+      },
+      {
+        "id": "d",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 49.8,
+            "end_second": 50.8
+          }
+        ]
+      },
+      {
+        "id": "d2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 44.9,
+            "end_second": 46.4
+          },
+          {
+            "state": "verde",
+            "start_second": 44.9,
+            "end_second": 46.4
+          }
+        ]
+      },
+      {
+        "id": "d1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 42.6,
+            "end_second": 46.0
+          },
+          {
+            "state": "verde",
+            "start_second": 42.6,
+            "end_second": 46.0
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 34.7,
+            "end_second": 36.2
+          },
+          {
+            "state": "verde",
+            "start_second": 34.7,
+            "end_second": 36.2
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "VIA PIEMONTE",
+    "VIA SICILIA",
+    "2",
+    "1",
+    "d2",
+    "Pzc1/3",
+    "d1",
+    "3",
+    "d",
+    "b1",
+    "b",
+    "b2",
+    "7",
+    "c1",
+    "c",
+    "c2",
+    "5",
+    "a1",
+    "a2",
+    "6",
+    "a",
+    "n.c. 62",
+    "VIA SICILIA",
+    "VIA PIEMONTE",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "73\"",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "5-6-7",
+    "1-2-3",
+    "4",
+    "01-02-2016",
+    "a-b",
+    "c-d",
+    "DIAGRAMMA DI FASATURA",
+    "5",
+    "6",
+    "7",
+    "8",
+    "31",
+    "7",
+    "4",
+    "1",
+    "19",
+    "6",
+    "4",
+    "1",
+    "\"IN SINCRO CON BONCOMPAGNI\"",
+    "SCHEMI DEI MOVIMENTI",
+    "b",
+    "1-2-3",
+    "a",
+    "FASE 1",
+    "FASE 2",
+    "d",
+    "5-6-7",
+    "c",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "pz2",
+    "pz1",
+    "pz3",
+    "pz4",
+    "pz5",
+    "pz6",
+    "pz7"
+  ],
+  "extraction_warnings": []
+}

@@ -1,0 +1,153 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01208.dwg",
+  "intersection_name": "LUNGOTEVERE TESTACCIO - VIA RUBATTINO",
+  "intersection_id": "01208",
+  "signal_plan": {
+    "cycle_time": 80.0,
+    "num_phases": 2,
+    "phases": [],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 30.0,
+            "end_second": 31.7
+          },
+          {
+            "state": "verde",
+            "start_second": 32.7,
+            "end_second": 34.1
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 36.6,
+            "end_second": 37.9
+          }
+        ]
+      },
+      {
+        "id": "Pzc2/5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 31.5,
+            "end_second": 32.9
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 21.6,
+            "end_second": 23.4
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "LUNGOTEVERE TESTACCIO",
+    "VIA RUBATTINO",
+    "9",
+    "8",
+    "4",
+    "5",
+    "1",
+    "2",
+    "6",
+    "7",
+    "civ.10",
+    "ciclabile",
+    "parcheggio",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "DIAGRAMMA DI FASATURA",
+    "41",
+    "80''",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "16-11-2010",
+    "a-10c-11c",
+    "1-2-3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "4-5-6",
+    "7-8-9",
+    "b-12c-13c",
+    "9",
+    "4",
+    "1",
+    "8",
+    "12",
+    "4",
+    "1",
+    "a chiamata",
+    "1-2-3 (*)",
+    "4-5-6(*)",
+    "b-12c-13c(*)",
+    "TUTTO ROSSO",
+    "SCHEMI DEI MOVIMENTI",
+    "(*) sempre verde in assenza di chiamata",
+    "a chiamata",
+    "Prolungamento",
+    "tr1",
+    "Pzc2/5",
+    "pz2",
+    "Pzc1/3",
+    "Pzc1/5",
+    "pz1",
+    "b",
+    "a",
+    "a2",
+    "a1",
+    "b2",
+    "b1",
+    "10C",
+    "11C",
+    "12C",
+    "13C",
+    "3",
+    "a-10c-11c(*)",
+    "(*) a chiamata",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "7-8-9"
+  ],
+  "extraction_warnings": []
+}

@@ -1,0 +1,247 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01153.dwg",
+  "intersection_name": "V.le delle Terme di Caracalla-L.go Vittime del Terrorismo",
+  "intersection_id": "01153",
+  "signal_plan": {
+    "cycle_time": 110.0,
+    "num_phases": 1,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 101.3,
+            "end_second": 109.8
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 111.0,
+            "end_second": 119.9
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 83.8,
+            "end_second": 84.2
+          },
+          {
+            "state": "verde",
+            "start_second": 89.1,
+            "end_second": 90.0
+          },
+          {
+            "state": "verde",
+            "start_second": 137.8,
+            "end_second": 138.3
+          },
+          {
+            "state": "verde",
+            "start_second": 143.2,
+            "end_second": 144.1
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 82.4,
+            "end_second": 82.8
+          },
+          {
+            "state": "verde",
+            "start_second": 136.4,
+            "end_second": 136.9
+          }
+        ]
+      },
+      {
+        "id": "d-v(*)",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 90.1,
+            "end_second": 90.6
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 86.5,
+            "end_second": 87.0
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tPiano 1 = Ciclo 110 orario 21.30-14.30 DIAGRAMMA COME SOPRA\t\n\t \t\tPiano 2 = Ciclo 110 orario 14.30-21.30 passo4=28 ; passo8=20\n \t\tLe Lanterne 10-11-12-13-14-15 permangono sul verde in assenza \n \t\tdi chiamata degli attraversamenti \"d\" e/o \"v\".\n \t\tVITTIME DEL TERRORISMO CON PORTA CAPENA VERDE E VERDE"
+  ],
+  "raw_texts": [
+    "SEGNALETICA LUMINOSA",
+    "l1-l2-l3",
+    "l4-l5-l6-l7-l8",
+    "FASE 1",
+    "FASE 1a",
+    "FASE 1b",
+    "(*) a chiamata",
+    "d-v(*)",
+    "a",
+    "5-6-7",
+    "3-4",
+    "1-2",
+    "5-6-7",
+    "3-4",
+    "1-2",
+    "10-11-12",
+    "13-14-15",
+    "10-11-12",
+    "13-14-15",
+    "8-9",
+    "b",
+    "c",
+    "SCHEMI DEI MOVIMENTI",
+    "a",
+    "l4",
+    "l6",
+    "l7",
+    "l5",
+    "l1",
+    "c",
+    "l2",
+    "11",
+    "10",
+    "VIALE DELLE TERME DI CARACALLA",
+    "LARGO VITTIME DEL TERRORISMO",
+    "VIALE GUIDO BACCELLI",
+    "b",
+    "TUTTO ROSSO",
+    "l8",
+    "ingresso FAO",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: V.le delle Terme di Caracalla-L.go Vittime del Terrorismo - Codice: 01153\nPiani: 2 di 2",
+    "110''",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "Note:\t\tPiano 1 = Ciclo 110 orario 21.30-14.30 DIAGRAMMA COME SOPRA\t\n\t \t\tPiano 2 = Ciclo 110 orario 14.30-21.30 passo4=28 ; passo8=20\n \t\tLe Lanterne 10-11-12-13-14-15 permangono sul verde in assenza \n \t\tdi chiamata degli attraversamenti \"d\" e/o \"v\".\n \t\tVITTIME DEL TERRORISMO CON PORTA CAPENA VERDE E VERDE",
+    "1-2-3-4",
+    "5-6-7",
+    "8-9",
+    "10-11-12",
+    "13-14-15",
+    "a",
+    "b-c",
+    "d-v",
+    "1",
+    "10",
+    "2",
+    "15",
+    "3",
+    "1",
+    "5",
+    "8",
+    "7",
+    "6",
+    "2",
+    "4",
+    "11",
+    "10",
+    "2",
+    "4",
+    "4",
+    "23",
+    "8",
+    "25",
+    "9",
+    "16",
+    "Lanterne \"v1\" e \"v2\" sono due lanterne CICLABILI asservite all'attraversamento pedonale \"d\".",
+    "O.D.L. 63/21/DNI\nLAVORI ESEGUITI IN DATA 18-11-2021\nORDINE SAP: 8260772",
+    "v",
+    "v",
+    "v",
+    "v",
+    "Installato 2 nuovi sensori laser per conteggio veicoli.",
+    "4",
+    "b1",
+    "a",
+    "a1",
+    "l3",
+    "d2",
+    "5",
+    "6",
+    "2",
+    "1",
+    "c1",
+    "c2",
+    "a2",
+    "8",
+    "9",
+    "b2",
+    "7",
+    "3",
+    "12",
+    "13",
+    "d1",
+    "v1",
+    "v2",
+    "d",
+    "15",
+    "14",
+    "Pzc4/3",
+    "pz3",
+    "pz4",
+    "Pzc1/5",
+    "pz1",
+    "pz2",
+    "Pzc1/3",
+    "Pzc2/3",
+    "Pzc3/3"
+  ],
+  "extraction_warnings": []
+}

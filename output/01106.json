@@ -1,0 +1,209 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01106.dwg",
+  "intersection_name": "VIA DEI LATERANI - VIA DELLA FERRATELLA IN LATERANO",
+  "intersection_id": "01106",
+  "signal_plan": {
+    "cycle_time": 97.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 38.4,
+            "end_second": 40.1
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 13.4,
+            "end_second": 18.4
+          },
+          {
+            "state": "rosso",
+            "start_second": 27.9,
+            "end_second": 32.9
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 13.5,
+            "end_second": 18.5
+          },
+          {
+            "state": "rosso",
+            "start_second": 14.6,
+            "end_second": 15.9
+          },
+          {
+            "state": "rosso",
+            "start_second": 28.0,
+            "end_second": 33.0
+          }
+        ]
+      },
+      {
+        "id": "BUS",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 28.0,
+            "end_second": 33.0
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 53.6,
+            "end_second": 55.3
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 40.5,
+            "end_second": 41.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "BUS",
+    "BUS",
+    "VIA DEI LATERANI",
+    "VIA DELLA FERRATELLA IN LATERANO",
+    "a1",
+    "b",
+    "a",
+    "b1",
+    "carrabile",
+    "passo",
+    "COMUNE DI ROMA",
+    "FERMATA",
+    "VIA .................",
+    "XXX",
+    "LINEA",
+    "atac",
+    "fermata n.",
+    "XXX",
+    "XXX",
+    "FERMATA",
+    "VIA .................",
+    "XXX",
+    "LINEA",
+    "atac",
+    "fermata n.",
+    "XXX",
+    "XXX",
+    "7",
+    "97\"",
+    "TEMPI",
+    "CICLO",
+    "VEICOLARI",
+    "PEDONALI",
+    "LANTERNE",
+    "INTERVALLI",
+    "1",
+    "2",
+    "3",
+    "1-2-3-4",
+    "5-6-7",
+    "4",
+    "5",
+    "6",
+    "8",
+    "2",
+    "61",
+    "07-01-2016",
+    "b",
+    "a",
+    "DIAGRAMMA DI FASATURA",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Giallo",
+    "Rosso",
+    "Freccia Verde Accesa",
+    "Intervallo Prolungabile",
+    "Freccia Verde Spenta",
+    "9",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "b",
+    "5-6-7",
+    "1-2",
+    "3-4",
+    "a",
+    "4",
+    "7",
+    "8",
+    "2",
+    "4",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "Pzc2/3",
+    "pz2",
+    "Pzc1/5",
+    "Pzc1/3",
+    "O.D.L. 390/22/IMR\nLAVORI ESEGUITI IN DATA 23-11-2022\nORDINE SAP: 8286664",
+    "Sostituito vecchio regolatore con nuovo regolatore\ntipo Semaforica causa guasto.",
+    "b2",
+    "2",
+    "1",
+    "6",
+    "5",
+    "3",
+    "4",
+    "pz1",
+    "a2",
+    "7",
+    "O.D.L. 32/24/IMR\nLAVORI ESEGUITI IN DATA 06-03-2024\nORDINE SAP: 8306089\nSOSTITUITO TUTTE LE LANTERNE AD INCANDESCENZA DELL'IMPIANTO CON LANTERNE TIPO LED.",
+    "Alimentazione A.C.E.A"
+  ],
+  "extraction_warnings": []
+}

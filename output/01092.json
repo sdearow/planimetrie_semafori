@@ -1,0 +1,428 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01092.dwg",
+  "intersection_name": "Piazza del Gesù-Via del Gesù",
+  "intersection_id": "01092",
+  "signal_plan": {
+    "cycle_time": 100.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "b1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 49.3,
+            "end_second": 53.4
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 49.5,
+            "end_second": 53.5
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 49.6,
+            "end_second": 53.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 49.7,
+            "end_second": 53.8
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 49.8,
+            "end_second": 53.9
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 49.9,
+            "end_second": 54.0
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 50.1,
+            "end_second": 54.2
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 50.2,
+            "end_second": 54.3
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 50.3,
+            "end_second": 54.4
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 50.4,
+            "end_second": 54.5
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 50.6,
+            "end_second": 54.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 50.7,
+            "end_second": 54.8
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 62.3,
+            "end_second": 63.9
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 64.5,
+            "end_second": 66.1
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 66.7,
+            "end_second": 68.3
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 68.9,
+            "end_second": 70.5
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 71.1,
+            "end_second": 73.7
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 50.8,
+            "end_second": 54.9
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 50.9,
+            "end_second": 55.0
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 51.1,
+            "end_second": 55.1
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 51.2,
+            "end_second": 55.3
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 51.3,
+            "end_second": 55.4
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 51.4,
+            "end_second": 55.5
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 51.5,
+            "end_second": 55.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 51.7,
+            "end_second": 55.8
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 252.8,
+            "end_second": 276.0
+          }
+        ]
+      },
+      {
+        "id": "3ad-6s",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 157.9,
+            "end_second": 187.2
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 158.8,
+            "end_second": 187.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 244.5,
+            "end_second": 277.5
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t1 Piano H24\n \t\tOffset=0\t\n \t\tintervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\" e \"b\".",
+    "Note:\t\t1 Piano H24\n \t\tOffset=0\t\n \t\tintervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\" e \"b\"\n \t\timpianto in SINCRO con Piazza di Sant'Andrea Della Valle"
+  ],
+  "raw_texts": [
+    "VIA DEL GESU'",
+    "VIA DEL PLEBISCITO",
+    "l1",
+    "4ad",
+    "3ad",
+    "b1",
+    "pz2",
+    "pz3",
+    "P1",
+    "CORSO VITTORIO EMANUELE II",
+    "5s",
+    "b2",
+    "a",
+    "b",
+    "a1",
+    "a2",
+    "pz1",
+    "pz4",
+    "pz5",
+    "pz6",
+    "P4",
+    "P2",
+    "Alimentazione A.C.E.A",
+    "su via del Gesù civ.56",
+    "2d",
+    "6s",
+    "Lanterne",
+    "Gr.",
+    "Ch.",
+    "Giallo",
+    "4",
+    "Piani (Centralizzato)",
+    "1",
+    "99",
+    "Tempi in locale",
+    "Tempi variabili priorità trasporto pubblico",
+    "H24",
+    "Tempi minimi",
+    "Tempi medi",
+    "Tempi massimi",
+    "4",
+    "20",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Piazza del Gesù-Via del Gesù - Codice: 01092\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\t1 Piano H24\n \t\tOffset=0\t\n \t\tintervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\" e \"b\".",
+    "1d-2d-4ad-5s",
+    "3ad-6s",
+    "a",
+    "b",
+    "1",
+    "2",
+    "3",
+    "4",
+    "100''",
+    "2",
+    "4",
+    "3",
+    "2",
+    "6",
+    "2",
+    "1",
+    "62",
+    "4",
+    "10",
+    "5",
+    "20",
+    "1d-2d-4ad-5s",
+    "3ad-6s",
+    "a",
+    "b",
+    "20",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "2",
+    "3",
+    "4",
+    "Intersezione: Piazza del Gesù-Via del Gesù - Codice: 01092\nPiani: 1 di 1",
+    "2",
+    "20",
+    "4",
+    "2",
+    "62",
+    "10",
+    "FASE 2",
+    "18",
+    "18",
+    "18",
+    "18",
+    "FASE 1",
+    "51",
+    "81",
+    "90",
+    "81",
+    "O.D.L. 155/22/DIMR\nLAVORI ESEGUITI IN DATA 30-07-2022\nORDINE SAP: 8277520\nCENTRALIZZATO IMPIANTO SU SISTEMA OMNIA",
+    "O.D.L. 407/22/IMR\nLAVORI ESEGUITI IN DATA 23-12-2022\nORDINE SAP: 8287673",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterna veicolare tipo LED 5s.",
+    "FASE 1",
+    "1d-2d(*)",
+    "5s-6s(*)",
+    "TUTTO ROSSO",
+    "(*) sempre verde in assenza di chiamata",
+    "3ad-4ad(*)",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "(*) a chiamata",
+    "b(*)",
+    "a(*)",
+    "SEGNALETICA LUMINOSA",
+    "l1",
+    "LANTERNE",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Piazza del Gesù-Via del Gesù - Codice: 01092\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\t1 Piano H24\n \t\tOffset=0\t\n \t\tintervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\" e \"b\"\n \t\timpianto in SINCRO con Piazza di Sant'Andrea Della Valle",
+    "1d-2d-4ad-5s",
+    "3ad-6s",
+    "a",
+    "b",
+    "1",
+    "2",
+    "3",
+    "4",
+    "2",
+    "4",
+    "3",
+    "1",
+    "6",
+    "1",
+    "1",
+    "65",
+    "4",
+    "6",
+    "5",
+    "12",
+    "INTERVALLI",
+    "89''",
+    "a2",
+    "pz6",
+    "P4",
+    "6s",
+    "O.D.L. 134/24/IMR\nLAVORI ESEGUITI IN DATA 11-09-2025\nORDINE SAP: 8340814",
+    "PIAZZA DEL GESU'",
+    "Spostato palina Ø102 in nuova posizione \nper allargamento marciapiedi.",
+    "1d",
+    "pz7",
+    "P3",
+    "a2",
+    "6s",
+    "a2",
+    "6s",
+    "O.D.L. 149/25/DIMR\nLAVORI ESEGUITI IN DATA 11-10-2025\nORDINE SAP: 8342575\nMODIFICA IMPIANTO A SEGUITO RIFACIMENTO MARCIAPIEDI.",
+    "pz6",
+    "pz6",
+    "P4",
+    "P4",
+    "Spostato palina Ø102 per rifacimento marciapiedi."
+  ],
+  "extraction_warnings": []
+}

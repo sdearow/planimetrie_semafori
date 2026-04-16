@@ -1,0 +1,239 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01139.dwg",
+  "intersection_name": "Via delle Botteghe Oscure-Largo di Torre Argentina",
+  "intersection_id": "01139",
+  "signal_plan": {
+    "cycle_time": 100.0,
+    "num_phases": 5,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 0.1,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 3.9,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 0.1,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 63.5,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 20.7,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.7,
+            "end_second": 40.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 36.7,
+            "end_second": 40.7
+          }
+        ]
+      },
+      {
+        "id": "v",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.7,
+            "end_second": 40.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 36.7,
+            "end_second": 40.7
+          }
+        ]
+      },
+      {
+        "id": "v",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.7,
+            "end_second": 40.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 36.7,
+            "end_second": 40.7
+          }
+        ]
+      },
+      {
+        "id": "v",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          }
+        ]
+      },
+      {
+        "id": "3t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 36.6,
+            "end_second": 40.6
+          }
+        ]
+      },
+      {
+        "id": "VIA DELLE BOTTEGHE OSCURE",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 104.2,
+            "end_second": 124.9
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tin assenza di chiamata pedonale \"a\" i gruppi 1-2-3 rimangono sul VERDE."
+  ],
+  "raw_texts": [
+    "DELL'ENCICLOPEDIA",
+    "PIAZZA",
+    "ITALIANA",
+    "PIAZZA DEI",
+    "CALCARARI",
+    "VIA FLORIDA",
+    "VIA DELLE BOTTEGHE OSCURE",
+    "a",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "4t",
+    "3t",
+    "1-2",
+    "a(*)",
+    "(*) a chiamata",
+    "Pzc1/5",
+    "pz1",
+    "4t",
+    "Alimentazione A.C.E.A",
+    "a2",
+    "a1",
+    "1",
+    "tr1",
+    "Intersezione: Via delle Botteghe Oscure-Largo di Torre Argentina - Codice: 01139\nPiani: 1 di 1",
+    "LANTERNE",
+    "INTERVALLI",
+    "Gruppi\ndi segnali",
+    "1-2",
+    "a",
+    "Note:\t\tin assenza di chiamata pedonale \"a\" i gruppi 1-2-3 rimangono sul VERDE.",
+    "1",
+    "2",
+    "3",
+    "4",
+    "4t",
+    "3t",
+    "100''",
+    "TEMPI",
+    "CICLO",
+    "2",
+    "4",
+    "3",
+    "4",
+    "4",
+    "2",
+    "5",
+    "12",
+    "6",
+    "12",
+    "7",
+    "2",
+    "1",
+    "64",
+    "(*) sempre verde in assenza di chiamata",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "3t",
+    "2",
+    "v",
+    "v",
+    "v"
+  ],
+  "extraction_warnings": []
+}

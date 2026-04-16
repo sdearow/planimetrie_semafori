@@ -1,0 +1,375 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01080.dwg",
+  "intersection_name": "Corso Vittorio Emanuele II-Largo Ottavio Tassoni",
+  "intersection_id": "01080",
+  "signal_plan": {
+    "cycle_time": 62.0,
+    "num_phases": 3,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": "Fase 3",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "CORSO VITTORIO EMANUELE II",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 52.3,
+            "end_second": 57.3
+          }
+        ]
+      },
+      {
+        "id": "cl1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 60.0,
+            "end_second": 61.3
+          },
+          {
+            "state": "verde",
+            "start_second": 60.9,
+            "end_second": 61.3
+          }
+        ]
+      },
+      {
+        "id": "CORSO VITTORIO EMANUELE II",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 41.3,
+            "end_second": 46.4
+          },
+          {
+            "state": "verde",
+            "start_second": 70.5,
+            "end_second": 72.3
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 72.8,
+            "end_second": 74.0
+          }
+        ]
+      },
+      {
+        "id": "SG_5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 39.6,
+            "end_second": 42.5
+          },
+          {
+            "state": "verde",
+            "start_second": 39.6,
+            "end_second": 42.5
+          },
+          {
+            "state": "verde",
+            "start_second": 44.1,
+            "end_second": 45.6
+          }
+        ]
+      },
+      {
+        "id": "10-02-2016",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 148.7,
+            "end_second": 184.0
+          },
+          {
+            "state": "verde",
+            "start_second": 244.6,
+            "end_second": 282.1
+          },
+          {
+            "state": "verde",
+            "start_second": 246.8,
+            "end_second": 282.1
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 51.4,
+            "end_second": 53.0
+          },
+          {
+            "state": "verde",
+            "start_second": 59.9,
+            "end_second": 61.6
+          }
+        ]
+      },
+      {
+        "id": "TAXI",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 79.2,
+            "end_second": 84.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t1 Piano H24\n \t\tOffset=15"
+  ],
+  "raw_texts": [
+    "cordolo in gomma",
+    "TAXI",
+    "ATAC",
+    "CORSO VITTORIO EMANUELE II",
+    "A.C.E.A.",
+    "4",
+    "1",
+    "2",
+    "3",
+    "c",
+    "b",
+    "a",
+    "a1",
+    "c2",
+    "a2",
+    "b2",
+    "CORSO VITTORIO EMANUELE II",
+    "LARGO OTTAVIO TASSONI",
+    "VIA DEL BANCO DI SANTO SPIRITO",
+    "cl1",
+    "7",
+    "5",
+    "b1",
+    "6",
+    "c1",
+    "TAXI",
+    "corsia protetta",
+    "da cordolo",
+    "VEICOLARI",
+    "PEDONALI",
+    "10-02-2016",
+    "CICLO",
+    "62\"",
+    "15",
+    "TEMPI",
+    "15",
+    "4",
+    "1-2",
+    "4-5",
+    "2",
+    "6",
+    "3",
+    "5",
+    "4",
+    "10",
+    "4",
+    "7",
+    "INTERVALLI",
+    "a-b",
+    "c",
+    "DIAGRAMMA DI FASATURA",
+    "LANTERNE",
+    "LEGENDA SIMBOLI",
+    "Verde",
+    "Prolungabile",
+    "Giallo",
+    "Rosso",
+    "Accesa",
+    "Spenta",
+    "Intervallo",
+    "Freccia Verde",
+    "Freccia Verde",
+    "1",
+    "2",
+    "10",
+    "6-7",
+    "2",
+    "8",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "a",
+    "1-2",
+    "3",
+    "b",
+    "c",
+    "4-5",
+    "6-7",
+    "TUTTO ROSSO",
+    "3",
+    "cd1",
+    "cd2",
+    "cd3",
+    "cd4",
+    "cd6",
+    "cd5",
+    "pz2",
+    "pz3",
+    "pz5",
+    "pz4",
+    "pz6",
+    "pz1",
+    "cl1",
+    "SEGNALETICA LUMINOSA",
+    "TUTTO ROSSO",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "a",
+    "1-2",
+    "3",
+    "b",
+    "c",
+    "4-5",
+    "6-7",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Corso Vittorio Emanuele II-Largo Ottavio Tassoni - Codice: 01080\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\t1 Piano H24\n \t\tOffset=15",
+    "1-2",
+    "3",
+    "4-5",
+    "6-7",
+    "a-b",
+    "c",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "100''",
+    "Lanterne",
+    "Gr.",
+    "Ch.",
+    "Giallo",
+    "4",
+    "Piani (Centralizzato)",
+    "99",
+    "Tempi in locale",
+    "Tempi variabili priorità trasporto pubblico",
+    "H24",
+    "Tempi minimi",
+    "Tempi medi",
+    "Tempi massimi",
+    "4",
+    "4",
+    "0",
+    "0",
+    "4",
+    "5",
+    "0",
+    "0",
+    "0",
+    "1",
+    "2",
+    "3",
+    "1",
+    "0",
+    "6",
+    "4",
+    "14",
+    "14",
+    "58",
+    "1",
+    "1-2",
+    "3",
+    "4-5",
+    "6-7",
+    "a-b",
+    "c",
+    "4",
+    "3",
+    "2",
+    "4",
+    "4",
+    "7",
+    "2",
+    "8",
+    "10",
+    "2",
+    "10",
+    "5",
+    "10",
+    "6",
+    "Intersezione: Corso Vittorio Emanuele II-Largo Ottavio Tassoni - Codice: 01080\nPiani: 1 di 1",
+    "4",
+    "2",
+    "FASE 2",
+    "24",
+    "FASE 3",
+    "12",
+    "24",
+    "12",
+    "24",
+    "12",
+    "24",
+    "12",
+    "FASE 1",
+    "30",
+    "63",
+    "90",
+    "63",
+    "58",
+    "4",
+    "2",
+    "10",
+    "10",
+    "10",
+    "O.D.L. 162/22/DIMR\nLAVORI ESEGUITI IN DATA 30-07-2022\nORDINE SAP: 8277527\nCENTRALIZZATO IMPIANTO SU SISTEMA OMNIA"
+  ],
+  "extraction_warnings": []
+}

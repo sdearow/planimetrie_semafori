@@ -1,0 +1,238 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01181.dwg",
+  "intersection_name": "Via Arenula-Via degli Specchi-Via Cairoli",
+  "intersection_id": "01181",
+  "signal_plan": {
+    "cycle_time": 100.0,
+    "num_phases": 7,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 28.8,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 3.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 3.5,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 5.9,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 0.1,
+        "description": null
+      },
+      {
+        "id": 6,
+        "name": null,
+        "duration": 4.9,
+        "description": null
+      },
+      {
+        "id": 7,
+        "name": null,
+        "duration": 2.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "c1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 86.6,
+            "end_second": 118.4
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 86.6,
+            "end_second": 118.4
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 86.6,
+            "end_second": 115.4
+          },
+          {
+            "state": "giallo",
+            "start_second": 115.4,
+            "end_second": 134.8
+          }
+        ]
+      },
+      {
+        "id": "3t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 121.9,
+            "end_second": 127.8
+          },
+          {
+            "state": "verde",
+            "start_second": 127.9,
+            "end_second": 132.8
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 86.6,
+            "end_second": 115.4
+          }
+        ]
+      },
+      {
+        "id": "58",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 121.9,
+            "end_second": 127.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "b2",
+    "b1",
+    "a1",
+    "a2",
+    "c1",
+    "c2",
+    "3t",
+    "2",
+    "1",
+    "5",
+    "6",
+    "VIA ARENULA",
+    "c",
+    "a",
+    "b",
+    "4t",
+    "VIA ARENULA",
+    "VIA DI SANTA MARIA DE CALDERARI",
+    "VIA DEGLI SPECCHI",
+    "PIAZZA BENEDETTO CAIROLI",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "1-2",
+    "3t",
+    "4t",
+    "c",
+    "b",
+    "a",
+    "5-6",
+    "TUTTO ROSSO",
+    "O.D.L. 204/21/IMR\nLAVORI ESEGUITI IN DATA 03-09-2021\nORDINE SAP: 8266246",
+    "Sostituito vecchio regolatore semaforico RSC tipo A con\nnuovo regolatore Scae Vega 230v.",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "58",
+    "6",
+    "4",
+    "3",
+    "12",
+    "10",
+    "4",
+    "3",
+    "1",
+    "-2",
+    "1",
+    "3t",
+    "2",
+    "4t",
+    "3",
+    "5",
+    "-6",
+    "4",
+    "b",
+    "-c",
+    "5",
+    "a",
+    "6",
+    "Intersezione: Via Arenula-Via degli Specchi-Via Cairoli - Codice: 01181\nPiani: 1 di 1",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _ _ _",
+    "Verde",
+    "Prolungabile",
+    "Giallo",
+    "Rosso",
+    "Accesa",
+    "Spenta",
+    "Intervallo",
+    "Freccia Verde",
+    "Freccia Verde",
+    "LEGENDA SIMBOLI",
+    "Gruppi\ndi segnali",
+    "100''",
+    "TEMPI",
+    "CICLO",
+    "LANTERNE",
+    "INTERVALLI",
+    "pz4",
+    "pz3",
+    "pz2",
+    "pz1",
+    "pz7",
+    "pz6",
+    "pz5",
+    "Pzc1/3",
+    "O.D.L. 101/23/IMR\nLAVORI ESEGUITI IN DATA 10-03-2023\nORDINE SAP: 8292787",
+    "Sostituito palina Ø102 corrosa."
+  ],
+  "extraction_warnings": []
+}

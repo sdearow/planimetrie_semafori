@@ -1,0 +1,405 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01082.dwg",
+  "intersection_name": "Via Vittorio Veneto-Via Boncompagni",
+  "intersection_id": "01082",
+  "signal_plan": {
+    "cycle_time": 100.0,
+    "num_phases": 3,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": "Fase 3",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 60.2,
+            "end_second": 67.8
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 64.0,
+            "end_second": 68.1
+          },
+          {
+            "state": "rosso",
+            "start_second": 64.4,
+            "end_second": 68.5
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 64.9,
+            "end_second": 68.9
+          },
+          {
+            "state": "rosso",
+            "start_second": 65.3,
+            "end_second": 69.4
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 65.8,
+            "end_second": 69.8
+          },
+          {
+            "state": "rosso",
+            "start_second": 66.2,
+            "end_second": 70.3
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 66.7,
+            "end_second": 70.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 67.1,
+            "end_second": 71.2
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 67.5,
+            "end_second": 71.6
+          },
+          {
+            "state": "rosso",
+            "start_second": 68.0,
+            "end_second": 72.0
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 38.1,
+            "end_second": 42.0
+          },
+          {
+            "state": "rosso",
+            "start_second": 68.4,
+            "end_second": 72.5
+          },
+          {
+            "state": "rosso",
+            "start_second": 68.9,
+            "end_second": 72.9
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 38.4,
+            "end_second": 42.3
+          },
+          {
+            "state": "rosso",
+            "start_second": 38.8,
+            "end_second": 42.7
+          },
+          {
+            "state": "rosso",
+            "start_second": 69.3,
+            "end_second": 72.7
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.1,
+            "end_second": 43.1
+          },
+          {
+            "state": "rosso",
+            "start_second": 39.5,
+            "end_second": 43.4
+          }
+        ]
+      },
+      {
+        "id": "SG_10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 39.8,
+            "end_second": 43.8
+          },
+          {
+            "state": "rosso",
+            "start_second": 40.2,
+            "end_second": 44.1
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "rosso",
+            "start_second": 40.5,
+            "end_second": 44.5
+          },
+          {
+            "state": "rosso",
+            "start_second": 40.9,
+            "end_second": 44.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Note:\t\t1 Piano dalle 07:00 alle 01:00"
+  ],
+  "raw_texts": [
+    "VIA VITTORIO VENETO",
+    "VIA VITTORIO VENETO",
+    "VIA BONCOMPAGNI",
+    "VIA LUDOVISI",
+    "a",
+    "b",
+    "c",
+    "d",
+    "1",
+    "c2",
+    "pz2",
+    "pz3",
+    "c1",
+    "5",
+    "b1",
+    "6",
+    "7",
+    "8",
+    "11",
+    "a1",
+    "pz1",
+    "9",
+    "10",
+    "a2",
+    "Pzc1/3",
+    "b2",
+    "3",
+    "4",
+    "d1",
+    "Pzc2/3",
+    "d2",
+    "2",
+    "Pzc3/3",
+    "pz4",
+    "pz5",
+    "6-7-8",
+    "9-10-11",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "FASE 3",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "plinto per palina 0,60x0,60x0,60",
+    "area di ripristino su marciapiede 14,8 mq.",
+    "riposizionamento mattonelle esistenti",
+    "plinto per palina 0,60x0,60x0,60",
+    "plinto per PS 1,40x1,20x1,00",
+    "area di ripristino su marciapiede 4,2 mq.",
+    "riposizionamento mattonelle esistenti",
+    "area di ripristino su marciapiede 8,7 mq.",
+    "riposizionamento mattonelle esistenti",
+    "area di ripristino su marciapiede 4,6 mq.",
+    "riposizionamento mattonelle esistenti",
+    "area di ripristino su marciapiede 3,24 mq.",
+    "riposizionamento mattonelle esistenti",
+    "plinto per PS 1,40x1,20x1,00",
+    "O.D.L. 121/24/IMR\nLAVORI TERMINATI IN DATA 01-10-2024\nORDINE SAP: 8311016\nRISTRUTTURAZIONE IMPIANTO SEMAFORICO",
+    "Intersezione: Via Vittorio Veneto-Via Boncompagni - Codice: 01082\nPiani: 1 di 1",
+    "LANTERNE",
+    "1-3",
+    "9-10-11-12",
+    "a",
+    "b",
+    "c",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "d",
+    "7-8",
+    "4-5-6",
+    "TEMPI",
+    "CICLO",
+    "2",
+    "4",
+    "3",
+    "4",
+    "1",
+    "40",
+    "4",
+    "10",
+    "5",
+    "4",
+    "6",
+    "1",
+    "8",
+    "10",
+    "9",
+    "4",
+    "10",
+    "1",
+    "7",
+    "15",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "INTERVALLI",
+    "93''",
+    "-\tSostituito le vecchie lanterne LED 220v dell'impianto con nuove lanterne \n \tLED 42V per un totale di 11 lanterne veicolari ed 8 lanterne pedonali.\n-\tMontato 8 nuovi pulsanti pedonali completi di dispositivo sonoro NV a 42v.\n-\tSpostato e sostituito due PS da 3 mt. e due paline Ø102.\n-\tMontato nuovo centralino tipo RSC 42v a 36 uscite.\n-\tPosa e fornitura di tutti i cavi necessari al corretto funzionamento dell'impianto",
+    "Intersezione: Via Vittorio Veneto-Via Boncompagni - Codice: 01082\nPiani: 1 di 1",
+    "LANTERNE",
+    "1-2",
+    "9-10-11",
+    "a",
+    "b",
+    "c",
+    "Note:\t\t1 Piano dalle 07:00 alle 01:00",
+    "d",
+    "6-7-8",
+    "3-4-5",
+    "TEMPI",
+    "CICLO",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "1",
+    "40",
+    "3",
+    "4",
+    "4",
+    "10",
+    "2",
+    "6",
+    "5",
+    "4",
+    "6",
+    "2",
+    "7",
+    "14",
+    "8",
+    "4",
+    "9",
+    "10",
+    "10",
+    "4",
+    "11",
+    "2",
+    "a",
+    "1-3",
+    "4-5-6",
+    "b",
+    "a",
+    "1-3",
+    "c",
+    "d",
+    "7-8-12",
+    "9-10-11",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "FASE 3",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "INTERVALLI",
+    "100''",
+    "1-2",
+    "3-4-5",
+    "1-2",
+    "b",
+    "a",
+    "a",
+    "c",
+    "d"
+  ],
+  "extraction_warnings": []
+}

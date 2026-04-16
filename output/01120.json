@@ -1,0 +1,346 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01120.dwg",
+  "intersection_name": "Via Boncompagni-Via Romagna",
+  "intersection_id": "01120",
+  "signal_plan": {
+    "cycle_time": 75.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 33.1,
+            "end_second": 40.2
+          }
+        ]
+      },
+      {
+        "id": "P8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 43.8,
+            "end_second": 47.7
+          },
+          {
+            "state": "verde",
+            "start_second": 44.1,
+            "end_second": 48.1
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 44.4,
+            "end_second": 48.4
+          },
+          {
+            "state": "verde",
+            "start_second": 44.8,
+            "end_second": 48.8
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 45.1,
+            "end_second": 49.1
+          },
+          {
+            "state": "verde",
+            "start_second": 45.5,
+            "end_second": 49.4
+          }
+        ]
+      },
+      {
+        "id": "pz1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 30.3,
+            "end_second": 34.2
+          },
+          {
+            "state": "verde",
+            "start_second": 30.5,
+            "end_second": 34.4
+          },
+          {
+            "state": "verde",
+            "start_second": 45.8,
+            "end_second": 49.8
+          }
+        ]
+      },
+      {
+        "id": "pz1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 30.7,
+            "end_second": 34.6
+          },
+          {
+            "state": "verde",
+            "start_second": 46.2,
+            "end_second": 50.1
+          },
+          {
+            "state": "verde",
+            "start_second": 46.5,
+            "end_second": 50.5
+          }
+        ]
+      },
+      {
+        "id": "VIA BONCOMPAGNI",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 31.0,
+            "end_second": 34.9
+          },
+          {
+            "state": "verde",
+            "start_second": 31.2,
+            "end_second": 35.1
+          },
+          {
+            "state": "verde",
+            "start_second": 46.8,
+            "end_second": 50.8
+          }
+        ]
+      },
+      {
+        "id": "VIA BONCOMPAGNI",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 31.4,
+            "end_second": 35.3
+          },
+          {
+            "state": "verde",
+            "start_second": 47.2,
+            "end_second": 51.2
+          },
+          {
+            "state": "verde",
+            "start_second": 47.5,
+            "end_second": 51.5
+          }
+        ]
+      },
+      {
+        "id": "VIA BONCOMPAGNI",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 31.6,
+            "end_second": 35.5
+          },
+          {
+            "state": "verde",
+            "start_second": 31.8,
+            "end_second": 35.7
+          },
+          {
+            "state": "verde",
+            "start_second": 47.9,
+            "end_second": 51.8
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 32.1,
+            "end_second": 36.0
+          },
+          {
+            "state": "verde",
+            "start_second": 32.3,
+            "end_second": 36.2
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 32.5,
+            "end_second": 36.4
+          },
+          {
+            "state": "verde",
+            "start_second": 32.7,
+            "end_second": 36.6
+          }
+        ]
+      },
+      {
+        "id": "SG_12",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 17.9,
+            "end_second": 18.9
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tdalle ore 00:00 alle ore 06:30 l'impianto risulta funzionante in stato\n \t\tdi LAMPEGGIO."
+  ],
+  "raw_texts": [
+    "c1",
+    "VIA QUINTINO SELLA",
+    "VIA BONCOMPAGNI",
+    "3",
+    "a",
+    "d1",
+    "b",
+    "d",
+    "c2",
+    "all'impianto 01113",
+    "all'impianto 01121",
+    "d2",
+    "P4",
+    "P7",
+    "P5",
+    "P2",
+    "1-2-3",
+    "FASE 1",
+    "FASE 2",
+    "4-5-6",
+    "TUTTO ROSSO",
+    "SCHEMI DEI MOVIMENTI",
+    "pz2",
+    "pz4",
+    "Pzc1/3",
+    "pz5",
+    "pz6",
+    "2",
+    "1",
+    "LANTERNE",
+    "TEMPI",
+    "CICLO",
+    "INTERVALLI",
+    "75''",
+    "4-5-6",
+    "1-2-3",
+    "c",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "Note:\t\tdalle ore 00:00 alle ore 06:30 l'impianto risulta funzionante in stato\n \t\tdi LAMPEGGIO.",
+    "Intersezione: Via Boncompagni-Via Romagna - Codice: 01120\nPiani: 1 di 1",
+    "d",
+    "34",
+    "1",
+    "6",
+    "2",
+    "4",
+    "3",
+    "1",
+    "4",
+    "6",
+    "6",
+    "4",
+    "7",
+    "1",
+    "8",
+    "19",
+    "5",
+    "4",
+    "5",
+    "7-8",
+    "7",
+    "8",
+    "4",
+    "5",
+    "d",
+    "c",
+    "7-8",
+    "b",
+    "a",
+    "TUTTO ROSSO",
+    "galleria dei servizi",
+    "6",
+    "c",
+    "pz1",
+    "b2",
+    "b1",
+    "pz3",
+    "VIA BONCOMPAGNI",
+    "P6",
+    "Pzc1/5",
+    "P1",
+    "a2",
+    "pz7",
+    "VIA ROMAGNA",
+    "a1",
+    "P3",
+    "P8",
+    "a",
+    "b",
+    "O.D.L. 99/24/IMR\nLAVORI ESEGUITI IN DATA 22-02-2024\nORDINE SAP: 8309506",
+    "Sostituito palina pz6 Ø102 urtata alla base."
+  ],
+  "extraction_warnings": []
+}

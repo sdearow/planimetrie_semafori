@@ -1,0 +1,49 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01173.dwg",
+  "intersection_name": "Via della Ferratella in Laterano - Largo dell'Amba Aradam",
+  "intersection_id": "01173",
+  "signal_plan": {
+    "cycle_time": 99.7,
+    "num_phases": 1,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 99.7,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 86.8,
+            "end_second": 186.5
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "Via della Ferratella in Laterano",
+    "Largo dell'Amba Aradam",
+    "Piazzale Metronio",
+    "Via Ipponio",
+    "Piazzale Metronio",
+    "TAXI",
+    "TAXI",
+    "l1",
+    "l2",
+    "l1",
+    "LAMPEGGIATORE A LED\nCON FOTOVOLTAICO",
+    "l2"
+  ],
+  "extraction_warnings": []
+}

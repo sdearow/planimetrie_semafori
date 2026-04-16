@@ -1,0 +1,28 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01160.dwg",
+  "intersection_name": "VIA ELENIANA - PIAZZALE LABICANO",
+  "intersection_id": "01160",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "TRAM",
+    "BUS",
+    "TAXI",
+    "BUS",
+    "SEGNALETICA LUMINOSA",
+    "l2",
+    "l1",
+    "l2",
+    "l1",
+    "VIA ELENIANA",
+    "PIAZZALE LABICANO"
+  ],
+  "extraction_warnings": []
+}

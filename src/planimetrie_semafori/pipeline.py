@@ -41,7 +41,9 @@ def process_file(
     # Stage 1: Conversione DWG -> DXF (se necessario)
     if input_path.suffix.lower() == ".dwg":
         try:
-            cache_dir = output_dir or input_path.parent / "dxf_cache"
+            # I DXF convertiti vanno sempre in dxf_cache/ accanto ai DWG,
+            # cosi' la conversione PDF puo' riutilizzarli senza riconvertire.
+            cache_dir = input_path.parent / "dxf_cache"
             dxf_path = convert_dwg(input_path, cache_dir, oda_path)
         except Exception as e:
             logger.error("Conversione fallita per %s: %s", input_path.name, e)
@@ -135,10 +137,14 @@ def _merge_plans(text_plan, spatial_plan, diagram_plan=None):
     # Raccogli il miglior valore per ogni campo
     # Ciclo: testo (note) > spaziale > diagramma
     # Le note sono piu' affidabili perche' contengono "Ciclo 100" esplicitamente
+    # Filtra valori di ciclo non plausibili (< 15s o > 300s)
+    def _valid_cycle(ct):
+        return ct is not None and 15 <= ct <= 300
+
     cycle_time = (
-        text_plan.cycle_time
-        or spatial_plan.cycle_time
-        or (diagram_plan.cycle_time if diagram_plan else None)
+        (text_plan.cycle_time if _valid_cycle(text_plan.cycle_time) else None)
+        or (spatial_plan.cycle_time if _valid_cycle(spatial_plan.cycle_time) else None)
+        or (diagram_plan.cycle_time if diagram_plan and _valid_cycle(diagram_plan.cycle_time) else None)
     )
 
     # Fasi: prendi solo le fasi identificate esplicitamente (FASE 1, FASE 2, etc.)
@@ -183,14 +189,14 @@ def _merge_plans(text_plan, spatial_plan, diagram_plan=None):
 
 
 def _find_intersection_name(texts: list[str]) -> str | None:
-    """Cerca il nome dell'intersezione nei testi.
-
-    Cerca il pattern standard "Intersezione: ... - Codice: XXXXX"
-    presente nella maggior parte delle planimetrie.
-    """
     import re
 
-    # Pattern principale: "Intersezione: Via X-Via Y - Codice: XXXXX"
+    _STREET_RE = (
+        r"(?:Via|Viale|Corso|Piazza|Piazzale|Largo|Strada|Ponte|"
+        r"Lungotevere|Lungaro|Circonvallazione|S\.S\.|S\.P\.)"
+    )
+
+    # Pattern 1: "Intersezione: <name> - Codice: XXXXX"
     for text in texts:
         match = re.search(
             r"[Ii]ntersezione:\s*(.+?)\s*-\s*[Cc]odice:",
@@ -199,25 +205,58 @@ def _find_intersection_name(texts: list[str]) -> str | None:
         if match:
             return match.group(1).strip().rstrip("-").strip()
 
-    # Fallback: "Intersezione: ..."
+    # Pattern 2: "Intersezione: <name>"
     for text in texts:
         match = re.search(r"[Ii]ntersezione:\s*(.+?)(?:\n|$)", text)
         if match:
             name = match.group(1).strip()
-            # Rimuovi "- Codice: ..." se presente
             name = re.sub(r"\s*-\s*[Cc]odice:.*", "", name)
-            return name.strip()
+            if name:
+                return name.strip()
 
-    # Fallback: "Via/Piazza X - Via/Piazza Y"
+    # Pattern 3: "<name> - Codice: XXXXX" (senza "Intersezione:")
+    for text in texts:
+        match = re.search(r"^(.+?)\s*-\s*[Cc]odice:\s*\d{4,5}", text)
+        if match:
+            name = match.group(1).strip()
+            if len(name) > 3:
+                return name
+
+    # Pattern 4: "Via/Piazza X - Via/Piazza Y" in un singolo testo
     for text in texts:
         match = re.search(
-            r"((?:Via|Viale|Corso|Piazza|Piazzale|Largo|Strada|S\.S\.|S\.P\.)[^/\n]+[-/]\s*"
-            r"(?:Via|Viale|Corso|Piazza|Piazzale|Largo|Strada|S\.S\.|S\.P\.)[^/\n]+)",
+            rf"({_STREET_RE}[^/\n]+[-/]\s*{_STREET_RE}[^/\n]+)",
             text,
             re.IGNORECASE,
         )
         if match:
             return match.group(1).strip()
+
+    # Pattern 5: combina le prime 2 vie distinte trovate come testi separati
+    streets = []
+    seen = set()
+    for text in texts:
+        t = text.strip()
+        if len(t) > 100 or len(t) < 4:
+            continue
+        match = re.match(
+            rf"^({_STREET_RE}\s+.+)$",
+            t,
+            re.IGNORECASE,
+        )
+        if match:
+            name = match.group(1).strip()
+            name_key = name.upper()
+            if name_key not in seen:
+                seen.add(name_key)
+                streets.append(name)
+        if len(streets) >= 2:
+            break
+
+    if len(streets) >= 2:
+        return f"{streets[0]} - {streets[1]}"
+    elif len(streets) == 1:
+        return streets[0]
 
     return None
 

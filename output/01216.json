@@ -1,6 +1,6 @@
 {
   "source_file": "/home/user/planimetrie_semafori/dwg/01216.dwg",
-  "intersection_name": null,
+  "intersection_name": "Piazza Del Colosseo - VIA DEI FORI IMPERIALI",
   "intersection_id": "01216",
   "signal_plan": {
     "cycle_time": 83.0,

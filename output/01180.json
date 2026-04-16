@@ -1,0 +1,240 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01180.dwg",
+  "intersection_name": "Via Arenula-Via Seggiola-Piazza dei Cenci",
+  "intersection_id": "01180",
+  "signal_plan": {
+    "cycle_time": 58.0,
+    "num_phases": 7,
+    "phases": [
+      {
+        "id": 1,
+        "name": null,
+        "duration": 0.1,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": null,
+        "duration": 36.3,
+        "description": null
+      },
+      {
+        "id": 3,
+        "name": null,
+        "duration": 3.7,
+        "description": null
+      },
+      {
+        "id": 4,
+        "name": null,
+        "duration": 4.5,
+        "description": null
+      },
+      {
+        "id": 5,
+        "name": null,
+        "duration": 7.5,
+        "description": null
+      },
+      {
+        "id": 6,
+        "name": null,
+        "duration": 6.2,
+        "description": null
+      },
+      {
+        "id": 7,
+        "name": null,
+        "duration": 2.5,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 124.6,
+            "end_second": 164.7
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 124.7,
+            "end_second": 164.7
+          }
+        ]
+      },
+      {
+        "id": "3t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 124.7,
+            "end_second": 164.7
+          }
+        ]
+      },
+      {
+        "id": "3t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 161.0,
+            "end_second": 185.4
+          }
+        ]
+      },
+      {
+        "id": "SG_5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 169.2,
+            "end_second": 176.7
+          },
+          {
+            "state": "verde",
+            "start_second": 176.7,
+            "end_second": 182.9
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 124.7,
+            "end_second": 161.0
+          }
+        ]
+      },
+      {
+        "id": "58",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 169.2,
+            "end_second": 176.7
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "VIA ARENULA",
+    "VIA ARENULA",
+    "4t",
+    "c",
+    "5",
+    "b",
+    "a",
+    "1",
+    "6",
+    "2",
+    "T2",
+    "VIA S.MARIA DELLA SEGGIOLA",
+    "pz2",
+    "a1",
+    "b2",
+    "c1",
+    "a2",
+    "b1",
+    "pz3",
+    "pz4",
+    "pz1",
+    "Pzc1/3",
+    "c2",
+    "pz5",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "58",
+    "6",
+    "4",
+    "3",
+    "12",
+    "10",
+    "4",
+    "3",
+    "1",
+    "-2",
+    "1",
+    "3t",
+    "2",
+    "4t",
+    "3",
+    "5",
+    "-6",
+    "4",
+    "a",
+    "-c",
+    "5",
+    "b",
+    "6",
+    "Intersezione: Via Arenula-Via Seggiola-Piazza dei Cenci - Codice: 01180\nPiani: 1 di 1",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _ _ _",
+    "Verde",
+    "Prolungabile",
+    "Giallo",
+    "Rosso",
+    "Accesa",
+    "Spenta",
+    "Intervallo",
+    "Freccia Verde",
+    "Freccia Verde",
+    "LEGENDA SIMBOLI",
+    "Gruppi\ndi segnali",
+    "VARIABILE",
+    "TEMPI",
+    "CICLO",
+    "LANTERNE",
+    "INTERVALLI",
+    "FASE 1",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "1-2",
+    "a",
+    "c",
+    "3t",
+    "4t",
+    "5-6",
+    "b",
+    "3t",
+    "O.D.L. 312/21/IMR\nLAVORI ESEGUITI IN DATA 19-09-2021\nORDINE SAP: 8268267",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterna tram 3t tipo LED."
+  ],
+  "extraction_warnings": []
+}

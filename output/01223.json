@@ -1,6 +1,6 @@
 {
   "source_file": "/home/user/planimetrie_semafori/dwg/01223.dwg",
-  "intersection_name": null,
+  "intersection_name": "VIA CERNAIA - VIA PASTRENGO",
   "intersection_id": "01223",
   "signal_plan": {
     "cycle_time": null,

@@ -1,0 +1,119 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01127.dwg",
+  "intersection_name": "Via Beniamino Franklin - Via Aldo Manuzio",
+  "intersection_id": "01127",
+  "signal_plan": {
+    "cycle_time": 74.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "1-2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 109.8,
+            "end_second": 125.9
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tdalle ore 23:00 alle ore 07:00 l'impianto risulta funzionante in stato\n \t\tdi LAMPEGGIO SUL GIALLO."
+  ],
+  "raw_texts": [
+    "VIA ALDO MANUZIO",
+    "VIA BENIAMINO FRANKLIN",
+    "pz4",
+    "7",
+    "a2",
+    "6",
+    "b1",
+    "3",
+    "d1",
+    "pz5",
+    "d2",
+    "b2",
+    "2",
+    "1",
+    "pz7",
+    "VIA ALDO MANUZIO",
+    "4",
+    "b",
+    "d",
+    "a",
+    "a1",
+    "pz6",
+    "pz3",
+    "8",
+    "5",
+    "6-7-8",
+    "1-2",
+    "3-4-5",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "SCHEMI DEI MOVIMENTI",
+    "b",
+    "a",
+    "d",
+    "VIA BENIAMINO FRANKLIN",
+    "Pzc1/5",
+    "Intersezione: Via Beniamino Franklin - Via Aldo Manuzio - Codice: 01127\nPiani: 1 di 1",
+    "LANTERNE",
+    "Gruppi\ndi segnali",
+    "1-2",
+    "a-b",
+    "d",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6-7-8",
+    "3-4-5",
+    "TEMPI",
+    "CICLO",
+    "2",
+    "10",
+    "4",
+    "2",
+    "2",
+    "8",
+    "1",
+    "20",
+    "3",
+    "5",
+    "5",
+    "24",
+    "6",
+    "6",
+    "7",
+    "5",
+    "INTERVALLI",
+    "74''",
+    "pz1",
+    "pz2",
+    "Note:\t\tdalle ore 23:00 alle ore 07:00 l'impianto risulta funzionante in stato\n \t\tdi LAMPEGGIO SUL GIALLO."
+  ],
+  "extraction_warnings": []
+}

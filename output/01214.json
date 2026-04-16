@@ -1,0 +1,122 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01214.dwg",
+  "intersection_name": "Largo Arenula-Via Florida",
+  "intersection_id": "01214",
+  "signal_plan": {
+    "cycle_time": 39.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "3t",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 112.5,
+            "end_second": 134.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "TRAM",
+    "TRAM",
+    "LARGO ARENULA",
+    "LARGO",
+    "ARENULA",
+    "VIA FLORIDA",
+    "OSP",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "FASE 2",
+    "1-2",
+    "3t",
+    "4t",
+    "5t",
+    "a",
+    "b",
+    "6",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "O.D.L. 35/21/IMR\nLAVORI ESEGUITI IN DATA 29-03-2021\nORDINE SAP: 8258968",
+    "Sostituito palina Ø102 corrosa.\nRimontato lanterne esistenti.",
+    "4t",
+    "6",
+    "2",
+    "3t",
+    "1",
+    "5t",
+    "a",
+    "b",
+    "b1",
+    "b2",
+    "a1",
+    "a2",
+    "pz6",
+    "pz1",
+    "pz2",
+    "pz3",
+    "pz4",
+    "pz5",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Largo Arenula-Via Florida - Codice: 01214\nPiani: 1 di 1",
+    "Gruppi\ndi segnali",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "1-2",
+    "3t",
+    "4t",
+    "1",
+    "2",
+    "3",
+    "VARIABILE",
+    "1",
+    "2",
+    "3",
+    "5t-6",
+    "a",
+    "b",
+    "2",
+    "4",
+    "3",
+    "4",
+    "7",
+    "4",
+    "1",
+    "39",
+    "5",
+    "29",
+    "4",
+    "3",
+    "6",
+    "13",
+    "4",
+    "3",
+    "O.D.L. 278/22/IMR\nLAVORI ESEGUITI IN DATA 02-07-2022\nORDINE SAP: 8281522",
+    "Fornitura e posa in opera interruttore MT 6A"
+  ],
+  "extraction_warnings": []
+}

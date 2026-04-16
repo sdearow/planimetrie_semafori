@@ -1,0 +1,29 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01175.dwg",
+  "intersection_name": "Piazzale Tiburtino - Via Tiburtina",
+  "intersection_id": "01175",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "S T O P",
+    "S T O P",
+    "Piazzale Tiburtino",
+    "Via Tiburtina",
+    "Via di Porta Labicana",
+    "Via di Porta Tiburtina",
+    "Piazzale Tiburtino Cod.03060",
+    "Impianto colonnine",
+    "Via di Santa Bibbiana",
+    "l1",
+    "SEGNALETICA LUMINOSA",
+    "l1"
+  ],
+  "extraction_warnings": []
+}

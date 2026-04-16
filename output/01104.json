@@ -1,0 +1,491 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01104.dwg",
+  "intersection_name": "Largo Brancaccio",
+  "intersection_id": "01104",
+  "signal_plan": {
+    "cycle_time": 140.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "LARGO BRANCACCIO",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 71.4,
+            "end_second": 80.8
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 55.7,
+            "end_second": 65.3
+          },
+          {
+            "state": "verde",
+            "start_second": 69.4,
+            "end_second": 73.6
+          }
+        ]
+      },
+      {
+        "id": "pz1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 69.7,
+            "end_second": 73.9
+          },
+          {
+            "state": "verde",
+            "start_second": 70.1,
+            "end_second": 74.3
+          },
+          {
+            "state": "verde",
+            "start_second": 90.8,
+            "end_second": 94.9
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 70.4,
+            "end_second": 74.6
+          },
+          {
+            "state": "verde",
+            "start_second": 91.1,
+            "end_second": 95.2
+          },
+          {
+            "state": "verde",
+            "start_second": 91.4,
+            "end_second": 95.6
+          }
+        ]
+      },
+      {
+        "id": "area di ripristino su marciapiede",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 70.8,
+            "end_second": 75.0
+          },
+          {
+            "state": "verde",
+            "start_second": 71.2,
+            "end_second": 75.3
+          },
+          {
+            "state": "verde",
+            "start_second": 91.7,
+            "end_second": 95.9
+          }
+        ]
+      },
+      {
+        "id": "area di ripristino su marciapiede",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 71.5,
+            "end_second": 75.7
+          },
+          {
+            "state": "verde",
+            "start_second": 92.0,
+            "end_second": 96.2
+          },
+          {
+            "state": "verde",
+            "start_second": 92.4,
+            "end_second": 96.5
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 71.9,
+            "end_second": 76.0
+          },
+          {
+            "state": "verde",
+            "start_second": 72.2,
+            "end_second": 76.4
+          },
+          {
+            "state": "verde",
+            "start_second": 92.7,
+            "end_second": 96.8
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 64.1,
+            "end_second": 69.1
+          },
+          {
+            "state": "verde",
+            "start_second": 72.6,
+            "end_second": 76.7
+          },
+          {
+            "state": "verde",
+            "start_second": 93.0,
+            "end_second": 97.1
+          },
+          {
+            "state": "verde",
+            "start_second": 93.3,
+            "end_second": 97.4
+          }
+        ]
+      },
+      {
+        "id": "SG_9",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 54.0,
+            "end_second": 59.0
+          },
+          {
+            "state": "verde",
+            "start_second": 72.9,
+            "end_second": 77.1
+          },
+          {
+            "state": "verde",
+            "start_second": 73.3,
+            "end_second": 77.4
+          },
+          {
+            "state": "verde",
+            "start_second": 93.6,
+            "end_second": 97.8
+          }
+        ]
+      },
+      {
+        "id": "SG_10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 54.5,
+            "end_second": 59.5
+          },
+          {
+            "state": "verde",
+            "start_second": 73.6,
+            "end_second": 77.8
+          },
+          {
+            "state": "verde",
+            "start_second": 93.9,
+            "end_second": 98.1
+          },
+          {
+            "state": "verde",
+            "start_second": 94.2,
+            "end_second": 98.4
+          }
+        ]
+      },
+      {
+        "id": "SG_11",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 65.0,
+            "end_second": 70.0
+          },
+          {
+            "state": "verde",
+            "start_second": 74.0,
+            "end_second": 78.2
+          },
+          {
+            "state": "verde",
+            "start_second": 74.3,
+            "end_second": 78.5
+          },
+          {
+            "state": "verde",
+            "start_second": 94.6,
+            "end_second": 98.7
+          }
+        ]
+      },
+      {
+        "id": "l3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 20.2,
+            "end_second": 25.2
+          },
+          {
+            "state": "verde",
+            "start_second": 31.7,
+            "end_second": 42.6
+          },
+          {
+            "state": "verde",
+            "start_second": 94.9,
+            "end_second": 98.9
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 144.5,
+            "end_second": 195.2
+          }
+        ]
+      },
+      {
+        "id": "SG_13",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 9.8,
+            "end_second": 16.0
+          }
+        ]
+      },
+      {
+        "id": "VIA MERULANA",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 90.8,
+            "end_second": 97.2
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _"
+  ],
+  "raw_texts": [
+    "SCHEMI DEI MOVIMENTI",
+    "b",
+    "4-5",
+    "1-2",
+    "a",
+    "7ad-8ad-13s-14s-15s",
+    "c",
+    "c",
+    "d",
+    "7ad-8ad",
+    "10-11",
+    "TUTTO ROSSO",
+    "FASE 1",
+    "FASE 2",
+    "FASE 2a",
+    "SEGNALETICA LUMINOSA",
+    "l1-l2",
+    "l3",
+    "VIA DELLO STATUTO",
+    "VIA MERULANA",
+    "VIA MERULANA",
+    "VIALE DEL MONTE OPPIO",
+    "n.c. 82",
+    "LARGO BRANCACCIO",
+    "b",
+    "a",
+    "c",
+    "d",
+    "l2",
+    "l3",
+    "l1",
+    "b1",
+    "Pzc2/5",
+    "STOP",
+    "pz1",
+    "pz3",
+    "Pzc1/3",
+    "13s",
+    "7ad",
+    "Pzc1/5",
+    "1",
+    "2",
+    "galleria cavi alta tensione\ne fibra",
+    "11",
+    "4",
+    "5",
+    "15s",
+    "d1",
+    "14s",
+    "8ad",
+    "b2",
+    "c2",
+    "c1",
+    "a2",
+    "VIA DELLO STATUTO",
+    "(sportello)",
+    "Alimentazione A.C.E.A",
+    "pz2",
+    "plinto per palina 0,60x0,60x0,60",
+    "d2",
+    "plinto per palina 0,60x0,60x0,60",
+    "a1",
+    "Pzc2/3",
+    "10",
+    "pz5",
+    "pz4",
+    "O.D.L. 405/22/IMR\nLAVORI ESEGUITI IN DATA 27-01-2023\nORDINE SAP: 8287255\nRISTRUTTURAZIONE IMPIANTO",
+    "LANTERNE",
+    "TEMPI",
+    "CICLO",
+    "INTERVALLI",
+    "140''",
+    "1-2",
+    "4-5",
+    "7ad-8ad",
+    "10-11",
+    "13s-14s-15s",
+    "a-b",
+    "c",
+    "d",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "Note:\t\t_ _ _ _ _ _ _ _ _ _",
+    "Intersezione: Largo Brancaccio - Codice: 01104\nPiani: 1 di 1",
+    "4",
+    "3",
+    "10",
+    "2",
+    "4",
+    "4",
+    "4",
+    "6",
+    "2",
+    "7",
+    "4",
+    "10",
+    "2",
+    "11",
+    "16",
+    "9",
+    "20",
+    "8",
+    "20",
+    "5",
+    "54",
+    "1",
+    "TUTTO ROSSO",
+    "Eseguito scavi propedeudici all'installazione dei dispositivi NV",
+    "Smontato vecchia palina e montato 2 nuove paline Ø102  \nin nuova posizione per sdoppiamento pedonali",
+    "area di ripristino su marciapiede",
+    "riposizionamento mattonato esistente",
+    "area di ripristino su marciapiede",
+    "riposizionamento mattonato esistente",
+    "area di ripristino su marciapiede",
+    "riposizionamento mattonato esistente",
+    "area di ripristino su marciapiede",
+    "riposizionamento mattonato esistente",
+    "b",
+    "a",
+    "c",
+    "d",
+    "l2",
+    "l3",
+    "l1",
+    "a1",
+    "b1",
+    "Pzc2/5",
+    "pz1",
+    "pz3",
+    "Pzc1/3",
+    "13s",
+    "7ad",
+    "Pzc1/5",
+    "1",
+    "2",
+    "11",
+    "4",
+    "5",
+    "15s",
+    "d1",
+    "14s",
+    "8ad",
+    "b2",
+    "c2",
+    "c1",
+    "a2",
+    "pz2",
+    "d2",
+    "a1",
+    "Pzc2/3",
+    "10",
+    "pz5",
+    "pz4"
+  ],
+  "extraction_warnings": []
+}

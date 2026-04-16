@@ -1,0 +1,274 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01178.dwg",
+  "intersection_name": "Via del Tritone-Via del Nazareno",
+  "intersection_id": "01178",
+  "signal_plan": {
+    "cycle_time": 88.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 45.5,
+            "end_second": 49.5
+          },
+          {
+            "state": "giallo",
+            "start_second": 45.8,
+            "end_second": 49.8
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 46.2,
+            "end_second": 50.1
+          },
+          {
+            "state": "giallo",
+            "start_second": 46.5,
+            "end_second": 50.4
+          }
+        ]
+      },
+      {
+        "id": "VIA DEL TRITONE",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 46.8,
+            "end_second": 50.7
+          },
+          {
+            "state": "giallo",
+            "start_second": 47.1,
+            "end_second": 51.1
+          }
+        ]
+      },
+      {
+        "id": "VIA DEL TRITONE",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 47.4,
+            "end_second": 51.4
+          },
+          {
+            "state": "giallo",
+            "start_second": 47.8,
+            "end_second": 51.7
+          }
+        ]
+      },
+      {
+        "id": "VIA DEL TRITONE",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 48.1,
+            "end_second": 52.0
+          },
+          {
+            "state": "giallo",
+            "start_second": 48.4,
+            "end_second": 52.4
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 50.4,
+            "end_second": 54.4
+          },
+          {
+            "state": "giallo",
+            "start_second": 50.7,
+            "end_second": 54.7
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 51.1,
+            "end_second": 55.0
+          },
+          {
+            "state": "giallo",
+            "start_second": 51.4,
+            "end_second": 55.3
+          }
+        ]
+      },
+      {
+        "id": "LANTERNE",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 113.0,
+            "end_second": 131.3
+          },
+          {
+            "state": "giallo",
+            "start_second": 171.7,
+            "end_second": 189.5
+          },
+          {
+            "state": "giallo",
+            "start_second": 174.6,
+            "end_second": 188.5
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 171.2,
+            "end_second": 192.1
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tin assenza di chiamata pedonale \"a\" le lanterne 1-2-3 rimarranno\n \t\tsul VERDE"
+  ],
+  "raw_texts": [
+    "VIA DEL TRITONE",
+    "VIA DELLA STAMPERIA",
+    "P.S",
+    "P.S",
+    "P.S",
+    "TAXI",
+    "TAXI",
+    "VIA DEL TRITONE",
+    "VIA DEL NAZARENO",
+    "P1",
+    "A.C.E.A. (galleria)",
+    "cd1",
+    "Pzc1/3",
+    "2",
+    "1",
+    "a1",
+    "pz1",
+    "P2",
+    "cd2",
+    "a2",
+    "LANTERNE",
+    "INTERVALLI",
+    "TEMPI",
+    "CICLO",
+    "Intersezione: Via del Tritone-Via del Nazareno - Codice: 01178\nPiani: 1 di 1",
+    "1-2-3",
+    "a",
+    "88''",
+    "4",
+    "2",
+    "2",
+    "3",
+    "60",
+    "1",
+    "10",
+    "4",
+    "10",
+    "5",
+    "2",
+    "6",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "Note:\t\tin assenza di chiamata pedonale \"a\" le lanterne 1-2-3 rimarranno\n \t\tsul VERDE",
+    "FASE 1",
+    "TUTTO ROSSO",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "(*) a chiamata",
+    "(*) sempre verde in assenza di chiamata",
+    "FASE 2",
+    "3(*)",
+    "1-2(*)",
+    "3",
+    "a(*)",
+    "O.D.L. 131/21/DIMR\nLAVORI TERMINATI IN DATA 18-11-2021\nORDINE SAP: 8263208 \nMODIFICA E CENTRALIZZAZIONE IMPIANTO",
+    "-\tMontato lanterne veicolari e pedonali 220 v.\n-\tMontato 2 nuovi pulsanti pedonali tipo touch con dispositivo sonoro NV.\n-\tMontato 2 nuove lanterne countdown.\n-\tMontato tre sensori traficam per sensoristica virtuale.",
+    "IMPIANTO CENTRLZZATO SU SISTEMA OMNIA",
+    "Lanterne",
+    "Gr.",
+    "Ch.",
+    "Giallo",
+    "1",
+    "2",
+    "0",
+    "1",
+    "Piani (Centralizzato)",
+    "4",
+    "4",
+    "Tempi",
+    "1-2-3",
+    "a",
+    "00:00 - 24:00",
+    "1",
+    "87",
+    "1",
+    "10",
+    "2",
+    "4",
+    "2",
+    "9",
+    "Intersezione: Via del Tritone-Via del Nazareno - Codice: 01178\nPiani: 1 di 1",
+    "59",
+    "FASE 1",
+    "72",
+    "FASE 2",
+    "15",
+    "a"
+  ],
+  "extraction_warnings": []
+}

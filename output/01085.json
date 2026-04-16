@@ -1,0 +1,365 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01085.dwg",
+  "intersection_name": "Ponte Sant'Angelo-Via Paola",
+  "intersection_id": "01085",
+  "signal_plan": {
+    "cycle_time": 160.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 66.2,
+            "end_second": 70.2
+          },
+          {
+            "state": "verde",
+            "start_second": 66.3,
+            "end_second": 70.3
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 54.4,
+            "end_second": 59.5
+          },
+          {
+            "state": "verde",
+            "start_second": 66.3,
+            "end_second": 70.4
+          },
+          {
+            "state": "verde",
+            "start_second": 66.4,
+            "end_second": 70.4
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 12.9,
+            "end_second": 18.0
+          },
+          {
+            "state": "verde",
+            "start_second": 66.5,
+            "end_second": 70.5
+          },
+          {
+            "state": "verde",
+            "start_second": 66.5,
+            "end_second": 70.5
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 54.7,
+            "end_second": 59.8
+          },
+          {
+            "state": "verde",
+            "start_second": 66.6,
+            "end_second": 70.6
+          }
+        ]
+      },
+      {
+        "id": "SG_5",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 66.6,
+            "end_second": 70.7
+          },
+          {
+            "state": "verde",
+            "start_second": 66.7,
+            "end_second": 70.7
+          }
+        ]
+      },
+      {
+        "id": "SG_6",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 13.1,
+            "end_second": 18.2
+          },
+          {
+            "state": "verde",
+            "start_second": 66.8,
+            "end_second": 70.8
+          }
+        ]
+      },
+      {
+        "id": "SG_7",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 54.9,
+            "end_second": 60.0
+          },
+          {
+            "state": "verde",
+            "start_second": 66.8,
+            "end_second": 70.8
+          }
+        ]
+      },
+      {
+        "id": "SG_8",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 13.4,
+            "end_second": 18.5
+          }
+        ]
+      },
+      {
+        "id": "pz4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "verde",
+            "start_second": 71.6,
+            "end_second": 80.4
+          }
+        ]
+      },
+      {
+        "id": "1-2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 29.9,
+            "end_second": 90.4
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 29.9,
+            "end_second": 90.4
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 29.9,
+            "end_second": 94.9
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tPiano 1 = Ciclo 160 offset 150 orario 06.30-22.00\n\t\t \t\tPiano 2 = Ciclo 130 offset 150 orario 22.00-02.00\tpasso1=94 ; passo5=6\n\t \t\tPiano 3 = Ciclo 80 offset 0 orario 02.00-06.30\tpasso1=64 ; passo5=6",
+    "Note:\t\tPiano 1 = Ciclo 160 offset 150 orario 06.30-22.00\n\t\t \t\tPiano 2 = Ciclo 130 offset 150 orario 22.00-02.00\tpasso1=94 ; passo5=6\n\t \t\tPiano 3 = Ciclo 80 offset 0 orario 02.00-06.30\tpasso1=64 ; passo5=6",
+    "Note:\t\tPiano 1 = Ciclo 160 offset 150 orario 06.30-22.00\n\t\t \t\tPiano 2 = Ciclo 130 offset 150 orario 22.00-02.00\tpasso1=94 ; passo5=6\n\t \t\tPiano 3 = Ciclo 80 offset 0 orario 02.00-06.30\tpasso1=64 ; passo5=6"
+  ],
+  "raw_texts": [
+    "4",
+    "b2",
+    "pz3",
+    "3",
+    "LUNGOTEVERE DEGLI ALTOVITI",
+    "PONTE S. ANGELO",
+    "VIA PAOLA",
+    "VIA DI PANICO",
+    "%%uFiume TEVERE",
+    "a",
+    "%%uFiume TEVERE",
+    "SENSO UNICO",
+    "VIA DEL BANCO",
+    "DI S. SPIRITO",
+    "1",
+    "SENSO UNICO",
+    "LANTERNE",
+    "INTERVALLI",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Ponte Sant'Angelo-Via Paola - Codice: 01085\nPiani: 3 di 3",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "160''",
+    "b",
+    "a",
+    "1-2",
+    "3-4",
+    "Note:\t\tPiano 1 = Ciclo 160 offset 150 orario 06.30-22.00\n\t\t \t\tPiano 2 = Ciclo 130 offset 150 orario 22.00-02.00\tpasso1=94 ; passo5=6\n\t \t\tPiano 3 = Ciclo 80 offset 0 orario 02.00-06.30\tpasso1=64 ; passo5=6",
+    "pz2",
+    "Alimentazione A.C.E.A",
+    "1-2",
+    "3-4",
+    "b",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "a",
+    "FASE 1",
+    "112",
+    "4",
+    "12",
+    "2",
+    "4",
+    "2",
+    "18",
+    "6",
+    "1",
+    "7",
+    "6",
+    "8",
+    "3",
+    "4",
+    "5",
+    "2",
+    "b1",
+    "O.D.L. 10/25/IMR\nLAVORI TERMINATI IN DATA 20-12-2024\nORDINE SAP: 8326758",
+    "a2",
+    "2",
+    "pz1",
+    "pz4",
+    "cd2",
+    "Smontato palina pz4 e relative lanterne veicolare 3 e pedonale b1.",
+    "Smontato lanterne veicolare 4 e pedonale b2.\nRimane montata la palina con i cartelli di segnaletica verticale,",
+    "1",
+    "pz2",
+    "a2",
+    "2",
+    "pz1",
+    "cd1",
+    "a1",
+    "Smontato provvisoriamente paline pz1 e pz2 \ne relative lanterne (veicolari e pedonali e countdown) per\nfase di cantiere e rimontate su piantana provvisoria.\nA termine della fase di cantiere, rimontato paline nella \nposizione originale con nuova fornitura di sostegni e arredo semaforico.",
+    "LANTERNE",
+    "INTERVALLI",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Ponte Sant'Angelo-Via Paola - Codice: 01085\nPiani: 3 di 3",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "160''",
+    "(Gruppo disattivato)",
+    "a",
+    "1-2",
+    "(Gruppo disattivato)",
+    "Note:\t\tPiano 1 = Ciclo 160 offset 150 orario 06.30-22.00\n\t\t \t\tPiano 2 = Ciclo 130 offset 150 orario 22.00-02.00\tpasso1=94 ; passo5=6\n\t \t\tPiano 3 = Ciclo 80 offset 0 orario 02.00-06.30\tpasso1=64 ; passo5=6",
+    "1-2",
+    "SCHEMI DEI MOVIMENTI",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "a",
+    "FASE 1",
+    "112",
+    "4",
+    "12",
+    "2",
+    "4",
+    "2",
+    "18",
+    "6",
+    "1",
+    "7",
+    "6",
+    "8",
+    "3",
+    "4",
+    "5",
+    "2",
+    "Modificato programmazione dell'impianto come da sostegni e lanterne rimossi.",
+    "LANTERNE",
+    "INTERVALLI",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Ponte Sant'Angelo-Via Paola - Codice: 01085\nPiani: 3 di 3",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "160''",
+    "(Gruppo disattivato)",
+    "a",
+    "1-2",
+    "(Gruppo disattivato)",
+    "Note:\t\tPiano 1 = Ciclo 160 offset 150 orario 06.30-22.00\n\t\t \t\tPiano 2 = Ciclo 130 offset 150 orario 22.00-02.00\tpasso1=94 ; passo5=6\n\t \t\tPiano 3 = Ciclo 80 offset 0 orario 02.00-06.30\tpasso1=64 ; passo5=6",
+    "112",
+    "4",
+    "12",
+    "2",
+    "4",
+    "2",
+    "18",
+    "6",
+    "1",
+    "7",
+    "6",
+    "8",
+    "3",
+    "4",
+    "5",
+    "2"
+  ],
+  "extraction_warnings": []
+}

@@ -1,0 +1,203 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01072.dwg",
+  "intersection_name": "Viale Cristoforo Colombo-Viale Terme di Caracalla",
+  "intersection_id": "01072",
+  "signal_plan": {
+    "cycle_time": 140.0,
+    "num_phases": 2,
+    "phases": [],
+    "signal_groups": [
+      {
+        "id": "3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 81.1,
+            "end_second": 91.4
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 70.8,
+            "end_second": 77.8
+          }
+        ]
+      },
+      {
+        "id": "1-2-3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 209.9,
+            "end_second": 270.2
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 232.8,
+            "end_second": 272.0
+          }
+        ]
+      },
+      {
+        "id": "SG_4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 79.4,
+            "end_second": 81.1
+          }
+        ]
+      },
+      {
+        "id": "17",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 83.8,
+            "end_second": 100.1
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tPiano 1 = Ciclo 140 offset 0 orario 06.30-15.00 \tdiagramma come sopra\n\t\t \t\tPiano 2 = Ciclo 140 offset 0 orario 15.00-23.30\tdiagramma come sopra\n\t \t\tPiano 3 = Ciclo 120 offset 0 orario 22.00-06.30 \tpasso1=53 ; passo6=49"
+  ],
+  "raw_texts": [
+    "Intersezione: Viale Cristoforo Colombo-Viale Terme di Caracalla - Codice: 01072\nPiani: 3 di 3",
+    "LANTERNE",
+    "4-5-6",
+    "INTERVALLI",
+    "Note:\t\tPiano 1 = Ciclo 140 offset 0 orario 06.30-15.00 \tdiagramma come sopra\n\t\t \t\tPiano 2 = Ciclo 140 offset 0 orario 15.00-23.30\tdiagramma come sopra\n\t \t\tPiano 3 = Ciclo 120 offset 0 orario 22.00-06.30 \tpasso1=53 ; passo6=49",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "12s-13s-14s",
+    "1-2-3",
+    "15-16-17-18-19",
+    "8-9-10-11",
+    "CICLO",
+    "2",
+    "3",
+    "4",
+    "5",
+    "140''",
+    "7",
+    "8",
+    "4",
+    "3",
+    "4",
+    "3",
+    "2",
+    "3",
+    "3",
+    "5",
+    "1",
+    "4",
+    "1",
+    "63",
+    "6",
+    "59",
+    "l3-l5",
+    "l4-l6",
+    "SEGNALETICA LUMINOSA",
+    "cs2",
+    "cs1",
+    "(colonnine sperimentali)",
+    "FASE 2",
+    "1-2-3",
+    "8-9-10-11",
+    "TUTTO ROSSO",
+    "TUTTO ROSSO",
+    "SCHEMA DEI MOVIMENTI",
+    "FASE 1",
+    "16",
+    "8",
+    "9",
+    "19",
+    "11",
+    "10",
+    "13s",
+    "6",
+    "4",
+    "5",
+    "14s",
+    "3",
+    "1",
+    "2",
+    "VIA G. BACCELLI",
+    "VIA DELLE TERME DI CARACALLA",
+    "DI CARACALLA",
+    "LARGO DELLE TERME",
+    "cs2",
+    "cs1",
+    "l6",
+    "l4",
+    "12s",
+    "l5",
+    "l3",
+    "n.gruppo",
+    "t.min.verde",
+    "gr.1",
+    "gr.2",
+    "gr.3",
+    "gr.4",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "gr.5",
+    "4",
+    "4",
+    "4",
+    "4",
+    "4",
+    "TABELLA INTERGREEN",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "17",
+    "18",
+    "15-16-17-18-19",
+    "12s-13s-14s",
+    "pz5",
+    "Pzc4/5",
+    "Pzc5/5",
+    "Pzc3/5",
+    "pz6",
+    "pz4",
+    "pz3",
+    "pz2",
+    "Pzc2/5",
+    "Pzc1/5",
+    "pz1",
+    "pista ciclabile",
+    "pista ciclabile",
+    "O.D.L. 32/23/IMR\nLAVORI ESEGUITI IN DATA 13-02-2023\nORDINE SAP: 8290116\nSOSTITUITO ROUTER 3G CON ROUTER 4G",
+    "4-5-6",
+    "15",
+    "O.D.L. 80/24/IMR\nLAVORI ESEGUITI IN DATA 07-01-2024\nORDINE SAP: 8308237",
+    "Sostituito palina Ø102 causa incidente.\nSostituito inoltre lanterna veicolare tipo LED."
+  ],
+  "extraction_warnings": []
+}

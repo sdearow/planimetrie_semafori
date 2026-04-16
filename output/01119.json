@@ -1,0 +1,128 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01119.dwg",
+  "intersection_name": "VIA CAMPANIA - VIA PIEMONTE",
+  "intersection_id": "01119",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [
+      {
+        "id": "VIA CAMPANIA",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 49.4,
+            "end_second": 50.9
+          },
+          {
+            "state": "giallo",
+            "start_second": 55.0,
+            "end_second": 56.1
+          }
+        ]
+      },
+      {
+        "id": "VIA CAMPANIA",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 34.9,
+            "end_second": 35.3
+          }
+        ]
+      },
+      {
+        "id": "12",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 50.5,
+            "end_second": 51.7
+          }
+        ]
+      },
+      {
+        "id": "12",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 44.8,
+            "end_second": 45.7
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 27.7,
+            "end_second": 28.7
+          },
+          {
+            "state": "giallo",
+            "start_second": 36.3,
+            "end_second": 37.7
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "VIA CAMPANIA",
+    "VIA CAMPANIA",
+    "VIA PIEMONTE",
+    "13",
+    "12",
+    "d2",
+    "d",
+    "10",
+    "e1",
+    "e2",
+    "e",
+    "d1",
+    "14",
+    "pz1",
+    "collegamento con intersezione 02083",
+    "collegamento con intersezione 02083",
+    "SCHEMI DEI MOVIMENTI",
+    "SEMAFORO A LAMPEGGIO",
+    "Magnetotermico",
+    "Differenziale",
+    "Misura di Terra",
+    "Impianto a Norma CEI 64/8",
+    "Sì",
+    "No",
+    "25 A",
+    "W",
+    "X",
+    "Verificato il",
+    "Verificato da",
+    "28-02-2001",
+    "DIAGRAMMA DI FASATURA",
+    "Impianto di Terra",
+    "SEMAFORO A LAMPEGGIO",
+    "VEDERE INTERSEZIONE 02083",
+    "4,34",
+    "zona",
+    "traffico limitato",
+    "pz2",
+    "pz4",
+    "pz3"
+  ],
+  "extraction_warnings": []
+}

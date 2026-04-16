@@ -1,0 +1,196 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01103.dwg",
+  "intersection_name": "VIA LEONIDA BISSOLATI - VIA DI SAN BASILIO",
+  "intersection_id": "01103",
+  "signal_plan": {
+    "cycle_time": 91.0,
+    "num_phases": 2,
+    "phases": [],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 37.6,
+            "end_second": 39.4
+          },
+          {
+            "state": "giallo",
+            "start_second": 79.0,
+            "end_second": 80.0
+          }
+        ]
+      },
+      {
+        "id": "e2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 47.4,
+            "end_second": 48.3
+          }
+        ]
+      },
+      {
+        "id": "SG_3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 105.1,
+            "end_second": 105.6
+          },
+          {
+            "state": "giallo",
+            "start_second": 105.1,
+            "end_second": 105.6
+          },
+          {
+            "state": "giallo",
+            "start_second": 105.1,
+            "end_second": 105.6
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "giallo",
+            "start_second": 81.0,
+            "end_second": 81.5
+          },
+          {
+            "state": "giallo",
+            "start_second": 81.0,
+            "end_second": 81.5
+          },
+          {
+            "state": "giallo",
+            "start_second": 81.0,
+            "end_second": 81.5
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "13",
+    "14",
+    "f1",
+    "f",
+    "f2",
+    "16",
+    "c2",
+    "d2",
+    "17",
+    "19d",
+    "d",
+    "d1",
+    "e1",
+    "c",
+    "e",
+    "11",
+    "10",
+    "e2",
+    "c1",
+    "20d",
+    "VIA LEONIDA BISSOLATI",
+    "VIA LEONIDA BISSOLATI",
+    "VIA DI SAN BASILIO",
+    "VIA FRIULI",
+    "VIA SALLUSTIANA",
+    "collegamento con intersezione 01081 (34,80m)",
+    "Impianto di Terra",
+    "Vedere Intersezione 01081",
+    "eccetto",
+    "veicoli autorizzati",
+    "eccetto",
+    "veicoli autorizzati",
+    "eccetto",
+    "veicoli autorizzati",
+    "DIAGRAMMA DI FASATURA",
+    "VEICOLARI",
+    "PEDONALI",
+    "1-2-3",
+    "7s-8s-9s",
+    "1",
+    "10",
+    "2",
+    "4",
+    "3",
+    "6",
+    "INTERVALLI",
+    "b",
+    "a",
+    "LANTERNE",
+    "4a-5a-6a",
+    "5",
+    "7",
+    "8",
+    "9",
+    "12",
+    "14",
+    "11",
+    "15",
+    "CICLO",
+    "91\"",
+    "16-06-2015",
+    "TEMPI",
+    "2",
+    "28",
+    "10",
+    "1",
+    "4",
+    "6",
+    "14",
+    "4",
+    "1",
+    "4",
+    "10",
+    "4",
+    "1",
+    "1",
+    "10-11",
+    "16-17",
+    "13-14",
+    "19d-20d",
+    "c-d",
+    "e-f",
+    "collegato all'impianto 01081",
+    "13",
+    "1",
+    "FASE 1",
+    "FASE 2",
+    "VEDERE INTERSEZIONE 01081",
+    "SCHEMI DEI MOVIMENTI",
+    "c",
+    "10-11",
+    "13-14",
+    "d",
+    "f",
+    "16-17",
+    "19d-20d",
+    "e",
+    "Pzc2/3",
+    "Pzc1/3",
+    "pz3",
+    "pz2",
+    "pz1",
+    "pz6",
+    "pz5",
+    "pz4"
+  ],
+  "extraction_warnings": []
+}

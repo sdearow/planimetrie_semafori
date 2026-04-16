@@ -1,0 +1,36 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01168.dwg",
+  "intersection_name": "VIA GIOLITTI - VIA PIETRO MICCA",
+  "intersection_id": "01168",
+  "signal_plan": {
+    "cycle_time": null,
+    "num_phases": null,
+    "phases": [],
+    "signal_groups": [],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [],
+  "raw_texts": [
+    "26.00 m",
+    "26.00 m",
+    "VIA GIOLITTI",
+    "VIA PIETRO MICCA",
+    "Ciglio in travertino",
+    "civ. n.401",
+    "7.50 m",
+    "cl1",
+    "l1",
+    "SEGNALETICA LUMINOSA",
+    "l1",
+    "cl1",
+    "O.D.L. 180/21/DIMR\nLAVORI ESEGUITI IN DATA 24-08-2021\nORDINE SAP: 8265509",
+    "ANTE OPERAM",
+    "POST OPERAM",
+    "Sostituito lampeggiatore l1 e vecchia colonnina \ntevere cl1 con nuove colonnine luminose denominate cl1 e cl2.",
+    "SEGNALETICA LUMINOSA",
+    "cl1-cl2",
+    "cl2"
+  ],
+  "extraction_warnings": []
+}

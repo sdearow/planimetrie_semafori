@@ -1,0 +1,181 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01141.dwg",
+  "intersection_name": "Piazza di Monte Savello alt.via del Foro Olitorio",
+  "intersection_id": "01141",
+  "signal_plan": {
+    "cycle_time": 102.0,
+    "num_phases": 2,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      },
+      {
+        "id": 2,
+        "name": "Fase 2",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "SG_1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 45.9,
+            "end_second": 48.6
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 46.8,
+            "end_second": 48.1
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 252.7,
+            "end_second": 271.4
+          }
+        ]
+      },
+      {
+        "id": "1-2-3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 149.4,
+            "end_second": 182.0
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 177.2,
+            "end_second": 187.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 245.2,
+            "end_second": 272.9
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:   intervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\""
+  ],
+  "raw_texts": [
+    "DIREZIONE CENTRO",
+    "VERSO IMPIANTO",
+    "PONTE GARIBALDI-ARENULA",
+    "a",
+    "%%uFiume TEVERE",
+    "P1",
+    "a2",
+    "a1",
+    "P2",
+    "l1",
+    "%%uFiume TEVERE",
+    "PONTE FABRICIO",
+    "PIAZZA DI",
+    "MONTE SAVELLO",
+    "LUNGOTEVERE DE CENCI",
+    "LANTERNE",
+    "1-2-3",
+    "INTERVALLI",
+    "Note:   intervalli da 2 a 6 soppressi in assenza di chiamata pedonale \"a\"",
+    "Gruppi\ndi segnali",
+    "1",
+    "TEMPI",
+    "Intersezione: Piazza di Monte Savello alt.via del Foro Olitorio - Codice: 01141\nPiani: 1 di 1",
+    "a",
+    "CICLO",
+    "2",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "4",
+    "2",
+    "6",
+    "18",
+    "2",
+    "70",
+    "102''",
+    "SEGNALI LUMINOSI",
+    "l1",
+    "BUS",
+    "BUS",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "TUTTO ROSSO",
+    "FASE 2",
+    "TUTTO ROSSO",
+    "fase soppressa in assenza di chiamata",
+    "Pzc1/5",
+    "1",
+    "2",
+    "3",
+    "1-2-3",
+    "a",
+    "Lanterne",
+    "Gr.",
+    "Ch.",
+    "Giallo",
+    "1",
+    "2",
+    "0",
+    "1",
+    "4",
+    "18",
+    "Piani (Centralizzato)",
+    "1",
+    "84",
+    "Tempi in locale",
+    "00:00 - 24:00",
+    "1-2-3",
+    "a",
+    "Intersezione: Piazza di Monte Savello alt.via del Foro Olitorio - Codice: 01141\nPiani: 1 di 1",
+    "18",
+    "3",
+    "51",
+    "4",
+    "2",
+    "6",
+    "FASE 1",
+    "72",
+    "FASE 2",
+    "12",
+    "O.D.L. 259/22/IMR\nLAVORI ESEGUITI IN DATA 28-04-2022\nORDINE SAP: 8279486",
+    "Rimosso definitiamente armadio affiancato.",
+    "O.D.L. 271/22/IMR\nLAVORI ESEGUITI IN DATA 02-07-2022\nORDINE SAP: 8281485",
+    "Fornitura e posa in opera interruttore MT 6A",
+    "pz1",
+    "cd1",
+    "cd2"
+  ],
+  "extraction_warnings": []
+}

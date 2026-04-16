@@ -10,6 +10,7 @@ build/
 # File convertiti e output (rigenerabili)
 dxf_cache/
 output/
+pdf_output/
 
 # Virtual environment
 .venv/

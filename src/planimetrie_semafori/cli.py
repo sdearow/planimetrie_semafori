@@ -15,6 +15,7 @@ from planimetrie_semafori.exporter.json_exporter import (
     export_batch_json,
     export_summary_json,
 )
+from planimetrie_semafori.exporter.report_generator import export_report
 
 
 def _setup_logging(verbose: bool) -> None:
@@ -47,7 +48,9 @@ def main(verbose: bool):
               help="Percorso di ODA File Converter")
 @click.option("--summary/--no-summary", default=True,
               help="Genera file di riepilogo")
-def extract(input_paths, output, text_only, oda_path, summary):
+@click.option("--report/--no-report", default=True,
+              help="Genera report testuale Markdown")
+def extract(input_paths, output, text_only, oda_path, summary, report):
     """Estrae dati semaforici da file DWG/DXF.
 
     Accetta uno o piu' file o directory come input.
@@ -69,12 +72,17 @@ def extract(input_paths, output, text_only, oda_path, summary):
 
     results = process_batch(files, output_dir, oda, text_only)
 
-    # Esporta risultati
+    # Esporta risultati JSON
     exported = export_batch_json(results, output_dir)
 
     if summary:
         summary_path = export_summary_json(results, output_dir / "summary.json")
         click.echo(f"Riepilogo: {summary_path}")
+
+    # Genera report Markdown
+    if report:
+        report_path = export_report(results, output_dir / "report.md")
+        click.echo(f"Report: {report_path}")
 
     # Stampa riepilogo
     click.echo(f"\n{'=' * 60}")
@@ -192,6 +200,82 @@ def texts(input_path):
 
     for i, text in enumerate(all_texts, 1):
         click.echo(f"  {i:3d}. {text}")
+
+
+@main.command()
+@click.argument("input_paths", nargs=-1, type=click.Path(exists=True))
+@click.option("-o", "--output", type=click.Path(), default="./output",
+              help="Directory di output per i file JSON e il report")
+@click.option("--oda-path", type=click.Path(),
+              help="Percorso di ODA File Converter")
+def report(input_paths, output, oda_path):
+    """Genera un report testuale Markdown dai file DWG/DXF.
+
+    Esegue l'estrazione e produce un report leggibile in formato Markdown.
+    """
+    if not input_paths:
+        click.echo("Errore: specificare almeno un file o directory.", err=True)
+        sys.exit(1)
+
+    files = _collect_files(input_paths)
+    if not files:
+        click.echo("Nessun file DWG/DXF trovato.", err=True)
+        sys.exit(1)
+
+    click.echo(f"Generazione report per {len(files)} file...")
+
+    output_dir = Path(output)
+    oda = Path(oda_path) if oda_path else None
+
+    results = process_batch(files, output_dir, oda, text_only=False)
+    report_path = export_report(results, output_dir / "report.md")
+
+    click.echo(f"Report generato: {report_path}")
+
+
+@main.command()
+@click.argument("input_paths", nargs=-1, type=click.Path(exists=True))
+@click.option("-o", "--output", type=click.Path(), default="./pdf_output",
+              help="Directory di output per i file PDF")
+@click.option("--dpi", type=int, default=150,
+              help="Risoluzione rendering (default: 150)")
+def pdf(input_paths, output, dpi):
+    """Converte file DWG/DXF in PDF.
+
+    Renderizza il contenuto completo del disegno (planimetria + diagramma)
+    in formato PDF vettoriale.
+    """
+    from planimetrie_semafori.converter.dwg_to_pdf import convert_batch_to_pdf
+
+    if not input_paths:
+        click.echo("Errore: specificare almeno un file o directory.", err=True)
+        sys.exit(1)
+
+    files = _collect_files(input_paths)
+    if not files:
+        click.echo("Nessun file DWG/DXF trovato.", err=True)
+        sys.exit(1)
+
+    click.echo(f"Conversione in PDF di {len(files)} file...")
+
+    output_dir = Path(output)
+    results = convert_batch_to_pdf(files, output_dir, dpi)
+
+    click.echo(f"\n{'=' * 60}")
+    ok_count = sum(1 for _, p, _ in results if p is not None)
+    fail_count = sum(1 for _, _, e in results if e is not None)
+
+    for input_path, pdf_path, error in results:
+        name = input_path.stem
+        if pdf_path:
+            size_kb = pdf_path.stat().st_size / 1024
+            click.echo(f"  {name}: OK ({size_kb:.0f} KB)")
+        else:
+            click.echo(f"  {name}: ERRORE - {error}")
+
+    click.echo(f"\nConvertiti: {ok_count}/{len(results)} | Output: {output_dir}")
+    if fail_count:
+        click.echo(f"Errori: {fail_count}", err=True)
 
 
 def _collect_files(paths: tuple[str, ...]) -> list[Path]:

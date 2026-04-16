@@ -7,10 +7,9 @@ build/
 *.egg
 .eggs/
 
-# File convertiti e output (rigenerabili)
+# File convertiti intermedi (rigenerabili, non tracciati)
 dxf_cache/
-output/
-pdf_output/
+output/*.dxf
 
 # Virtual environment
 .venv/

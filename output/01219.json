@@ -1,0 +1,193 @@
+{
+  "source_file": "/home/user/planimetrie_semafori/dwg/01219.dwg",
+  "intersection_name": "Piazza del Colosseo - Via dei Fori Imperiali - Lato Via Cavour",
+  "intersection_id": "01219",
+  "signal_plan": {
+    "cycle_time": 83.0,
+    "num_phases": 1,
+    "phases": [
+      {
+        "id": 1,
+        "name": "Fase 1",
+        "duration": 0.0,
+        "description": null
+      }
+    ],
+    "signal_groups": [
+      {
+        "id": "a1",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 35.6,
+            "end_second": 42.8
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 35.7,
+            "end_second": 42.9
+          }
+        ]
+      },
+      {
+        "id": "SG_2",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 35.3,
+            "end_second": 42.5
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 35.5,
+            "end_second": 42.6
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 35.0,
+            "end_second": 42.2
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 35.2,
+            "end_second": 42.4
+          }
+        ]
+      },
+      {
+        "id": "a4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 34.8,
+            "end_second": 42.0
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 34.9,
+            "end_second": 42.1
+          }
+        ]
+      },
+      {
+        "id": "pz4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 34.5,
+            "end_second": 41.7
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 34.6,
+            "end_second": 41.8
+          }
+        ]
+      },
+      {
+        "id": "1-2-3-4",
+        "label": null,
+        "movement_description": null,
+        "intervals": [
+          {
+            "state": "sconosciuto",
+            "start_second": 98.3,
+            "end_second": 115.4
+          },
+          {
+            "state": "sconosciuto",
+            "start_second": 110.3,
+            "end_second": 117.8
+          }
+        ]
+      }
+    ],
+    "all_red_time": null,
+    "offset": null
+  },
+  "notes": [
+    "Note:\t\tin assenza di chiamata pedonale \"a\", le lanterne 1-2-3-4\n \t\trimarranno sul VERDE."
+  ],
+  "raw_texts": [
+    "VERIFICA POSIZIONE PUNTO DI ALIMENTAZIONE DELL'IMPIANTO",
+    "a",
+    "Pt1",
+    "Pt2",
+    "Pt3",
+    "Pt4",
+    "pz1",
+    "pz2",
+    "pz4",
+    "pz3",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "4",
+    "O.D.L. 277/22/IMR\nLAVORI ESEGUITI IN DATA 02-07-2022\nORDINE SAP: 8281521",
+    "Fornitura e posa in opera interruttore MT 6A",
+    "cd4",
+    "cd3",
+    "cd1",
+    "cd2",
+    "2",
+    "VIA DEI FORI IMPERIALI",
+    "Alimentazione Areti",
+    "PIAZZA DEL COLOSSEO",
+    "FASE 1",
+    "TUTTO ROSSO",
+    "SCHEMI DEI MOVIMENTI",
+    "FASE 1",
+    "TUTTO ROSSO",
+    "a(*)",
+    "1-2",
+    "3-4",
+    "(*) a chiamata",
+    "LANTERNE",
+    "INTERVALLI",
+    "1-2-3-4",
+    "TEMPI",
+    "CICLO",
+    "4",
+    "2",
+    "2",
+    "3",
+    "a",
+    "83''",
+    "50",
+    "1",
+    "Intersezione: Piazza del Colosseo - Via dei Fori Imperiali - Lato Via Cavour - Codice: 01219\nPiani: 1 di 1",
+    "Note:\t\tin assenza di chiamata pedonale \"a\", le lanterne 1-2-3-4\n \t\trimarranno sul VERDE.",
+    "5",
+    "15",
+    "4",
+    "10",
+    "2",
+    "3",
+    "Gruppi\ndi segnali",
+    "1",
+    "2",
+    "O.D.L. 480/23/IMR\nLAVORI ESEGUITI IN DATA 20-12-2023\nORDINE SAP: 8304429",
+    "Spostato paline su nuovi plinti causa rifacimento marciapiedi",
+    "3",
+    "1",
+    "Spostato paline su nuovi plinti causa rifacimento marciapiedi",
+    "O.D.L. 25/25/DIMR\nLAVORI ESEGUITI IN DATA 19-02-2025\nORDINE SAP: 8328570\nSMANTELLATO IMPIANTO SEMAFORICO"
+  ],
+  "extraction_warnings": []
+}

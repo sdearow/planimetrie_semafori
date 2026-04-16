@@ -7,10 +7,10 @@ build/
 *.egg
 .eggs/
 
-# File convertiti e output (rigenerabili)
+# File convertiti intermedi (rigenerabili, non tracciati)
 dxf_cache/
-output/
-pdf_output/
+
+# I risultati finali (output/ e pdf_output/) sono tracciati dal workflow CI
 
 # Virtual environment
 .venv/

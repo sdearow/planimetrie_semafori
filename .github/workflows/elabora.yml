@@ -1,0 +1,80 @@
+name: Elabora Planimetrie Semaforiche
+
+on:
+  push:
+    paths:
+      - 'dwg/**'
+      - '.github/workflows/elabora.yml'
+  workflow_dispatch:   # esecuzione manuale dal sito GitHub
+
+jobs:
+  elabora:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write   # necessario per fare commit dei risultati
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Installa LibreDWG (dwg2dxf)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libredwg-tools 2>/dev/null \
+            || (
+              echo "libredwg-tools non disponibile via apt, compilazione da sorgente..."
+              sudo apt-get install -y build-essential automake libtool pkg-config texinfo
+              git clone --depth 1 https://git.savannah.gnu.org/git/libredwg.git /tmp/libredwg
+              cd /tmp/libredwg
+              ./autogen.sh
+              ./configure --disable-bindings
+              make -j$(nproc)
+              sudo make install
+              sudo ldconfig
+            )
+          dwg2dxf --version || echo "dwg2dxf installato"
+
+      - name: Installa Python e dipendenze
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -e .
+          python3 -m pip install Pillow matplotlib
+
+      - name: Verifica file DWG presenti
+        run: |
+          echo "File DWG trovati:"
+          ls -lh dwg/*.dwg 2>/dev/null || echo "Nessun file DWG nella cartella dwg/"
+
+      - name: Estrai dati semaforici (JSON + report Markdown)
+        run: |
+          planimetrie extract dwg/ -o output/
+        continue-on-error: true
+
+      - name: Converti DWG in PDF
+        run: |
+          planimetrie pdf dwg/ -o pdf_output/
+        continue-on-error: true
+
+      - name: Mostra riepilogo risultati
+        run: |
+          echo "=== Output JSON ==="
+          ls -lh output/*.json 2>/dev/null || echo "Nessun JSON"
+          echo ""
+          echo "=== Report Markdown ==="
+          ls -lh output/report.md 2>/dev/null || echo "Nessun report"
+          echo ""
+          echo "=== PDF generati ==="
+          ls -lh pdf_output/*.pdf 2>/dev/null || echo "Nessun PDF"
+          echo ""
+          echo "=== Anteprima report ==="
+          head -40 output/report.md 2>/dev/null || echo "Report non disponibile"
+
+      - name: Commit e push dei risultati
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/ pdf_output/ || true
+          git diff --cached --quiet && echo "Nessuna modifica da committare" && exit 0
+          git commit -m "Auto: risultati elaborazione planimetrie [skip ci]"
+          git push
